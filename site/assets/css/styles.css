@@ -71,9 +71,9 @@
     /* 작은 글자용 강조색과, 강조색으로 채운 칩 위 글자색. 다크는 --signal 이 글자 대비를 이미 넘는다 */
     --signal-text: var(--signal);
     --signal-ink: var(--bg);
-    /* 채움 버튼(활성 필터 칩, NEW 배지)만 jade mint. 히어로 글자와 그래프는 --signal 유지. ink 대비 7.46 */
-    --btn: #16c47f;
-    --btn-ink: #04211a;
+    /* 채움 버튼(활성 필터 칩, NEW 배지)만 Spotify green. 히어로 글자와 그래프는 --signal 유지. ink 대비 8.90 */
+    --btn: #1ed760;
+    --btn-ink: #04210f;
 
     /* 타입스케일 (모듈러 ~1.2, rem) */
     --text-xs: 0.78rem;
