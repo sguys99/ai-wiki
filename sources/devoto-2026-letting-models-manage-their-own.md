@@ -20,7 +20,7 @@ figures:
     bbox_norm: [0.0819,0.0879,0.9201,0.3893]
     strategy: "manual"
     caption: "실행 환경이 오래된 기록을 요약하는 방식과 모델이 요약할 구간을 고르는 방식"
-    curated: false
+    curated: true
   - id: fig03
     label: "Figure 3"
     kind: "figure"
@@ -30,7 +30,7 @@ figures:
     bbox_norm: [0.0819,0.0879,0.9201,0.5298]
     strategy: "manual"
     caption: "문서 조사에서 요청당 입력 한도에 따른 네 모델의 정답률"
-    curated: false
+    curated: true
   - id: fig04
     label: "Figure 4"
     kind: "figure"
@@ -40,7 +40,7 @@ figures:
     bbox_norm: [0.0819,0.2542,0.9201,0.6963]
     strategy: "manual"
     caption: "기계학습 경진대회에서 입력 한도에 따른 평균 순위 백분위"
-    curated: false
+    curated: true
   - id: fig05
     label: "Figure 5"
     kind: "figure"
@@ -50,7 +50,7 @@ figures:
     bbox_norm: [0.2537,0.0939,0.7463,0.2816]
     strategy: "caption-region"
     caption: "모델이 한 번이라도 기록을 요약한 과제의 비율"
-    curated: false
+    curated: true
   - id: fig06
     label: "Figure 6"
     kind: "figure"
@@ -60,7 +60,7 @@ figures:
     bbox_norm: [0.0819,0.1437,0.9201,0.4106]
     strategy: "manual"
     caption: "요약 전후의 입력 길이 비율과 요약 뒤 원본을 다시 읽은 비율"
-    curated: false
+    curated: true
   - id: fig07
     label: "Figure 7"
     kind: "figure"
@@ -70,7 +70,7 @@ figures:
     bbox_norm: [0.0819,0.6129,0.9201,0.8059]
     strategy: "manual"
     caption: "입력 한도에 가까워졌다는 첫 경고를 받은 뒤 모델별 대응"
-    curated: false
+    curated: true
   - id: fig08
     label: "Figure 8"
     kind: "figure"
@@ -80,7 +80,7 @@ figures:
     bbox_norm: [0.0819,0.0879,0.9201,0.533]
     strategy: "manual"
     caption: "요약 시점에 관한 지시 유무에 따라 첫 요약 때까지 사용한 공간"
-    curated: false
+    curated: true
   - id: fig09
     label: "Figure 9"
     kind: "figure"
@@ -90,7 +90,7 @@ figures:
     bbox_norm: [0.0819,0.0879,0.9201,0.3604]
     strategy: "manual"
     caption: "문서 조사에서 Kimi K3의 누적 입력 토큰 수와 정답률"
-    curated: false
+    curated: true
   - id: fig10
     label: "Figure 10"
     kind: "figure"
@@ -100,7 +100,7 @@ figures:
     bbox_norm: [0.0819,0.2388,0.9201,0.6967]
     strategy: "manual"
     caption: "문서 조사에서 네 모델의 누적 입력 토큰 수와 정답률"
-    curated: false
+    curated: true
   - id: fig11
     label: "Figure 11"
     kind: "figure"
@@ -110,7 +110,7 @@ figures:
     bbox_norm: [0.0819,0.12,0.9201,0.5772]
     strategy: "manual"
     caption: "기계학습 경진대회에서 네 모델이 쓴 토큰 수와 순위 백분위"
-    curated: false
+    curated: true
   - id: fig12
     label: "Figure 12"
     kind: "figure"
@@ -120,7 +120,7 @@ figures:
     bbox_norm: [0.0819,0.6949,0.9201,0.8445]
     strategy: "manual"
     caption: "중간 기록을 요약할 때 기존 캐시를 쓸 수 있는 구간"
-    curated: false
+    curated: true
   - id: fig13
     label: "Figure 13"
     kind: "figure"
@@ -130,7 +130,7 @@ figures:
     bbox_norm: [0.0819,0.0855,0.9201,0.3859]
     strategy: "manual"
     caption: "편집 뒤쪽의 캐시를 재사용했을 때 과제별 입력 처리량과 점수 변화"
-    curated: false
+    curated: true
 ---
 
 ## 한 줄 요약 (One-line Summary)
@@ -194,15 +194,15 @@ SGLang에서 Qwen3.6-27B에 32K 한도를 두고, 편집 후에도 그대로인 
 
 | id | page | caption | strategy | 추천 |
 |---|---:|---|---|---|
-| fig01 | 2 | 실행 환경이 오래된 기록을 요약하는 방식과 모델이 요약할 구간을 고르는 방식 | manual | 본문 권장 |
-| fig03 | 4 | 문서 조사에서 요청당 입력 한도에 따른 네 모델의 정답률 | manual | 본문 권장 |
-| fig04 | 5 | 기계학습 경진대회에서 입력 한도에 따른 평균 순위 백분위 | manual | 참고 |
-| fig05 | 6 | 모델이 한 번이라도 기록을 요약한 과제의 비율 | caption-region | 참고 |
-| fig06 | 7 | 요약 전후의 입력 길이 비율과 요약 뒤 원본을 다시 읽은 비율 | manual | 참고 |
-| fig07 | 7 | 입력 한도에 가까워졌다는 첫 경고를 받은 뒤 모델별 대응 | manual | 참고 |
-| fig08 | 8 | 요약 시점에 관한 지시 유무에 따라 첫 요약 때까지 사용한 공간 | manual | 참고 |
-| fig09 | 9 | 문서 조사에서 Kimi K3의 누적 입력 토큰 수와 정답률 | manual | 참고 |
-| fig10 | 10 | 문서 조사에서 네 모델의 누적 입력 토큰 수와 정답률 | manual | 참고 |
-| fig11 | 11 | 기계학습 경진대회에서 네 모델이 쓴 토큰 수와 순위 백분위 | manual | 참고 |
-| fig12 | 11 | 중간 기록을 요약할 때 기존 캐시를 쓸 수 있는 구간 | manual | 참고 |
-| fig13 | 12 | 편집 뒤쪽의 캐시를 재사용했을 때 과제별 입력 처리량과 점수 변화 | manual | 참고 |
+| fig01 | 2 | 실행 환경이 오래된 기록을 요약하는 방식과 모델이 요약할 구간을 고르는 방식 | manual | 본문 수록 |
+| fig03 | 4 | 문서 조사에서 요청당 입력 한도에 따른 네 모델의 정답률 | manual | 본문 수록 |
+| fig04 | 5 | 기계학습 경진대회에서 입력 한도에 따른 평균 순위 백분위 | manual | 본문 수록 |
+| fig05 | 6 | 모델이 한 번이라도 기록을 요약한 과제의 비율 | caption-region | 본문 수록 |
+| fig06 | 7 | 요약 전후의 입력 길이 비율과 요약 뒤 원본을 다시 읽은 비율 | manual | 본문 수록 |
+| fig07 | 7 | 입력 한도에 가까워졌다는 첫 경고를 받은 뒤 모델별 대응 | manual | 본문 수록 |
+| fig08 | 8 | 요약 시점에 관한 지시 유무에 따라 첫 요약 때까지 사용한 공간 | manual | 본문 수록 |
+| fig09 | 9 | 문서 조사에서 Kimi K3의 누적 입력 토큰 수와 정답률 | manual | 본문 수록 |
+| fig10 | 10 | 문서 조사에서 네 모델의 누적 입력 토큰 수와 정답률 | manual | 본문 수록 |
+| fig11 | 11 | 기계학습 경진대회에서 네 모델이 쓴 토큰 수와 순위 백분위 | manual | 본문 수록 |
+| fig12 | 11 | 중간 기록을 요약할 때 기존 캐시를 쓸 수 있는 구간 | manual | 본문 수록 |
+| fig13 | 12 | 편집 뒤쪽의 캐시를 재사용했을 때 과제별 입력 처리량과 점수 변화 | manual | 본문 수록 |

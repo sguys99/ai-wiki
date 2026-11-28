@@ -11,6 +11,127 @@ raw_filename: devoto-2026-letting-models-manage-their-own.pdf
 source_collection: external
 tags: [agents, context-engineering, inference]
 source: devoto-2026-letting-models-manage-their-own.md
+figures:
+  - id: fig01
+    label: "Figure 1"
+    kind: "figure"
+    file: "assets/devoto-2026-letting-models-manage-their-own/fig01.png"
+    raw: "raw/papers/devoto-2026-letting-models-manage-their-own-figures/fig01.png"
+    page: 2
+    bbox_norm: [0.0819,0.0879,0.9201,0.3893]
+    strategy: "manual"
+    caption: "실행 환경이 오래된 기록을 요약하는 방식과 모델이 요약할 구간을 고르는 방식"
+    curated: true
+  - id: fig03
+    label: "Figure 3"
+    kind: "figure"
+    file: "assets/devoto-2026-letting-models-manage-their-own/fig03.png"
+    raw: "raw/papers/devoto-2026-letting-models-manage-their-own-figures/fig03.png"
+    page: 4
+    bbox_norm: [0.0819,0.0879,0.9201,0.5298]
+    strategy: "manual"
+    caption: "문서 조사에서 요청당 입력 한도에 따른 네 모델의 정답률"
+    curated: true
+  - id: fig04
+    label: "Figure 4"
+    kind: "figure"
+    file: "assets/devoto-2026-letting-models-manage-their-own/fig04.png"
+    raw: "raw/papers/devoto-2026-letting-models-manage-their-own-figures/fig04.png"
+    page: 5
+    bbox_norm: [0.0819,0.2542,0.9201,0.6963]
+    strategy: "manual"
+    caption: "기계학습 경진대회에서 입력 한도에 따른 평균 순위 백분위"
+    curated: true
+  - id: fig05
+    label: "Figure 5"
+    kind: "figure"
+    file: "assets/devoto-2026-letting-models-manage-their-own/fig05.png"
+    raw: "raw/papers/devoto-2026-letting-models-manage-their-own-figures/fig05.png"
+    page: 6
+    bbox_norm: [0.2537,0.0939,0.7463,0.2816]
+    strategy: "caption-region"
+    caption: "모델이 한 번이라도 기록을 요약한 과제의 비율"
+    curated: true
+  - id: fig06
+    label: "Figure 6"
+    kind: "figure"
+    file: "assets/devoto-2026-letting-models-manage-their-own/fig06.png"
+    raw: "raw/papers/devoto-2026-letting-models-manage-their-own-figures/fig06.png"
+    page: 7
+    bbox_norm: [0.0819,0.1437,0.9201,0.4106]
+    strategy: "manual"
+    caption: "요약 전후의 입력 길이 비율과 요약 뒤 원본을 다시 읽은 비율"
+    curated: true
+  - id: fig07
+    label: "Figure 7"
+    kind: "figure"
+    file: "assets/devoto-2026-letting-models-manage-their-own/fig07.png"
+    raw: "raw/papers/devoto-2026-letting-models-manage-their-own-figures/fig07.png"
+    page: 7
+    bbox_norm: [0.0819,0.6129,0.9201,0.8059]
+    strategy: "manual"
+    caption: "입력 한도에 가까워졌다는 첫 경고를 받은 뒤 모델별 대응"
+    curated: true
+  - id: fig08
+    label: "Figure 8"
+    kind: "figure"
+    file: "assets/devoto-2026-letting-models-manage-their-own/fig08.png"
+    raw: "raw/papers/devoto-2026-letting-models-manage-their-own-figures/fig08.png"
+    page: 8
+    bbox_norm: [0.0819,0.0879,0.9201,0.533]
+    strategy: "manual"
+    caption: "요약 시점에 관한 지시 유무에 따라 첫 요약 때까지 사용한 공간"
+    curated: true
+  - id: fig09
+    label: "Figure 9"
+    kind: "figure"
+    file: "assets/devoto-2026-letting-models-manage-their-own/fig09.png"
+    raw: "raw/papers/devoto-2026-letting-models-manage-their-own-figures/fig09.png"
+    page: 9
+    bbox_norm: [0.0819,0.0879,0.9201,0.3604]
+    strategy: "manual"
+    caption: "문서 조사에서 Kimi K3의 누적 입력 토큰 수와 정답률"
+    curated: true
+  - id: fig10
+    label: "Figure 10"
+    kind: "figure"
+    file: "assets/devoto-2026-letting-models-manage-their-own/fig10.png"
+    raw: "raw/papers/devoto-2026-letting-models-manage-their-own-figures/fig10.png"
+    page: 10
+    bbox_norm: [0.0819,0.2388,0.9201,0.6967]
+    strategy: "manual"
+    caption: "문서 조사에서 네 모델의 누적 입력 토큰 수와 정답률"
+    curated: true
+  - id: fig11
+    label: "Figure 11"
+    kind: "figure"
+    file: "assets/devoto-2026-letting-models-manage-their-own/fig11.png"
+    raw: "raw/papers/devoto-2026-letting-models-manage-their-own-figures/fig11.png"
+    page: 11
+    bbox_norm: [0.0819,0.12,0.9201,0.5772]
+    strategy: "manual"
+    caption: "기계학습 경진대회에서 네 모델이 쓴 토큰 수와 순위 백분위"
+    curated: true
+  - id: fig12
+    label: "Figure 12"
+    kind: "figure"
+    file: "assets/devoto-2026-letting-models-manage-their-own/fig12.png"
+    raw: "raw/papers/devoto-2026-letting-models-manage-their-own-figures/fig12.png"
+    page: 11
+    bbox_norm: [0.0819,0.6949,0.9201,0.8445]
+    strategy: "manual"
+    caption: "중간 기록을 요약할 때 기존 캐시를 쓸 수 있는 구간"
+    curated: true
+  - id: fig13
+    label: "Figure 13"
+    kind: "figure"
+    file: "assets/devoto-2026-letting-models-manage-their-own/fig13.png"
+    raw: "raw/papers/devoto-2026-letting-models-manage-their-own-figures/fig13.png"
+    page: 12
+    bbox_norm: [0.0819,0.0855,0.9201,0.3859]
+    strategy: "manual"
+    caption: "편집 뒤쪽의 캐시를 재사용했을 때 과제별 입력 처리량과 점수 변화"
+    curated: true
 ---
 
 ## 요약
@@ -33,6 +154,9 @@ source: devoto-2026-letting-models-manage-their-own.md
 
 논문 그림 1의 예에서는 기록이 1번부터 12번까지 있다. 실행 환경은 처음 받은 과제와 최근 기록 10개를 남겨야 하므로 1~2번을 요약한다. 모델은 같은 기록에서 3~9번을 골라 요약할 수 있다. 나중에 7번 기록의 정확한 문구가 필요해지면 태그로 원본을 다시 읽을 수도 있다. 모델이 요약한 뒤에도 NOOA가 원래 기록을 따로 보관하기 때문이다.
 
+![[assets/devoto-2026-letting-models-manage-their-own/fig01.png]]
+*Figure 1: 실행 환경은 최근 기록 10개를 남긴다. 모델은 3~9번을 직접 골라 요약하고 원본을 따로 보관한다. (Devoto 외, 2쪽)*
+
 이 기능이 유용하려면 모델이 요약할 때와 원본을 다시 펼칠 때를 모두 판단해야 한다. 아직 쓸 자료를 너무 일찍 요약하면 다음 단계에서 다시 읽어야 한다. 반대로 기록이 한도를 넘도록 정리를 미루면, 실험 환경은 가장 오래된 기록부터 빼고 요청을 다시 보낸다. 세 번 실패한 실행은 오답으로 처리한다. 한도를 넘긴 뒤의 처리까지 두 방식의 최종 점수에 반영된다.
 
 ## 문서 조사와 기계학습 경진대회
@@ -53,15 +177,27 @@ MLE-bench Lite에서는 Kaggle 대회 22개에 참가해 데이터를 살펴보�
 | Kimi K3, 32K | 41% | 43% | 약 6,200만 토큰에서 약 3,600만 토큰으로 줄었다. 논문이 보고한 감소율은 41%다. |
 | Kimi K3, 64K | 52% | 57% | 약 11% 줄었다. |
 
+![[assets/devoto-2026-letting-models-manage-their-own/fig03.png]]
+*Figure 3: 문서 조사에서는 입력 한도가 32K일 때 GPT의 두 곡선이 크게 벌어진다. 같은 한도에서 정답률은 21%와 56%다. (Devoto 외, 4쪽)*
+
 32K와 3,600만 토큰은 서로 다른 양이다. 32K는 한 요청에서 읽을 수 있는 최대 길이다. 반면 논문 그림 9의 누적 입력은 실행 중 매번 보낸 입력을 더한 값이다. 같은 문단을 다음 요청에도 보내면 다시 센다. 엔진이 그 문단의 계산 결과를 이미 저장해 두었더라도 이 합계에는 들어간다. 그래서 한도가 같아도 누적 입력은 크게 달라질 수 있다.
 
+![[assets/devoto-2026-letting-models-manage-their-own/fig09.png]]
+*Figure 9: 32K에서 Kimi가 기록을 관리하자 누적 입력은 41% 줄었고 정답률은 41%에서 43%로 바뀌었다. (Devoto 외, 9쪽)*
+
 입력 한도가 커질수록 문서 조사에서 두 관리 방식의 점수 차이는 대체로 줄었다. DeepSeek V4 Pro는 모델이 기록을 맡았을 때 얻은 이득이 GPT보다 작았고, Opus는 좁은 한도에서 실행 환경이 맡았을 때 성적이 더 좋았다. 대회 과제에서는 가장 좁은 한도에서만 작은 차이가 나타났다. 연구진은 이 과제들이 문서 조사보다 적은 컨텍스트로 풀리기 때문일 수 있다고 해석했다(4절, 그림 3~4).
+
+![[assets/devoto-2026-letting-models-manage-their-own/fig04.png]]
+*Figure 4: 경진대회에서는 입력 한도가 커질수록 두 방식의 평균 순위 백분위가 대체로 비슷해진다. (Devoto 외, 5쪽)*
 
 ## 모델마다 달랐던 기록 정리 습관
 
 ### 요약한 횟수와 남긴 분량
 
 가장 많은 과제에서 요약을 시도한 모델은 DeepSeek이었다. 한 번 요약할 때 입력을 가장 많이 줄인 모델은 GPT였다. 두 수치를 구별해야 하는 이유는, 모델이 요약 기능을 자주 썼다는 사실만으로는 다음 요청에 얼마나 많은 자리를 확보했는지 알 수 없기 때문이다.
+
+![[assets/devoto-2026-letting-models-manage-their-own/fig05.png]]
+*Figure 5: 기록을 한 번이라도 요약한 과제의 비율은 DeepSeek이 53%로 가장 높고 Opus가 4%로 가장 낮다. (Devoto 외, 6쪽)*
 
 | 모델 | 한 번이라도 요약한 과제의 비율 | 요약 직전 입력 길이를 다음 요청 길이로 나눈 값 | 요약한 뒤 원본을 다시 조회한 비율 |
 |---|---:|---:|---:|
@@ -72,9 +208,15 @@ MLE-bench Lite에서는 Kaggle 대회 22개에 참가해 데이터를 살펴보�
 
 가운데 열은 모든 입력 한도에서 관찰한 요약 호출의 중앙값이다. 2배라면 다음 요청이 직전 요청의 절반 길이였다는 뜻이다. 다음 요청에는 요약을 실행한 결과도 들어가므로, 이 값은 요약문 자체의 길이만 잰 수치와 다르다. 마지막 열은 요약 후 원본을 명시적으로 불러온 호출만 센 값이다. 특히 Opus는 요약 횟수가 적어 14%라는 추정치의 불확실성이 크다(그림 5~6).
 
+![[assets/devoto-2026-letting-models-manage-their-own/fig06.png]]
+*Figure 6: 왼쪽은 요약 전후 입력 길이의 비율, 오른쪽은 모델이 요약한 기록을 다시 열어 본 비율이다. (Devoto 외, 7쪽)*
+
 ### 입력이 거의 찼다는 경고에 보인 반응
 
 64K 조건에서 연구진은 첫 경고부터 모델이 요약하거나 최종 답을 낼 때까지 지켜봤다. GPT는 경고를 받은 사례의 69%에서 API 사용 설명을 읽고 요약했다. DeepSeek은 46%에서 작업 기록부터 살펴본 뒤 요약했고, Kimi는 49%에서 곧바로 요약했다. Opus는 대개 경고를 받은 뒤 답을 제출하고 작업을 마쳤다(그림 7).
+
+![[assets/devoto-2026-letting-models-manage-their-own/fig07.png]]
+*Figure 7: 첫 경고 뒤 GPT는 주로 API 설명을 읽었고, Opus는 대부분 답을 제출했다. (Devoto 외, 7쪽)*
 
 여기서 69%의 분모는 64K에서 첫 경고를 받은 사례다. 앞 표에서 GPT가 요약한 과제가 42%였다는 수치는 여러 입력 한도를 합친 전체 과제를 분모로 삼는다. 서로 다른 상황을 센 값이므로 두 비율은 함께 성립한다.
 
@@ -82,7 +224,18 @@ MLE-bench Lite에서는 Kaggle 대회 22개에 참가해 데이터를 살펴보�
 
 연구진은 기본 지시에서 ‘입력을 85% 쓴 뒤부터 요약을 고려하라’는 조건을 빼고 다시 실험했다. Kimi는 한도가 128K일 때 지시가 있으면 공간을 약 84% 쓴 시점에 처음 요약했다. 지시를 빼자 중앙값이 29%로 내려갔다. DeepSeek도 256K에서 83%에서 40%로 내려갔다. 기본 지시 아래서는 거의 요약하지 않았던 Opus도 지시를 빼자 128K에서 사용률 16%에 첫 요약을 했다(그림 8).
 
+![[assets/devoto-2026-letting-models-manage-their-own/fig08.png]]
+*Figure 8: 요약 시점을 지시한 경우와 모델에 맡긴 경우를 비교했다. 점이 낮을수록 공간이 많이 남았을 때 처음 요약했다. (Devoto 외, 8쪽)*
+
 논문은 여유 공간이 많은데도 모델이 일찍 요약하는 현상을 context anxiety라고 부른다. 실제로 측정한 것은 첫 요약을 했을 때 사용 중이던 공간의 비율이다. 128K 이상에서 시점 지시를 뺀 Kimi와 DeepSeek의 문서 조사 점수는 실행 환경이 정리했을 때보다 약 8%p 낮았다. GPT와 Opus에서는 그만한 정확도 변화가 관찰되지 않았다. 한도를 아끼려고 일찍 정리하는 선택이 과제 성적에도 도움이 되는지는 모델별로 확인해야 한다.
+
+### 과제별 토큰 사용량
+
+![[assets/devoto-2026-letting-models-manage-their-own/fig10.png]]
+*Figure 10: 문서 조사 결과다. 가로축은 매 요청에서 읽은 입력을 모두 더한 값이다. 같은 한도에서 점이 왼쪽에 있을수록 적게 읽었다. (Devoto 외, 10쪽)*
+
+![[assets/devoto-2026-letting-models-manage-their-own/fig11.png]]
+*Figure 11: 경진대회 결과다. 가로축에는 입력과 출력 토큰을 모두 더했고, 세로축에는 평균 순위 백분위를 표시했다. (Devoto 외, 11쪽)*
 
 ## 짧아진 입력을 처리하는 비용
 
@@ -90,9 +243,15 @@ MLE-bench Lite에서는 Kaggle 대회 22개에 참가해 데이터를 살펴보�
 
 원문 그림 12처럼 기록이 A, B, C 순서로 들어 있고 모델이 가운데 B를 짧게 요약했다고 하자. A까지는 앞선 요청과 같으므로 기존 계산을 쓸 수 있다. C는 글자 하나 바뀌지 않았지만 그 앞에 있던 B가 달라졌다. 앞에서부터 일치하는 구간만 찾는 엔진은 C까지 새로 계산한다. C가 긴 문서라면 B를 줄여 얻은 이득의 일부를 여기서 잃는다.
 
+![[assets/devoto-2026-letting-models-manage-their-own/fig12.png]]
+*Figure 12: 가운데 B를 요약하면 A의 계산값은 그대로 쓸 수 있다. 앞부분만 비교하는 엔진은 요약문 뒤의 C를 다시 처리한다. (Devoto 외, 11쪽)*
+
 연구진은 SGLang에서 C에 저장해 둔 값까지 다시 쓰는 방식을 시험했다. 이를 suffix KV reuse라고 한다. C의 앞 문맥이 달라졌으므로 이전 값을 쓰는 것은 처음부터 다시 계산한 결과에 대한 근사다. 계산량이 줄어드는지와 답의 품질이 달라지는지를 함께 측정한 이유다.
 
 이 실험은 Qwen3.6-27B 한 모델에서 요청 한도를 32K로 고정했다. 모델이 기록을 관리한 조건에서, 기존 방식보다 요청당 새로 처리한 입력 토큰이 OfficeQA Pro에서는 15.1%, MLE-bench Lite에서는 5.6%, DeepSWE에서는 4.3% 줄었다. 이때 입력을 읽고 첫 출력을 준비하는 계산 단계를 prefill이라고 한다. 문서 조사에서는 편집 위치 뒤에 그대로 남은 부분이 평균 약 1만 토큰으로 입력의 약 60%를 차지해, 다시 쓸 수 있는 양도 컸다(7절, 그림 13).
+
+![[assets/devoto-2026-letting-models-manage-their-own/fig13.png]]
+*Figure 13: 왼쪽은 캐시를 재사용해 줄인 입력 처리량, 오른쪽은 과제 점수의 변화다. 입력 처리량은 문서 조사에서 가장 많이 줄었다. (Devoto 외, 12쪽)*
 
 연구진은 세 과제의 성적에서 측정할 만한 차이를 발견하지 못했다. 여기서 최대 15% 줄었다는 양은 요청당 prefill에서 새로 처리한 입력이다. 사용자가 답을 받기까지 걸린 시간과 전체 실행 요금은 이 실험으로 알 수 없다.
 
