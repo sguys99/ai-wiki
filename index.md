@@ -236,6 +236,7 @@ VLA, world model, robot learning, sim2real 등 물리 세계와 상호작용하�
 
 Agentic 시스템, tool use, planning, LangGraph 등.
 
+- [[agents/deadinternetstudios-100x-engineer-skill|100× Engineer Skill의 코드 검증과 리뷰]]: 비용 분할과 주가 비교 예시로 블록별 속성 검사, 코드 변경을 추적하는 검증 장부, 두 번째 모델의 리뷰가 완료 판정에 쓰이는 과정을 설명한다 (2026, repo)
 - [[agents/devoto-2026-letting-models-manage-their-own|모델 주도 컨텍스트 관리의 과제 성능과 토큰 사용량]]: 문서 조사와 기계학습 경진대회에서 컨텍스트 관리 방식에 따른 과제 성적과 누적 입력 토큰 수를 비교하고, 기록 편집 후 캐시 재사용 효과를 평가한다 (2026, paper)
 - [[agents/hoang-2026-graph-engineering-for-ai-agents|에이전트 그래프로 시장성 조사를 설계하는 법]]: Shopify 회계 도구를 예로 들어 병렬 조사 결과를 병합하고, 근거가 부족한 권고안을 수정한 뒤 사람이 승인하는 과정을 설명한다. (2026, article)
 - [[agents/chase-2026-how-to-build-a-knowledge|에이전트가 쓰는 사내 지식을 갱신하는 법]]: 매출 보고서에서 발견한 새 열 이름과 머리글 규칙이 어떻게 조회 지침과 작성 스킬에 각각 반영되는지 설명한다 (2026, article)
