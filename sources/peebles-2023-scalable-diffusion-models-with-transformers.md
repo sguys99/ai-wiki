@@ -141,7 +141,7 @@ figures:
     page: 9
     bbox_norm: [0.0722,0.3554,0.4788,0.5176]
     strategy: manual
-    curated: false
+    curated: true
 ---
 
 ## 한 줄 요약 (One-line Summary)

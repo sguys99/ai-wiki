@@ -43,6 +43,16 @@ figures:
     bbox_norm: [0.0722,0.0844,0.4788,0.3216]
     strategy: manual
     curated: true
+  - id: tab03
+    label: Table 3
+    kind: table
+    file: assets/peebles-2023-scalable-diffusion-models-with-transformers/tab03.png
+    raw: raw/papers/peebles-2023-scalable-diffusion-models-with-transformers-figures/tab03.png
+    caption: "ImageNet 512×512에서 모델별 생성 품질과 다양성"
+    page: 9
+    bbox_norm: [0.0722,0.3554,0.4788,0.5176]
+    strategy: manual
+    curated: true
 ---
 
 ## 요약
@@ -146,6 +156,9 @@ Classifier-free guidance는 클래스를 주었을 때와 비웠을 때의 노�
 256×256에서 DiT의 FID 2.27은 표에 실린 LDM-4-G의 3.60과 StyleGAN-XL의 2.30보다 낮았다. 저자들은 학습량을 235만 스텝으로 줄인 시점에도 DiT-XL/2가 FID 2.55를 기록했다고 보고했다. 같은 모델 안에서 guidance 강도를 높이면 FID와 precision은 개선되지만 recall은 낮아졌다. 특정 지표의 최저점이 모든 기준에서 최선인 설정을 뜻하지 않는 이유다.
 
 512×512에서 DiT의 FID 3.04는 표에 실린 기존 diffusion model의 최저값 3.85를 개선했다. 이 해상도에서는 StyleGAN-XL이 2.41을 기록했으므로 모델 계열에 따라 비교 결론이 달라진다. 또한 표 3은 기존 연구와 조건을 맞추기 위해 실제 이미지 1,000장으로 precision과 recall을 계산했다.
+
+![[assets/peebles-2023-scalable-diffusion-models-with-transformers/tab03.png]]
+*Table 3: ImageNet 512×512에서 모델별 생성 품질과 다양성 (Peebles와 Xie, 2023, p.9)*
 
 ### 추론 단계 수와 이미지당 연산 예산
 
