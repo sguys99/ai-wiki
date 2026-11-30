@@ -207,4 +207,4 @@ William Peebles와 Saining Xie가 ICCV 2023에 발표한 논문의 CVF 공개본
 | fig10 | 9 | 이미지당 샘플링 연산량과 FID를 모델 크기별로 비교한 결과 | caption-region | 보관 |
 | tab01 | 5 | 패치 한 변이 4일 때 네 모델의 깊이와 너비 및 연산량 | table-region | 보관 |
 | tab02 | 9 | ImageNet 256×256에서 모델별 생성 품질과 다양성 | manual | 위키 수록 |
-| tab03 | 9 | ImageNet 512×512에서 모델별 생성 품질과 다양성 | manual | 보관 |
+| tab03 | 9 | ImageNet 512×512에서 모델별 생성 품질과 다양성 | manual | 위키 수록 |
