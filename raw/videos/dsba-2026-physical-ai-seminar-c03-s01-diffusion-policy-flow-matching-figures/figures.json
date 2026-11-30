@@ -1,0 +1,112 @@
+[
+  {
+    "id": "slide11",
+    "label": "Slide 11",
+    "kind": "figure",
+    "file": "slide11.png",
+    "timestamp": "08:29",
+    "strategy": "keyframe",
+    "caption": "매번 우회 방향을 다시 고를 때와 여러 동작을 한 경로로 생성할 때의 차이",
+    "curated": true
+  },
+  {
+    "id": "slide18",
+    "label": "Slide 18",
+    "kind": "figure",
+    "file": "slide18.png",
+    "timestamp": "13:49",
+    "strategy": "keyframe",
+    "caption": "서로 다른 초기 노이즈에서 출발한 샘플이 −1과 +1 주변에 모이는 과정",
+    "curated": true
+  },
+  {
+    "id": "slide20",
+    "label": "Slide 20",
+    "kind": "figure",
+    "file": "slide20.png",
+    "timestamp": "15:44",
+    "strategy": "keyframe",
+    "caption": "한 번 계산한 카메라와 로봇 상태의 특징을 각 노이즈 제거 단계에 전달하는 구조",
+    "curated": true
+  },
+  {
+    "id": "slide26",
+    "label": "Slide 26",
+    "kind": "figure",
+    "file": "slide26.png",
+    "timestamp": "19:22",
+    "strategy": "keyframe",
+    "caption": "10Hz에서 최근 입력 2개, 예측 명령 16개, 실행 명령 8개가 차지하는 시간",
+    "curated": true
+  },
+  {
+    "id": "slide28",
+    "label": "Slide 28",
+    "kind": "figure",
+    "file": "slide28.png",
+    "timestamp": "21:15",
+    "strategy": "keyframe",
+    "caption": "Push-T와 Square에서 실행 길이와 입력 지연을 각각 바꾼 결과",
+    "curated": true
+  },
+  {
+    "id": "slide32",
+    "label": "Slide 32",
+    "kind": "figure",
+    "file": "slide32.png",
+    "timestamp": "23:28",
+    "strategy": "keyframe",
+    "caption": "네 가지 policy가 T자 블록에 접근할 때 선택한 경로",
+    "curated": true
+  },
+  {
+    "id": "slide36",
+    "label": "Slide 36",
+    "kind": "figure",
+    "file": "slide36.png",
+    "timestamp": "26:46",
+    "strategy": "keyframe",
+    "caption": "과제별 최고 성능과 마지막 체크포인트 10개의 평균 및 ToolHang의 예외",
+    "curated": true
+  },
+  {
+    "id": "slide37",
+    "label": "Slide 37",
+    "kind": "figure",
+    "file": "slide37.png",
+    "timestamp": "27:42",
+    "strategy": "keyframe",
+    "caption": "실제 로봇이 T자 블록을 미는 과정과 방법별 최종 위치",
+    "curated": true
+  },
+  {
+    "id": "slide43",
+    "label": "Slide 43",
+    "kind": "figure",
+    "file": "slide43.png",
+    "timestamp": "30:24",
+    "strategy": "keyframe",
+    "caption": "같은 중간점을 지나는 두 학습 경로와 그 지점에서의 평균 속도",
+    "curated": true
+  },
+  {
+    "id": "slide46",
+    "label": "Slide 46",
+    "kind": "figure",
+    "file": "slide46.png",
+    "timestamp": "32:37",
+    "strategy": "keyframe",
+    "caption": "ImageNet 32×32에서 모델 호출 횟수에 따른 적분 오차와 이미지 품질",
+    "curated": true
+  },
+  {
+    "id": "slide48",
+    "label": "Slide 48",
+    "kind": "figure",
+    "file": "slide48.png",
+    "timestamp": "33:22",
+    "strategy": "keyframe",
+    "caption": "π₀에서 카메라와 언어 조건을 받아 명령 50개를 생성하는 구조",
+    "curated": true
+  }
+]
