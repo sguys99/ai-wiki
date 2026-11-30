@@ -1,0 +1,162 @@
+[
+  {
+    "id": "slide11",
+    "label": "Slide 11",
+    "kind": "figure",
+    "file": "slide11.png",
+    "timestamp": "10:00",
+    "strategy": "keyframe",
+    "caption": "ALOHA 시연자가 양팔을 움직이는 장면과 학습한 로봇의 작업 예시",
+    "curated": true
+  },
+  {
+    "id": "slide15",
+    "label": "Slide 15",
+    "kind": "figure",
+    "file": "slide15.png",
+    "timestamp": "14:50",
+    "strategy": "keyframe",
+    "caption": "사람이 쥔 팔의 관절 각도를 작업용 팔에 전달하는 두 팔의 대응 관계",
+    "curated": false
+  },
+  {
+    "id": "slide16",
+    "label": "Slide 16",
+    "kind": "figure",
+    "file": "slide16.png",
+    "timestamp": "15:35",
+    "strategy": "keyframe",
+    "caption": "네 시점의 명령을 한 묶음으로 예측할 때 카메라를 다시 읽는 시점",
+    "curated": true
+  },
+  {
+    "id": "slide17",
+    "label": "Slide 17",
+    "kind": "figure",
+    "file": "slide17.png",
+    "timestamp": "17:25",
+    "strategy": "keyframe",
+    "caption": "서로 다른 시점에 만든 네 예측에서 같은 시점의 명령을 골라 평균하는 과정",
+    "curated": true
+  },
+  {
+    "id": "slide19",
+    "label": "Slide 19",
+    "kind": "figure",
+    "file": "slide19.png",
+    "timestamp": "21:30",
+    "strategy": "keyframe",
+    "caption": "ACT에서 카메라 네 대의 영상과 관절 위치, 시연 스타일이 명령 묶음으로 바뀌는 경로",
+    "curated": true
+  },
+  {
+    "id": "slide22",
+    "label": "Slide 22",
+    "kind": "figure",
+    "file": "slide22.png",
+    "timestamp": "23:35",
+    "strategy": "keyframe",
+    "caption": "큐브 전달과 양손 삽입 시뮬레이션 및 지퍼백과 배터리 실물 과제의 단계별 성공률",
+    "curated": false
+  },
+  {
+    "id": "slide23",
+    "label": "Slide 23",
+    "kind": "figure",
+    "file": "slide23.png",
+    "timestamp": "25:15",
+    "strategy": "keyframe",
+    "caption": "컵 뚜껑, 벨크로, 테이프, 신발 과제에서 마지막 단계까지 도달한 비율",
+    "curated": false
+  },
+  {
+    "id": "slide24",
+    "label": "Slide 24",
+    "kind": "figure",
+    "file": "slide24.png",
+    "timestamp": "26:10",
+    "strategy": "keyframe",
+    "caption": "예측 길이를 1스텝에서 400스텝까지 바꾼 시뮬레이션의 평균 성공률",
+    "curated": true
+  },
+  {
+    "id": "slide33",
+    "label": "Slide 33",
+    "kind": "figure",
+    "file": "slide33.png",
+    "timestamp": "32:20",
+    "strategy": "keyframe",
+    "caption": "양손으로 팔을 조종하고 허리로 이동 베이스를 미는 시연 장치",
+    "curated": true
+  },
+  {
+    "id": "slide34",
+    "label": "Slide 34",
+    "kind": "figure",
+    "file": "slide34.png",
+    "timestamp": "34:30",
+    "strategy": "keyframe",
+    "caption": "팔의 목표 위치와 베이스 속도로 구성한 16차원 명령과 베이스 지연 보정",
+    "curated": true
+  },
+  {
+    "id": "slide35",
+    "label": "Slide 35",
+    "kind": "figure",
+    "file": "slide35.png",
+    "timestamp": "36:25",
+    "strategy": "keyframe",
+    "caption": "고정형과 이동형 데이터를 함께 학습할 때 카메라와 출력 차원을 맞추는 방법",
+    "curated": true
+  },
+  {
+    "id": "slide37",
+    "label": "Slide 37",
+    "kind": "figure",
+    "file": "slide37.png",
+    "timestamp": "38:25",
+    "strategy": "keyframe",
+    "caption": "고정형 데이터를 함께 썼을 때 일곱 이동 과제의 최종 성공률 변화",
+    "curated": true
+  },
+  {
+    "id": "slide38",
+    "label": "Slide 38",
+    "kind": "figure",
+    "file": "slide38.png",
+    "timestamp": "39:15",
+    "strategy": "keyframe",
+    "caption": "엘리베이터 버튼, 수도꼭지, 의자 등 개별 단계에서 달라진 성공률",
+    "curated": true
+  },
+  {
+    "id": "slide39",
+    "label": "Slide 39",
+    "kind": "figure",
+    "file": "slide39.png",
+    "timestamp": "40:40",
+    "strategy": "keyframe",
+    "caption": "와인잔과 의자 과제에서 세 방법에 고정형 데이터를 추가했을 때의 성공률",
+    "curated": true
+  },
+  {
+    "id": "slide40",
+    "label": "Slide 40",
+    "kind": "figure",
+    "file": "slide40.png",
+    "timestamp": "41:15",
+    "strategy": "keyframe",
+    "caption": "와인잔 과제에서 시연 수, 고정형 데이터 비율, 학습 순서를 바꾼 결과",
+    "curated": true
+  },
+  {
+    "id": "slide44",
+    "label": "Slide 44",
+    "kind": "figure",
+    "file": "slide44.png",
+    "timestamp": "44:20",
+    "strategy": "keyframe",
+    "caption": "두 연구의 자율 평가 범위와 연구진의 해석 및 사람이 조종한 시연의 구분",
+    "curated": false
+  }
+]

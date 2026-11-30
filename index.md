@@ -139,6 +139,7 @@ VLA, world model, robot learning, sim2real 등 물리 세계와 상호작용하�
 - [[physical-ai/kim-2026-silicon-valley-rfm-part-2|실리콘밸리 RFM 기술 및 현황 2편 (Kim & Kim)]]: VLM에서 VLA로 이어지는 개념을 LLM 원리에서 풀어낸 LinkedIn 연재 2편. Single Model과 Dual System 두 구조를 대비한다 (2026, article)
 - [[physical-ai/dsba-2026-physical-ai-seminar-ch1-quick-tour|피지컬AI 빠르게 둘러보기 (DSBA 세미나 Ch.1)]]: VLA와 world model 중심으로 네 병목, 기본 구성 요소, 기업 진영, 확장 방향을 73장 슬라이드로 훑는 한국어 55분 강의. 슬라이드 20장 임베드 (2026, video)
 - [[physical-ai/dsba-2026-physical-ai-seminar-c02-s01-rt-1-rt-2|RT-1과 RT-2 (DSBA 세미나 C02-S01)]]: 로봇 명령의 256개 구간 표현, RT-1의 실시간 제어, RT-2의 웹 지식 전이를 강의 화면과 평가 조건별 성공률로 비교한다. (2026, video)
+- [[physical-ai/dsba-2026-physical-ai-seminar-c02-s03-act-aloha-mobile-aloha|ACT와 Mobile ALOHA (DSBA C02-S03)]]: 양팔 명령을 묶어 예측하는 방법과 고정형 시연이 이동 과제 성공률에 미친 효과를 슬라이드 12장으로 설명한다. (2026, video)
 - [[physical-ai/dsba-2026-physical-ai-seminar-c03-s01-diffusion-policy-flow-matching|Diffusion Policy와 flow matching (DSBA C03-S01)]]: 우회 경로 학습, 명령 묶음의 재계획, π₀의 속도 예측을 슬라이드 11장으로 설명한다. (2026, video)
 - [[physical-ai/dsba-2026-physical-ai-seminar-c03-s02-dit-fast|DiT와 FAST (DSBA 세미나 C03-S02)]]: DiT의 조건 주입과 이미지 생성 실험, FAST의 로봇 명령 압축과 과제별 성능을 강의 화면 13장으로 살펴본다. (2026, video)
 - [[physical-ai/engiuniverse-2025-14-key-physical-ai-papers|Physical AI 핵심 논문 14편 리뷰 (엥지유니버스)]]: RT-1 이후 3년의 VLA 연구를 네 단계로 배열한 한국어 27분 총결산 영상. 성능 비교가 아니라 계보를 훑는 지도로 쓴다 (2025, video)
