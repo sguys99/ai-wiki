@@ -144,7 +144,7 @@ figures:
 
 이 글은 서울대학교 산업공학과 DSBA 연구실 이준기 박사과정의 37분 57초 발표를 정리한 시리즈 3편이다. [[physical-ai/dsba-2026-physical-ai-seminar-ch1-quick-tour|1편의 전체 지도]]에서는 로봇이 센서 입력을 읽고 다음 제어 명령인 action을 내는 과정을 살폈다. [[physical-ai/dsba-2026-physical-ai-seminar-c02-s01-rt-1-rt-2|2편의 RT-1과 RT-2]]에서는 연속값의 범위를 256개 구간으로 나눠 한 시점의 명령을 차원별 토큰으로 나타냈다. FAST는 여러 시점에 걸친 동작 하나를 토큰으로 나타낼 때도 이 방식을 그대로 쓸 수 있는지 실험한다.
 
-커리큘럼에서 이 발표는 **3장 2회차(C03-S02)**다. 3장 1회차에서 다룬 Diffusion Policy와 flow matching을 짧게 복습한 다음 네트워크 구조와 토큰화를 살펴본다. 이어지는 C03-S03은 입력을 2D에서 3D로 바꾸는 경우를 다룬다. [C03-S02 강의 계획](https://uye01.github.io/physical-ai-curriculum-2026/#c03-s02)
+커리큘럼에서 이 발표는 **3장 2회차(C03-S02)**다. 3장 1회차에서 다룬 Diffusion Policy와 flow matching을 짧게 복습한 다음 네트워크 구조와 토큰화를 살펴본다. 이어지는 [[physical-ai/dsba-2026-physical-ai-seminar-c03-s03-dp3-idp3|C03-S03]]은 입력을 2D에서 3D로 바꾸는 경우를 다룬다. [C03-S02 강의 계획](https://uye01.github.io/physical-ai-curriculum-2026/#c03-s02)
 
 | 설계할 때의 질문 | 이 강의에서 고정하거나 바꾼 요소 | 근거를 확인할 구간 |
 |---|---|---|
@@ -312,6 +312,7 @@ FAST의 입력인 action chunk는 여러 시점의 제어 명령을 실행 순�
 
 - [[physical-ai/dsba-2026-physical-ai-seminar-ch1-quick-tour|1편. 피지컬 AI 빠르게 둘러보기]]에서 데이터와 실시간 제어의 제약을 함께 볼 수 있다.
 - [[physical-ai/dsba-2026-physical-ai-seminar-c02-s01-rt-1-rt-2|2편. RT-1과 RT-2]]에서 한 시점의 action을 구간별로 예측하는 방법을 다룬다.
+- [[physical-ai/dsba-2026-physical-ai-seminar-c03-s03-dp3-idp3|DSBA 세미나 C03-S03]]에서는 같은 생성 구조에 2D 이미지 대신 point cloud를 입력하는 경우를 다룬다.
 - [[physical-ai/kim-2024-openvla-an-open-source-vision-language-action-model|OpenVLA]]는 FAST 적용 전의 명령 표현과 모델 구조를 설명한다.
 - [[physical-ai/black-2024-pi0-a-vision-language-action-flow-model|π₀]]에서 flow matching 기반 연속 명령 생성 과정을 따라갈 수 있다.
 

@@ -1,0 +1,362 @@
+[
+  {
+    "id": "slide03",
+    "label": "Slide 3",
+    "kind": "figure",
+    "file": "slide03.png",
+    "timestamp": "01:22",
+    "strategy": "keyframe",
+    "caption": "두 논문의 입력 표현 변화와 고정 카메라 및 머리 카메라 실험 장면",
+    "curated": false
+  },
+  {
+    "id": "slide04",
+    "label": "Slide 4",
+    "kind": "figure",
+    "file": "slide04.png",
+    "timestamp": "01:59",
+    "strategy": "keyframe",
+    "caption": "단일 시점 point cloud를 64차원 특징으로 압축해 조건으로 쓰는 DP3 개요",
+    "curated": false
+  },
+  {
+    "id": "slide05",
+    "label": "Slide 5",
+    "kind": "figure",
+    "file": "slide05.png",
+    "timestamp": "02:41",
+    "strategy": "keyframe",
+    "caption": "iDP3의 요약 수치와 humanoid 시스템 구성",
+    "curated": false
+  },
+  {
+    "id": "slide07",
+    "label": "Slide 7",
+    "kind": "figure",
+    "file": "slide07.png",
+    "timestamp": "03:33",
+    "strategy": "keyframe",
+    "caption": "observation을 조건으로 노이즈에서 action sequence를 반복 정제하는 Diffusion Policy 흐름",
+    "curated": true
+  },
+  {
+    "id": "slide08",
+    "label": "Slide 8",
+    "kind": "figure",
+    "file": "slide08.png",
+    "timestamp": "04:34",
+    "strategy": "keyframe",
+    "caption": "시연 수에 따른 2D 이미지 기반 policy의 성공률 곡선과 한계",
+    "curated": false
+  },
+  {
+    "id": "slide09",
+    "label": "Slide 9",
+    "kind": "figure",
+    "file": "slide09.png",
+    "timestamp": "05:23",
+    "strategy": "keyframe",
+    "caption": "RGB-D, point cloud, voxel의 차이와 색 유무에 따른 point cloud 예시",
+    "curated": true
+  },
+  {
+    "id": "slide10",
+    "label": "Slide 10",
+    "kind": "figure",
+    "file": "slide10.png",
+    "timestamp": "06:14",
+    "strategy": "keyframe",
+    "caption": "depth에서 point cloud와 3D encoder를 거쳐 Diffusion Policy로 이어지는 DP3의 가설",
+    "curated": false
+  },
+  {
+    "id": "slide13",
+    "label": "Slide 13",
+    "kind": "figure",
+    "file": "slide13.png",
+    "timestamp": "08:01",
+    "strategy": "keyframe",
+    "caption": "MetaWorld Reach에서 시연 5개로 학습한 네 방법의 목표 도달 성공 위치",
+    "curated": true
+  },
+  {
+    "id": "slide14",
+    "label": "Slide 14",
+    "kind": "figure",
+    "file": "slide14.png",
+    "timestamp": "08:55",
+    "strategy": "keyframe",
+    "caption": "crop, FPS, 점별 MLP, max pooling으로 64차원 특징을 만드는 DP3 Perception",
+    "curated": true
+  },
+  {
+    "id": "slide15",
+    "label": "Slide 15",
+    "kind": "figure",
+    "file": "slide15.png",
+    "timestamp": "10:18",
+    "strategy": "keyframe",
+    "caption": "원래 action을 복원하는 학습과 DDIM 10회 추론, 4 step 예측 후 3 step 실행",
+    "curated": true
+  },
+  {
+    "id": "slide16",
+    "label": "Slide 16",
+    "kind": "figure",
+    "file": "slide16.png",
+    "timestamp": "11:33",
+    "strategy": "keyframe",
+    "caption": "시뮬레이션 72개 작업과 실제 로봇 4개 작업의 실험 설정",
+    "curated": false
+  },
+  {
+    "id": "slide17",
+    "label": "Slide 17",
+    "kind": "figure",
+    "file": "slide17.png",
+    "timestamp": "12:39",
+    "strategy": "keyframe",
+    "caption": "10개 도메인 묶음별 DP3와 이미지 Diffusion Policy의 성공률",
+    "curated": true
+  },
+  {
+    "id": "slide18",
+    "label": "Slide 18",
+    "kind": "figure",
+    "file": "slide18.png",
+    "timestamp": "13:49",
+    "strategy": "keyframe",
+    "caption": "10개 작업에서 시연 1개부터 50개까지 늘렸을 때의 성공률 곡선",
+    "curated": true
+  },
+  {
+    "id": "slide19",
+    "label": "Slide 19",
+    "kind": "figure",
+    "file": "slide19.png",
+    "timestamp": "14:43",
+    "strategy": "keyframe",
+    "caption": "Franka 팔과 Allegro hand로 수행한 실제 로봇 작업 4종의 진행 과정",
+    "curated": false
+  },
+  {
+    "id": "slide20",
+    "label": "Slide 20",
+    "kind": "figure",
+    "file": "slide20.png",
+    "timestamp": "15:15",
+    "strategy": "keyframe",
+    "caption": "실제 로봇 4개 작업에서 DP3, 이미지 DP, depth DP의 성공률",
+    "curated": true
+  },
+  {
+    "id": "slide21",
+    "label": "Slide 21",
+    "kind": "figure",
+    "file": "slide21.png",
+    "timestamp": "16:07",
+    "strategy": "keyframe",
+    "caption": "새 위치 5곳과 새 색 5개에 대한 일반화 시험 결과",
+    "curated": false
+  },
+  {
+    "id": "slide22",
+    "label": "Slide 22",
+    "kind": "figure",
+    "file": "slide22.png",
+    "timestamp": "16:45",
+    "strategy": "keyframe",
+    "caption": "새 물체 5개와 새 viewpoint 3개에 대한 일반화 시험 결과",
+    "curated": true
+  },
+  {
+    "id": "slide23",
+    "label": "Slide 23",
+    "kind": "figure",
+    "file": "slide23.png",
+    "timestamp": "17:30",
+    "strategy": "keyframe",
+    "caption": "여섯 작업에서 입력 표현 6종을 비교한 성공률 표",
+    "curated": true
+  },
+  {
+    "id": "slide24",
+    "label": "Slide 24",
+    "kind": "figure",
+    "file": "slide24.png",
+    "timestamp": "18:33",
+    "strategy": "keyframe",
+    "caption": "crop, LayerNorm, sample prediction 등 설계 요소를 하나씩 뺀 ablation 결과",
+    "curated": true
+  },
+  {
+    "id": "slide26",
+    "label": "Slide 26",
+    "kind": "figure",
+    "file": "slide26.png",
+    "timestamp": "19:31",
+    "strategy": "keyframe",
+    "caption": "단일 장면에서 학습해 다양한 장면에 배치하는 iDP3 시스템 구성",
+    "curated": true
+  },
+  {
+    "id": "slide27",
+    "label": "Slide 27",
+    "kind": "figure",
+    "file": "slide27.png",
+    "timestamp": "20:05",
+    "strategy": "keyframe",
+    "caption": "teleoperation 범위, 일반화 항목, 실제 평가 episode 수를 비교한 관련 연구 표",
+    "curated": false
+  },
+  {
+    "id": "slide28",
+    "label": "Slide 28",
+    "kind": "figure",
+    "file": "slide28.png",
+    "timestamp": "20:43",
+    "strategy": "keyframe",
+    "caption": "고정 tabletop과 humanoid에서 달라지는 카메라 및 데이터 조건",
+    "curated": true
+  },
+  {
+    "id": "slide29",
+    "label": "Slide 29",
+    "kind": "figure",
+    "file": "slide29.png",
+    "timestamp": "21:51",
+    "strategy": "keyframe",
+    "caption": "한 장면 수집과 학습 후 처음 보는 장면에 배치하는 연구 목표",
+    "curated": false
+  },
+  {
+    "id": "slide30",
+    "label": "Slide 30",
+    "kind": "figure",
+    "file": "slide30.png",
+    "timestamp": "22:31",
+    "strategy": "keyframe",
+    "caption": "세 가지 문제와 대응 설계를 짝지은 iDP3 방법 개요",
+    "curated": false
+  },
+  {
+    "id": "slide31",
+    "label": "Slide 31",
+    "kind": "figure",
+    "file": "slide31.png",
+    "timestamp": "23:23",
+    "strategy": "keyframe",
+    "caption": "camera frame 좌표와 voxel sampling, uniform sampling으로 4096점을 만드는 과정",
+    "curated": true
+  },
+  {
+    "id": "slide32",
+    "label": "Slide 32",
+    "kind": "figure",
+    "file": "slide32.png",
+    "timestamp": "24:49",
+    "strategy": "keyframe",
+    "caption": "pyramid convolutional encoder와 16 step 목표 관절 위치 예측 구조",
+    "curated": true
+  },
+  {
+    "id": "slide33",
+    "label": "Slide 33",
+    "kind": "figure",
+    "file": "slide33.png",
+    "timestamp": "26:03",
+    "strategy": "keyframe",
+    "caption": "humanoid의 Pick&Place, Pour, Wipe 작업과 소량 시연 실험 설정",
+    "curated": false
+  },
+  {
+    "id": "slide34",
+    "label": "Slide 34",
+    "kind": "figure",
+    "file": "slide34.png",
+    "timestamp": "27:12",
+    "strategy": "keyframe",
+    "caption": "학습 장면 네 조건에서 baseline별 성공 횟수와 시도 횟수",
+    "curated": true
+  },
+  {
+    "id": "slide35",
+    "label": "Slide 35",
+    "kind": "figure",
+    "file": "slide35.png",
+    "timestamp": "28:16",
+    "strategy": "keyframe",
+    "caption": "입력 점 수 1024개부터 8192개까지의 성공 횟수 비교",
+    "curated": false
+  },
+  {
+    "id": "slide36",
+    "label": "Slide 36",
+    "kind": "figure",
+    "file": "slide36.png",
+    "timestamp": "29:02",
+    "strategy": "keyframe",
+    "caption": "시각 encoder 구성 네 가지에 따른 성공 횟수 비교",
+    "curated": false
+  },
+  {
+    "id": "slide37",
+    "label": "Slide 37",
+    "kind": "figure",
+    "file": "slide37.png",
+    "timestamp": "29:48",
+    "strategy": "keyframe",
+    "caption": "prediction horizon 4 step부터 32 step까지의 성공 횟수 비교",
+    "curated": true
+  },
+  {
+    "id": "slide38",
+    "label": "Slide 38",
+    "kind": "figure",
+    "file": "slide38.png",
+    "timestamp": "30:42",
+    "strategy": "keyframe",
+    "caption": "학습 장면과 새 물체, 새 시점, 새 장면에서 iDP3와 이미지 DP 비교",
+    "curated": true
+  },
+  {
+    "id": "slide39",
+    "label": "Slide 39",
+    "kind": "figure",
+    "file": "slide39.png",
+    "timestamp": "31:43",
+    "strategy": "keyframe",
+    "caption": "카메라가 크게 움직여도 물체를 잡는 iDP3와 실패하는 이미지 DP",
+    "curated": true
+  },
+  {
+    "id": "slide40",
+    "label": "Slide 40",
+    "kind": "figure",
+    "file": "slide40.png",
+    "timestamp": "32:30",
+    "strategy": "keyframe",
+    "caption": "물체 일반화 시험에 쓴 학습하지 않은 컵과 병",
+    "curated": false
+  },
+  {
+    "id": "slide41",
+    "label": "Slide 41",
+    "kind": "figure",
+    "file": "slide41.png",
+    "timestamp": "33:07",
+    "strategy": "keyframe",
+    "caption": "여러 장면에서의 iDP3 실행 예와 이미지 DP의 떨림 및 놓침 사례",
+    "curated": true
+  },
+  {
+    "id": "slide43",
+    "label": "Slide 43",
+    "kind": "figure",
+    "file": "slide43.png",
+    "timestamp": "33:56",
+    "strategy": "keyframe",
+    "caption": "두 논문의 결론과 발표자 의견",
+    "curated": false
+  }
+]
