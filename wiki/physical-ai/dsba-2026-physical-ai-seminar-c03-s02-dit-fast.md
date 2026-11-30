@@ -163,6 +163,8 @@ Flow matching은 노이즈에서 데이터로 가는 경로 위의 값과 생성
 
 ## DiT가 이미지를 처리하는 과정
 
+세미나 전반부의 근거는 Peebles와 Xie의 [[llms/peebles-2023-scalable-diffusion-models-with-transformers|ICCV 2023 DiT 논문]]이다. 슬라이드 10의 패치 분할은 논문 그림 4, 슬라이드 22의 연산량과 FID 비교는 그림 8, 슬라이드 24의 해상도별 결과는 표 2와 3에 대응한다.
+
 ### 압축한 이미지에서 패치 토큰까지
 
 DiT의 출발점은 노이즈를 제거하는 단계마다 이미지의 모든 픽셀을 직접 처리하는 비용이다. VAE는 이미지를 작은 격자로 압축하고 이 격자에서 다시 이미지를 복원하는 모델이다. 그 중간 표현을 latent라고 한다. DiT 실험은 Stable Diffusion에서 가져온 VAE를 고정하고 압축한 격자에서 diffusion을 학습한다.

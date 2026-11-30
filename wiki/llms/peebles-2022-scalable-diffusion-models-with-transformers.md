@@ -520,6 +520,7 @@ DiT의 위치는 관련 연구를 계열별로 놓고 보면 분명해진다. Tr
 
 ## 관련 페이지
 
+- [[llms/peebles-2023-scalable-diffusion-models-with-transformers|DiT의 ICCV 2023 출판본]]에서 DSBA 세미나가 인용한 그림과 표를 확인할 수 있다.
 - [[llms/rombach-2022-high-resolution-image-synthesis-with-latent]]: DiT가 그대로 빌려 쓰는 latent diffusion 틀과 Stable Diffusion VAE의 원 논문. DiT는 이 틀의 U-Net backbone만 Transformer로 바꾸며, Table 2의 LDM-4-G(FID 3.60)가 직접 비교 대상이다.
 - [[llms/lipman-2022-flow-matching-for-generative-modeling]]: DDPM과 다른 학습 목표로 생성 모델을 학습하는 같은 시기의 논문. DiT 논문은 이를 인용하지 않지만, 아래 π0 페이지에서 DiT 구조와 flow matching이 한 모델 안에서 결합된다.
 - [[physical-ai/black-2024-pi0-a-vision-language-action-flow-model]]: π0-small의 action expert가 DiT 구조와 adaLN-Zero 방식의 timestep 주입을 채택한 VLA 논문. 이미지 생성용 backbone이 로봇 action 생성으로 옮겨간 사례다.

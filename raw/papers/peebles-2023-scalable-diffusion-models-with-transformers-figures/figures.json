@@ -1,0 +1,359 @@
+[
+  {
+    "id": "fig01",
+    "label": "Figure 1",
+    "kind": "figure",
+    "file": "assets/peebles-2023-scalable-diffusion-models-with-transformers/fig01.png",
+    "raw": "raw/papers/peebles-2023-scalable-diffusion-models-with-transformers-figures/fig01.png",
+    "page": 1,
+    "caption": "Figure 1: Diffusion models with transformer backbones achieve state-of-the-art image quality. We show selected sam- ples from two of our class-conditional DiT-XL/2 models trained on ImageNet at 512 ⇥ 512 and 256 ⇥ 256 resolution.",
+    "bbox": [
+      43.71,
+      144.67,
+      551.37,
+      487.11
+    ],
+    "bbox_norm": [
+      0.0714,
+      0.1827,
+      0.9009,
+      0.615
+    ],
+    "dpi": 300,
+    "area_frac": 0.359,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/peebles-2023-scalable-diffusion-models-with-transformers-figures/_overlay/p01.png"
+  },
+  {
+    "id": "fig02",
+    "label": "Figure 2",
+    "kind": "figure",
+    "file": "assets/peebles-2023-scalable-diffusion-models-with-transformers/fig02.png",
+    "raw": "raw/papers/peebles-2023-scalable-diffusion-models-with-transformers-figures/fig02.png",
+    "page": 2,
+    "caption": "Figure 2: ImageNet generation with Diffusion Transformers (DiTs). Bubble area indicates the ﬂops of the diffusion model. Left: FID-50K (lower is better) of our DiT models at 400K training iterations. Performance steadily improves in FID as model ﬂops increase. Right: Our best model, DiT-XL/2, is com",
+    "bbox": [
+      44.11,
+      66.0,
+      551.11,
+      269.36
+    ],
+    "bbox_norm": [
+      0.0721,
+      0.0833,
+      0.9005,
+      0.3401
+    ],
+    "dpi": 300,
+    "area_frac": 0.213,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/peebles-2023-scalable-diffusion-models-with-transformers-figures/_overlay/p02.png"
+  },
+  {
+    "id": "fig03",
+    "label": "Figure 3",
+    "kind": "figure",
+    "file": "assets/peebles-2023-scalable-diffusion-models-with-transformers/fig03.png",
+    "raw": "raw/papers/peebles-2023-scalable-diffusion-models-with-transformers-figures/fig03.png",
+    "page": 3,
+    "caption": "Figure 3: The Diffusion Transformer (DiT) architecture. Left: We train conditional latent DiT models. The input latent is decomposed into patches and processed by several DiT blocks. Right: Details of our DiT blocks. We experiment with variants of standard transformer blocks that incorporate conditi",
+    "bbox": [
+      44.11,
+      55.04,
+      559.86,
+      285.22
+    ],
+    "bbox_norm": [
+      0.0721,
+      0.0695,
+      0.9148,
+      0.3601
+    ],
+    "dpi": 300,
+    "area_frac": 0.245,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/peebles-2023-scalable-diffusion-models-with-transformers-figures/_overlay/p03.png"
+  },
+  {
+    "id": "fig04",
+    "label": "Figure 4",
+    "kind": "figure",
+    "file": "assets/peebles-2023-scalable-diffusion-models-with-transformers/fig04.png",
+    "raw": "raw/papers/peebles-2023-scalable-diffusion-models-with-transformers-figures/fig04.png",
+    "page": 4,
+    "caption": "Figure 4: Input speciﬁcations for DiT. Given patch size p ⇥ p , a spatial representation (the noised latent from the VAE) of shape I ⇥ I ⇥ C is “patchiﬁed” into a sequence of length T = ( I/p ) 2 with hidden dimension d . A smaller patch size p results in a longer sequence length and thus more Gﬂops",
+    "bbox": [
+      319.33,
+      66.0,
+      532.15,
+      236.77
+    ],
+    "bbox_norm": [
+      0.5218,
+      0.0833,
+      0.8695,
+      0.299
+    ],
+    "dpi": 300,
+    "area_frac": 0.075,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/peebles-2023-scalable-diffusion-models-with-transformers-figures/_overlay/p04.png"
+  },
+  {
+    "id": "fig05",
+    "label": "Figure 5",
+    "kind": "figure",
+    "file": "assets/peebles-2023-scalable-diffusion-models-with-transformers/fig05.png",
+    "raw": "raw/papers/peebles-2023-scalable-diffusion-models-with-transformers-figures/fig05.png",
+    "page": 5,
+    "caption": "Figure 5: Comparing different conditioning strategies. adaLN-Zero outperforms cross-attention and in-context conditioning at all stages of training.",
+    "bbox": [
+      55.92,
+      66.0,
+      280.55,
+      237.47
+    ],
+    "bbox_norm": [
+      0.0914,
+      0.0833,
+      0.4584,
+      0.2998
+    ],
+    "dpi": 300,
+    "area_frac": 0.079,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/peebles-2023-scalable-diffusion-models-with-transformers-figures/_overlay/p05.png"
+  },
+  {
+    "id": "fig06",
+    "label": "Figure 6",
+    "kind": "figure",
+    "file": "assets/peebles-2023-scalable-diffusion-models-with-transformers/fig06.png",
+    "raw": "raw/papers/peebles-2023-scalable-diffusion-models-with-transformers-figures/fig06.png",
+    "page": 6,
+    "caption": "Figure 6: Scaling the DiT model improves FID at all stages of training. We show FID-50K over training iterations for 12 of our DiT models. Top row: We compare FID holding patch size constant. Bottom row: We compare FID holding model size constant. Scaling the transformer backbone yields better gener",
+    "bbox": [
+      44.11,
+      66.0,
+      551.12,
+      263.62
+    ],
+    "bbox_norm": [
+      0.0721,
+      0.0833,
+      0.9005,
+      0.3329
+    ],
+    "dpi": 300,
+    "area_frac": 0.207,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/peebles-2023-scalable-diffusion-models-with-transformers-figures/_overlay/p06.png",
+    "duplicate_pages": [
+      8
+    ]
+  },
+  {
+    "id": "fig07",
+    "label": "Figure 7",
+    "kind": "figure",
+    "file": "assets/peebles-2023-scalable-diffusion-models-with-transformers/fig07.png",
+    "raw": "raw/papers/peebles-2023-scalable-diffusion-models-with-transformers-figures/fig07.png",
+    "page": 7,
+    "caption": "Figure 7: Increasing transformer forward pass Gﬂops increases sample quality. Best viewed zoomed-in. We sample from all 12 of our DiT models after 400K training steps using the same input latent noise and class label. Increasing the Gﬂops in the model—either by increasing transformer depth/width or ",
+    "bbox": [
+      40.51,
+      51.82,
+      555.58,
+      687.91
+    ],
+    "bbox_norm": [
+      0.0662,
+      0.0654,
+      0.9078,
+      0.8686
+    ],
+    "dpi": 300,
+    "area_frac": 0.676,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/peebles-2023-scalable-diffusion-models-with-transformers-figures/_overlay/p07.png"
+  },
+  {
+    "id": "fig08",
+    "label": "Figure 8",
+    "kind": "figure",
+    "file": "assets/peebles-2023-scalable-diffusion-models-with-transformers/fig08.png",
+    "raw": "raw/papers/peebles-2023-scalable-diffusion-models-with-transformers-figures/fig08.png",
+    "page": 8,
+    "caption": "Figure 8: Transformer Gﬂops are strongly correlated with FID. We plot the Gﬂops of each of our DiT models and each model’s FID-50K after 400K training steps.",
+    "bbox": [
+      44.11,
+      63.59,
+      292.36,
+      252.19
+    ],
+    "bbox_norm": [
+      0.0721,
+      0.0803,
+      0.4777,
+      0.3184
+    ],
+    "dpi": 300,
+    "area_frac": 0.097,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/peebles-2023-scalable-diffusion-models-with-transformers-figures/_overlay/p08.png"
+  },
+  {
+    "id": "fig09",
+    "label": "Figure 9",
+    "kind": "figure",
+    "file": "assets/peebles-2023-scalable-diffusion-models-with-transformers/fig09.png",
+    "raw": "raw/papers/peebles-2023-scalable-diffusion-models-with-transformers-figures/fig09.png",
+    "page": 8,
+    "caption": "Figure 9: Larger DiT models use large compute more efﬁciently. We plot FID as a function of training compute.",
+    "bbox": [
+      302.86,
+      65.49,
+      551.63,
+      252.19
+    ],
+    "bbox_norm": [
+      0.4949,
+      0.0827,
+      0.9014,
+      0.3184
+    ],
+    "dpi": 300,
+    "area_frac": 0.096,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/peebles-2023-scalable-diffusion-models-with-transformers-figures/_overlay/p08.png"
+  },
+  {
+    "id": "fig10",
+    "label": "Figure 10",
+    "kind": "figure",
+    "file": "assets/peebles-2023-scalable-diffusion-models-with-transformers/fig10.png",
+    "raw": "raw/papers/peebles-2023-scalable-diffusion-models-with-transformers-figures/fig10.png",
+    "page": 9,
+    "caption": "Figure 10: Scaled-up sampling compute does not com- pensate for a lack of model compute. We plot FID-10K of DiT models after 400K training iterations using [16, 32, 64, 128, 256, 1000] sampling steps against the total compute used to sample each image. Small models cannot close the performance gap w",
+    "bbox": [
+      302.86,
+      66.0,
+      551.11,
+      230.34
+    ],
+    "bbox_norm": [
+      0.4949,
+      0.0833,
+      0.9005,
+      0.2908
+    ],
+    "dpi": 300,
+    "area_frac": 0.084,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/peebles-2023-scalable-diffusion-models-with-transformers-figures/_overlay/p09.png"
+  },
+  {
+    "id": "tab01",
+    "label": "Table 1",
+    "kind": "table",
+    "file": "assets/peebles-2023-scalable-diffusion-models-with-transformers/tab01.png",
+    "raw": "raw/papers/peebles-2023-scalable-diffusion-models-with-transformers-figures/tab01.png",
+    "page": 5,
+    "caption": "Table 1: Details of DiT models. We follow ViT [ 10 ] model conﬁgurations for the Small (S), Base (B) and Large (L) variants; we also introduce an XLarge (XL) conﬁg as our largest model.",
+    "bbox": [
+      310.6,
+      66.36,
+      545.4,
+      136.95
+    ],
+    "bbox_norm": [
+      0.5075,
+      0.0838,
+      0.8912,
+      0.1729
+    ],
+    "dpi": 300,
+    "area_frac": 0.034,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/peebles-2023-scalable-diffusion-models-with-transformers-figures/_overlay/p05.png"
+  },
+  {
+    "id": "tab02",
+    "label": "Table 2",
+    "kind": "table",
+    "file": "assets/peebles-2023-scalable-diffusion-models-with-transformers/tab02.png",
+    "raw": "raw/papers/peebles-2023-scalable-diffusion-models-with-transformers-figures/tab02.png",
+    "page": 9,
+    "caption": "Table 2: Benchmarking class-conditional generation on ImageNet 256 ⇥ 256. DiT achieves state-of-the-art FID.",
+    "bbox": [
+      44.18,
+      66.86,
+      293.03,
+      254.69
+    ],
+    "bbox_norm": [
+      0.0722,
+      0.0844,
+      0.4788,
+      0.3216
+    ],
+    "dpi": 300,
+    "area_frac": 0.096,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/peebles-2023-scalable-diffusion-models-with-transformers-figures/_overlay/p09.png"
+  },
+  {
+    "id": "tab03",
+    "label": "Table 3",
+    "kind": "table",
+    "file": "assets/peebles-2023-scalable-diffusion-models-with-transformers/tab03.png",
+    "raw": "raw/papers/peebles-2023-scalable-diffusion-models-with-transformers-figures/tab03.png",
+    "page": 9,
+    "caption": "Table 3: Benchmarking class-conditional image gener- ation on ImageNet 512 ⇥ 512. Note that prior work [ 9 ] measures Precision and Recall using 1000 real samples for 512 ⇥ 512 resolution; for consistency, we do the same.",
+    "bbox": [
+      44.18,
+      281.5,
+      293.03,
+      409.92
+    ],
+    "bbox_norm": [
+      0.0722,
+      0.3554,
+      0.4788,
+      0.5176
+    ],
+    "dpi": 300,
+    "area_frac": 0.066,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/peebles-2023-scalable-diffusion-models-with-transformers-figures/_overlay/p09.png"
+  }
+]
