@@ -723,7 +723,7 @@ export function about(html, intro) {
   <article class="wiki-article prose">
     <header class="wiki-header">
       <p class="eyebrow wiki-eyebrow">프로젝트 소개</p>
-      <h1 class="wiki-title">${escapeHtml(SITE.title)} — 개인 AI 지식 베이스</h1>
+      <h1 class="wiki-title">${escapeHtml(SITE.title)}</h1>
       ${intro ? `<p class="wiki-meta about-lede">${escapeHtml(intro)}</p>` : ''}
     </header>
     ${html}
