@@ -50,6 +50,7 @@ Vector DB, RAG 인프라, embedding store (pgvector, Qdrant, Weaviate 등).
 - [[database/volcengine-openviking|OpenViking (repo)]]: 에이전트의 context를 viking:// 파일시스템 하나로 통합하고 directory recursive retrieval로 LoCoMo, tau2-bench 성능을 높인 context database (2026, repo)
 - [[database/nvidia-auto-ontology|NVIDIA/auto-ontology (repo)]]: DB 메타데이터에서 ontology를 생성하고 사람이 인증한 term과 SQL attribute로 에이전트가 검증된 SQL을 짜게 하는 context layer. MCP와 REST API로 노출한다 (2026, repo)
 - [[database/dsba-2026-dsba-study-ontology-knowledge-graph|DSBA ontology와 지식 그래프 입문]]: 학생, 교수, 학교를 연결하는 예로 개체와 관계를 익히고 WordNet, UMLS, Schema.org를 강의 화면으로 살펴본다 (2026, video)
+- [[database/dsba-2026-dsba-study-ontology-knowledge-graph-s02-design-principles|DSBA ontology 설계 원칙과 FAIR 웹 공개]]: 6피트와 2야드로 Gruber의 설계 원칙을 익히고, 선수 데이터로 버전 변경 후에도 연결을 유지하는 법을 살펴본다 (2026, video)
 
 ## LLMs (llms)
 

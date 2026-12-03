@@ -1,0 +1,152 @@
+[
+  {
+    "id": "slide05",
+    "label": "Slide 5",
+    "kind": "figure",
+    "file": "frame-0132.png",
+    "timestamp": "01:32",
+    "strategy": "keyframe",
+    "caption": "사람과 학생의 분류 도식에서 박사과정 학생 Emily가 개별 데이터로 들어가는 자리",
+    "curated": true
+  },
+  {
+    "id": "slide16",
+    "label": "Slide 16",
+    "kind": "figure",
+    "file": "frame-0954.png",
+    "timestamp": "09:54",
+    "strategy": "keyframe",
+    "caption": "공유할 용어와 규칙을 검토하는 Gruber의 다섯 가지 설계 원칙",
+    "curated": true
+  },
+  {
+    "id": "slide19",
+    "label": "Slide 19",
+    "kind": "figure",
+    "file": "frame-1337.png",
+    "timestamp": "13:37",
+    "strategy": "keyframe",
+    "caption": "6피트와 2야드를 같은 길이로 다루기까지 물리량 정의를 세 번 고친 과정",
+    "curated": true
+  },
+  {
+    "id": "slide20",
+    "label": "Slide 20",
+    "kind": "figure",
+    "file": "frame-1525.png",
+    "timestamp": "15:25",
+    "strategy": "keyframe",
+    "caption": "출판 시점과 날짜 문자열을 구분해 연도와 연월 기록을 함께 보존하는 사례",
+    "curated": true
+  },
+  {
+    "id": "slide25",
+    "label": "Slide 25",
+    "kind": "figure",
+    "file": "frame-2020.png",
+    "timestamp": "20:20",
+    "strategy": "keyframe",
+    "caption": "주소 설계에서 문서화, 웹 공개, 통합 프레임워크로 이어지는 FAIR 출판 절차",
+    "curated": true
+  },
+  {
+    "id": "slide26",
+    "label": "Slide 26",
+    "kind": "figure",
+    "file": "frame-2154.png",
+    "timestamp": "21:54",
+    "strategy": "keyframe",
+    "caption": "월드컵 예시 주소에서 해시와 슬래시가 개별 항목을 가리키는 방식",
+    "curated": true
+  },
+  {
+    "id": "slide27",
+    "label": "Slide 27",
+    "kind": "figure",
+    "file": "frame-2339.png",
+    "timestamp": "23:39",
+    "strategy": "keyframe",
+    "caption": "Wikidata에서 손흥민의 이름과 숫자 식별자를 구분하는 예",
+    "curated": true
+  },
+  {
+    "id": "slide28",
+    "label": "Slide 28",
+    "kind": "figure",
+    "file": "frame-2440.png",
+    "timestamp": "24:40",
+    "strategy": "keyframe",
+    "caption": "버전을 클래스 주소에 포함해 이강인이 서로 다른 선수 클래스에 연결된 예",
+    "curated": true
+  },
+  {
+    "id": "slide29",
+    "label": "Slide 29",
+    "kind": "figure",
+    "file": "frame-2517.png",
+    "timestamp": "25:17",
+    "strategy": "keyframe",
+    "caption": "월드컵 ontology의 고정 주소에 버전별 주소와 버전 번호를 속성으로 붙인 예",
+    "curated": true
+  },
+  {
+    "id": "slide30",
+    "label": "Slide 30",
+    "kind": "figure",
+    "file": "frame-2555.png",
+    "timestamp": "25:55",
+    "strategy": "keyframe",
+    "caption": "이강인과 손흥민이 버전 없는 하나의 선수 클래스를 참조하는 예",
+    "curated": true
+  },
+  {
+    "id": "slide31",
+    "label": "Slide 31",
+    "kind": "figure",
+    "file": "frame-2649.png",
+    "timestamp": "26:49",
+    "strategy": "keyframe",
+    "caption": "ontology 전체의 라이선스, 작성자, 버전 이력을 기록하는 속성 표",
+    "curated": true
+  },
+  {
+    "id": "slide33",
+    "label": "Slide 33",
+    "kind": "figure",
+    "file": "frame-2748.png",
+    "timestamp": "27:48",
+    "strategy": "keyframe",
+    "caption": "각 용어의 이름과 정의, 사용 예시를 구분한 속성 표",
+    "curated": true
+  },
+  {
+    "id": "slide35",
+    "label": "Slide 35",
+    "kind": "figure",
+    "file": "frame-2958.png",
+    "timestamp": "29:58",
+    "strategy": "keyframe",
+    "caption": "클래스의 교집합과 합집합, 하위 클래스 관계를 표현한 다이어그램",
+    "curated": true
+  },
+  {
+    "id": "slide36",
+    "label": "Slide 36",
+    "kind": "figure",
+    "file": "frame-3056.png",
+    "timestamp": "30:56",
+    "strategy": "keyframe",
+    "caption": "요청 형식에 맞춰 응답하는 방법과 공개한 자료를 검색에 노출하는 방법",
+    "curated": true
+  },
+  {
+    "id": "slide37",
+    "label": "Slide 37",
+    "kind": "figure",
+    "file": "frame-3238.png",
+    "timestamp": "32:38",
+    "strategy": "keyframe",
+    "caption": "문서 생성과 오류 검사, 공개 작업을 지원하는 통합 도구의 화면",
+    "curated": true
+  }
+]
