@@ -359,6 +359,7 @@ RAG 응용, 도메인 적용 사례, 제품 패턴.
 - [[applications/vectorize-2026-gbrain-review-honest-assessment|GBrain Honest Assessment (Vectorize)]]: Vectorize.io가 GBrain을 10개 항목으로 채점한 리뷰. 강약점을 각 6가지로 나누고 단일 운영자 범위를 넘으면 맞지 않는다고 본다 (2026, article)
 - [[applications/mantena-2026-hermes-gbrain-setup-vps|Hermes + GBrain on AWS EC2 (Mantena)]]: AWS EC2 VPS에 GBrain을 설치하고 Hermes에게 ingest를 위임하는 4부 가이드. X Basic tier와 ngrok 없이 likes까지 모은다 (2026, article)
 - [[applications/techwealth-hub-2026-garry-tan-gbrain-explained|GBrain Explained (TechWealth Hub)]]: 공개 직후 올라온 5분 45초 3자 해설. 3-layer 구조와 brain agent loop, verification runbook을 압축한다 (2026, video)
+- [[applications/iusztin-2026-build-an-llm-wiki-from|Markdown 파일로 LLM 위키 만들기 (Paul Iusztin)]]: 원본 노트에서 개념 페이지를 만드는 기준, 인덱스를 따라 답을 찾는 순서, 질문을 다시 쓸 노트로 남기는 과정을 세 가지 실습으로 설명한다. (2026, article)
 - [[applications/liu-2026-rag-llm-wiki-or-gbrain|RAG, LLM Wiki, or GBrain? (Liu)]]: 에이전트가 하는 일이 retrieve인지 compile인지 act인지로 RAG, LLM Wiki, fat skills를 가르는 결정 프레임워크 에세이 (2026, article)
 - [[applications/safishamsi-graphify|safishamsi/graphify (repo)]]: 임의의 폴더를 읽어 knowledge graph로 만드는 Claude Code 스킬. 원본 직접 읽기 대비 질의당 토큰 71.5배 절감을 보고하고, 엣지마다 발견과 추측을 라벨로 구분한다 (2026, repo)
 - [[applications/graphify-labs-graphify|graphify (Graphify-Labs)]]: Claude Code에서 /graphify 한 줄로 임의 폴더를 knowledge graph로 바꾸는 스킬이자 CLI. README 본문은 safishamsi/graphify 스냅샷과 글자 단위로 같다 (2026, repo)
