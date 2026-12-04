@@ -1,0 +1,252 @@
+[
+  {
+    "id": "fig01",
+    "label": "Frame 03:37",
+    "kind": "figure",
+    "file": "fig01.png",
+    "timestamp": "03:37",
+    "strategy": "keyframe",
+    "caption": "디코더가 이전 출력과 인코더의 모든 위치를 조건으로 다음 토큰의 확률을 계산하는 구조",
+    "curated": true
+  },
+  {
+    "id": "fig02",
+    "label": "Frame 08:17",
+    "kind": "figure",
+    "file": "fig02.png",
+    "timestamp": "08:17",
+    "strategy": "keyframe",
+    "caption": "둘째 입력 위치가 두 value에 0.2와 0.8을 주고 나머지 세 위치를 가리는 계산",
+    "curated": true
+  },
+  {
+    "id": "fig03",
+    "label": "Frame 11:18",
+    "kind": "figure",
+    "file": "fig03.png",
+    "timestamp": "11:18",
+    "strategy": "keyframe",
+    "caption": "현재 번역문에서 만든 query와 원문에서 만든 key 및 value가 만나는 하위층",
+    "curated": true
+  },
+  {
+    "id": "fig04",
+    "label": "Frame 15:23",
+    "kind": "figure",
+    "file": "fig04.png",
+    "timestamp": "15:23",
+    "strategy": "keyframe",
+    "caption": "위치별 신경망과 잔차 연결을 포함한 디코더 블록의 반복",
+    "curated": true
+  },
+  {
+    "id": "fig05",
+    "label": "Frame 19:08",
+    "kind": "figure",
+    "file": "fig05.png",
+    "timestamp": "19:08",
+    "strategy": "keyframe",
+    "caption": "마지막 디코더 블록 위에 놓인 어휘 투영과 softmax",
+    "curated": true
+  },
+  {
+    "id": "fig06",
+    "label": "Frame 25:43",
+    "kind": "figure",
+    "file": "fig06.png",
+    "timestamp": "25:43",
+    "strategy": "keyframe",
+    "caption": "첫 단어 후보 두 개에서 뻗은 네 경로의 누적 확률 비교",
+    "curated": true
+  },
+  {
+    "id": "fig07",
+    "label": "Frame 28:50",
+    "kind": "figure",
+    "file": "fig07.png",
+    "timestamp": "28:50",
+    "strategy": "keyframe",
+    "caption": "영어 네 단어와 한국어 정답을 서로 다른 어휘에서 읽는 번역 예시",
+    "curated": true
+  },
+  {
+    "id": "fig08",
+    "label": "Frame 32:39",
+    "kind": "figure",
+    "file": "fig08.png",
+    "timestamp": "32:39",
+    "strategy": "keyframe",
+    "caption": "한 칸 이동한 입력 위에서 다섯 위치의 예측 분포와 정답을 짝짓는 학습",
+    "curated": true
+  },
+  {
+    "id": "fig09",
+    "label": "Frame 35:15",
+    "kind": "figure",
+    "file": "fig09.png",
+    "timestamp": "35:15",
+    "strategy": "keyframe",
+    "caption": "시작 토큰에서 얻은 첫 확률 분포와 첫 번째 선택",
+    "curated": true
+  },
+  {
+    "id": "fig10",
+    "label": "Frame 37:08",
+    "kind": "figure",
+    "file": "fig10.png",
+    "timestamp": "37:08",
+    "strategy": "keyframe",
+    "caption": "선택한 한국어 토큰을 입력으로 되돌려 종료 토큰까지 번역하는 과정",
+    "curated": true
+  },
+  {
+    "id": "fig11",
+    "label": "Frame 38:43",
+    "kind": "figure",
+    "file": "fig11.png",
+    "timestamp": "38:43",
+    "strategy": "keyframe",
+    "caption": "인코더와 교차 연결을 제거한 디코더 전용 구조",
+    "curated": true
+  },
+  {
+    "id": "fig12",
+    "label": "Frame 41:42",
+    "kind": "figure",
+    "file": "fig12.png",
+    "timestamp": "41:42",
+    "strategy": "keyframe",
+    "caption": "원문과 정답을 잇고 번역 위치의 손실을 구하는 디코더 전용 학습",
+    "curated": true
+  },
+  {
+    "id": "fig13",
+    "label": "Frame 43:29",
+    "kind": "figure",
+    "file": "fig13.png",
+    "timestamp": "43:29",
+    "strategy": "keyframe",
+    "caption": "영어 접두부 뒤에 한국어 토큰을 이어 쓰는 디코더 전용 추론",
+    "curated": true
+  },
+  {
+    "id": "fig14",
+    "label": "Frame 45:30",
+    "kind": "figure",
+    "file": "fig14.png",
+    "timestamp": "45:30",
+    "strategy": "keyframe",
+    "caption": "같은 시구에서 다음 단어를 예측하는 GPT와 가린 단어를 복원하는 BERT",
+    "curated": true
+  },
+  {
+    "id": "fig15",
+    "label": "Frame 46:59",
+    "kind": "figure",
+    "file": "fig15.png",
+    "timestamp": "46:59",
+    "strategy": "keyframe",
+    "caption": "어휘 점수를 온도로 나눈 뒤 확률 분포를 구하는 디코딩 식",
+    "curated": true
+  },
+  {
+    "id": "fig16",
+    "label": "Frame 50:40",
+    "kind": "figure",
+    "file": "fig16.png",
+    "timestamp": "50:40",
+    "strategy": "keyframe",
+    "caption": "두 문장의 토큰과 문장 구분 및 위치 임베딩을 더하는 BERT 입력",
+    "curated": true
+  },
+  {
+    "id": "fig17",
+    "label": "Frame 52:22",
+    "kind": "figure",
+    "file": "fig17.png",
+    "timestamp": "52:22",
+    "strategy": "keyframe",
+    "caption": "선택한 위치의 입력을 세 방식으로 바꾸고 원래 단어를 예측하는 학습",
+    "curated": true
+  },
+  {
+    "id": "fig18",
+    "label": "Frame 53:35",
+    "kind": "figure",
+    "file": "fig18.png",
+    "timestamp": "53:35",
+    "strategy": "keyframe",
+    "caption": "분류 토큰으로 두 번째 문장이 첫 문장 다음에 오는지 예측하는 과제",
+    "curated": true
+  },
+  {
+    "id": "fig19",
+    "label": "Frame 55:10",
+    "kind": "figure",
+    "file": "fig19.png",
+    "timestamp": "55:10",
+    "strategy": "keyframe",
+    "caption": "GPT-3의 문맥 길이와 모델 너비, 헤드 수, 학습 토큰 수",
+    "curated": true
+  },
+  {
+    "id": "fig20",
+    "label": "Frame 01:00:44",
+    "kind": "figure",
+    "file": "fig20.png",
+    "timestamp": "01:00:44",
+    "strategy": "keyframe",
+    "caption": "지도 데이터와 선호 데이터를 사용하는 학습 절차 및 갱신 범위 비교",
+    "curated": true
+  },
+  {
+    "id": "fig21",
+    "label": "Frame 01:02:37",
+    "kind": "figure",
+    "file": "fig21.png",
+    "timestamp": "01:02:37",
+    "strategy": "keyframe",
+    "caption": "동결한 가중치 옆에서 작은 두 행렬의 곱으로 변화를 학습하는 LoRA",
+    "curated": true
+  },
+  {
+    "id": "fig22",
+    "label": "Frame 01:03:48",
+    "kind": "figure",
+    "file": "fig22.png",
+    "timestamp": "01:03:48",
+    "strategy": "keyframe",
+    "caption": "어댑터 내부의 축소와 확장 투영을 건너뛰는 잔차 경로",
+    "curated": true
+  },
+  {
+    "id": "fig23",
+    "label": "Frame 01:10:56",
+    "kind": "figure",
+    "file": "fig23.png",
+    "timestamp": "01:10:56",
+    "strategy": "keyframe",
+    "caption": "이미지 패치를 벡터로 투영하고 분류 토큰의 출력으로 클래스를 예측하는 ViT",
+    "curated": true
+  },
+  {
+    "id": "fig24",
+    "label": "Frame 01:12:50",
+    "kind": "figure",
+    "file": "fig24.png",
+    "timestamp": "01:12:50",
+    "strategy": "keyframe",
+    "caption": "두 학습 데이터 조건에서의 ViT 정확도와 TPU 사용량",
+    "curated": true
+  },
+  {
+    "id": "fig25",
+    "label": "Frame 01:16:13",
+    "kind": "figure",
+    "file": "fig25.png",
+    "timestamp": "01:16:13",
+    "strategy": "keyframe",
+    "caption": "멀리 떨어진 이미지 패치 사이의 관계를 설명하는 예시",
+    "curated": true
+  }
+]
