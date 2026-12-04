@@ -1,0 +1,222 @@
+[
+  {
+    "id": "fig01",
+    "label": "Frame 05:22",
+    "kind": "figure",
+    "file": "fig01.png",
+    "timestamp": "05:22",
+    "strategy": "keyframe",
+    "caption": "도서관에서 검색어를 책 제목과 대조하고 해당 책의 본문을 읽는 과정",
+    "curated": true
+  },
+  {
+    "id": "fig02",
+    "label": "Frame 11:08",
+    "kind": "figure",
+    "file": "fig02.png",
+    "timestamp": "11:08",
+    "strategy": "keyframe",
+    "caption": "토큰 한 개의 투영과 문장 전체의 투영에 같은 가중치 행렬을 쓰는 과정",
+    "curated": true
+  },
+  {
+    "id": "fig03",
+    "label": "Frame 14:44",
+    "kind": "figure",
+    "file": "fig03.png",
+    "timestamp": "14:44",
+    "strategy": "keyframe",
+    "caption": "첫 토큰의 query를 세 key와 비교해 가중치 세 개를 얻는 단계",
+    "curated": true
+  },
+  {
+    "id": "fig04",
+    "label": "Frame 16:53",
+    "kind": "figure",
+    "file": "fig04.png",
+    "timestamp": "16:53",
+    "strategy": "keyframe",
+    "caption": "세 value에 각각 0.95, 0.02, 0.03을 곱해 첫 위치의 벡터를 만드는 계산",
+    "curated": true
+  },
+  {
+    "id": "fig05",
+    "label": "Frame 19:44",
+    "kind": "figure",
+    "file": "fig05.png",
+    "timestamp": "19:44",
+    "strategy": "keyframe",
+    "caption": "두 번째 토큰으로 query를 옮겨도 입력과 출력의 행 수와 너비가 일치하는 구조",
+    "curated": true
+  },
+  {
+    "id": "fig06",
+    "label": "Frame 25:50",
+    "kind": "figure",
+    "file": "fig06.png",
+    "timestamp": "25:50",
+    "strategy": "keyframe",
+    "caption": "station이 train의 정보를 0.40, 자신의 정보를 0.45의 가중치로 읽는 예시",
+    "curated": true
+  },
+  {
+    "id": "fig07",
+    "label": "Frame 28:40",
+    "kind": "figure",
+    "file": "fig07.png",
+    "timestamp": "28:40",
+    "strategy": "keyframe",
+    "caption": "다섯 토큰의 첫 층 출력을 다음 층 입력으로 전달하는 연결",
+    "curated": true
+  },
+  {
+    "id": "fig08",
+    "label": "Frame 31:42",
+    "kind": "figure",
+    "file": "fig08.png",
+    "timestamp": "31:42",
+    "strategy": "keyframe",
+    "caption": "마지막 층의 유효 토큰을 평균 내고 분류기나 회귀기에 연결하는 구조",
+    "curated": true
+  },
+  {
+    "id": "fig09",
+    "label": "Frame 36:30",
+    "kind": "figure",
+    "file": "fig09.png",
+    "timestamp": "36:30",
+    "strategy": "keyframe",
+    "caption": "입력 앞에 추가한 분류 토큰의 마지막 표현을 분류기로 읽는 구조",
+    "curated": true
+  },
+  {
+    "id": "fig10",
+    "label": "Frame 39:23",
+    "kind": "figure",
+    "file": "fig10.png",
+    "timestamp": "39:23",
+    "strategy": "keyframe",
+    "caption": "텍스트와 이미지, 오디오 등에서 입력 임베딩을 만드는 단위와 인코더의 위치",
+    "curated": true
+  },
+  {
+    "id": "fig11",
+    "label": "Frame 44:17",
+    "kind": "figure",
+    "file": "fig11.png",
+    "timestamp": "44:17",
+    "strategy": "keyframe",
+    "caption": "대명사 it을 기준으로 두 헤드가 animal과 tired를 서로 다르게 참조하는 예시",
+    "curated": true
+  },
+  {
+    "id": "fig12",
+    "label": "Frame 47:45",
+    "kind": "figure",
+    "file": "fig12.png",
+    "timestamp": "47:45",
+    "strategy": "keyframe",
+    "caption": "여덟 헤드의 출력을 열 방향으로 이어 붙이고 출력 행렬을 곱하는 과정",
+    "curated": true
+  },
+  {
+    "id": "fig13",
+    "label": "Frame 48:42",
+    "kind": "figure",
+    "file": "fig13.png",
+    "timestamp": "48:42",
+    "strategy": "keyframe",
+    "caption": "Thinking Machines의 두 토큰에서 여러 헤드의 출력을 만들어 다음 블록에 전달하는 순서",
+    "curated": true
+  },
+  {
+    "id": "fig14",
+    "label": "Frame 49:40",
+    "kind": "figure",
+    "file": "fig14.png",
+    "timestamp": "49:40",
+    "strategy": "keyframe",
+    "caption": "전체 토큰 쌍을 계산하는 방식과 긴 입력을 처리하는 세 가지 대안",
+    "curated": true
+  },
+  {
+    "id": "fig15",
+    "label": "Frame 54:07",
+    "kind": "figure",
+    "file": "fig15.png",
+    "timestamp": "54:07",
+    "strategy": "keyframe",
+    "caption": "위치별 신경망의 두 선형변환과 한 입력 행에서 한 출력 행을 만드는 행렬곱",
+    "curated": true
+  },
+  {
+    "id": "fig16",
+    "label": "Frame 56:42",
+    "kind": "figure",
+    "file": "fig16.png",
+    "timestamp": "56:42",
+    "strategy": "keyframe",
+    "caption": "attention과 위치별 신경망에 각각 잔차 경로를 둔 인코더 블록의 반복",
+    "curated": true
+  },
+  {
+    "id": "fig17",
+    "label": "Frame 59:30",
+    "kind": "figure",
+    "file": "fig17.png",
+    "timestamp": "59:30",
+    "strategy": "keyframe",
+    "caption": "토큰 임베딩에 더하는 위치 벡터와 짝수 및 홀수 성분을 정하는 삼각함수",
+    "curated": true
+  },
+  {
+    "id": "fig18",
+    "label": "Frame 01:04:48",
+    "kind": "figure",
+    "file": "fig18.png",
+    "timestamp": "01:04:48",
+    "strategy": "keyframe",
+    "caption": "토큰 10개의 위치를 64개 성분으로 나타낸 고정 위치 인코딩",
+    "curated": true
+  },
+  {
+    "id": "fig19",
+    "label": "Frame 01:05:58",
+    "kind": "figure",
+    "file": "fig19.png",
+    "timestamp": "01:05:58",
+    "strategy": "keyframe",
+    "caption": "위치 128개와 임베딩 512차원에서 성분마다 달라지는 진동 속도",
+    "curated": true
+  },
+  {
+    "id": "fig20",
+    "label": "Frame 01:06:57",
+    "kind": "figure",
+    "file": "fig20.png",
+    "timestamp": "01:06:57",
+    "strategy": "keyframe",
+    "caption": "North by Northwest의 세 입력 벡터에 각 위치의 네 성분을 더하는 과정",
+    "curated": true
+  },
+  {
+    "id": "fig21",
+    "label": "Frame 01:11:49",
+    "kind": "figure",
+    "file": "fig21.png",
+    "timestamp": "01:11:49",
+    "strategy": "keyframe",
+    "caption": "고정 위치 인코딩과 학습형 위치 임베딩의 파라미터 및 길이 제약 비교",
+    "curated": true
+  },
+  {
+    "id": "fig22",
+    "label": "Frame 01:12:46",
+    "kind": "figure",
+    "file": "fig22.png",
+    "timestamp": "01:12:46",
+    "strategy": "keyframe",
+    "caption": "입력에 위치 벡터를 더하는 방법과 attention 내부에서 위치 관계를 반영하는 방법",
+    "curated": true
+  }
+]
