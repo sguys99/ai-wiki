@@ -29,7 +29,7 @@ figures:
     page: 6
     bbox_norm: [0.0702, 0.3554, 0.5, 0.5567]
     strategy: caption-region
-    curated: false
+    curated: true
   - id: fig03
     label: Figure 3
     kind: figure
@@ -49,7 +49,7 @@ figures:
     page: 7
     bbox_norm: [0.0702, 0.2546, 0.5, 0.3436]
     strategy: caption-region
-    curated: false
+    curated: true
   - id: fig05
     label: Figure 5
     kind: figure
@@ -59,7 +59,7 @@ figures:
     page: 7
     bbox_norm: [0.1276, 0.3835, 0.4426, 0.7585]
     strategy: caption-region
-    curated: false
+    curated: true
   - id: fig06
     label: Figure 6
     kind: figure
@@ -69,7 +69,7 @@ figures:
     page: 7
     bbox_norm: [0.5, 0.2546, 0.9298, 0.4918]
     strategy: caption-region
-    curated: false
+    curated: true
   - id: tab01
     label: Table I
     kind: table
@@ -95,7 +95,7 @@ figures:
     kind: table
     file: assets/shao-2026-one-step-drifting-action-heads/tab03.png
     raw: raw/papers/shao-2026-one-step-drifting-action-heads-figures/tab03.png
-    caption: "LIBERO 성공률. drifting은 seed 1, 42, 1000의 3회, GR00T는 seed 1과 42의 대응 실행에 Spatial과 Goal과 Long 한정으로 구형 seed 1000 checkpoint를 더해 집계했다. Object suite는 drifting 성공률이 없어 평균을 내지 않고 N/A로 둔다"
+    caption: "LIBERO 성공률. DrifOv의 Long 평균은 seed 3회, GR00T는 표에 실린 2회의 평균이다. GR00T의 seed 1000은 이전 평가에서 가져온 참조값이며, DrifOv의 Object 성공률은 미보고다"
     page: 5
     bbox_norm: [0.2152, 0.2974, 0.7848, 0.4596]
     strategy: manual
@@ -113,7 +113,7 @@ GR00T N1.7의 iterative DiT action head를 한 번의 평가로 action chunk 전
 | 제목 | Technical Report: One-Step Drifting Action Heads for GR00T N1.7 |
 | 저자 | Xihe Shao (Zhejiang University ZJU-UIUC Institute, LimX Dynamics 인턴) |
 | arXiv | 2609.18108v1 (cs.RO, 2026-09-16) |
-| 분량 | 본문 6쪽, 부록 2쪽, figure 6개, table 3개 |
+| 분량 | 8쪽, 그림 6개, 표 3개 |
 | 성격 | 예비 technical report. 저자가 직접 state-of-the-art 주장이 아니라고 명시했다 |
 
 저자는 단독 1인이며 소속은 Zhejiang University ZJU-UIUC Institute와 LimX Dynamics 인턴 두 곳이다. 보고서 전체가 긍정 결과와 부정 결과를 함께 적는 형식으로 쓰였고, 저자 스스로 "속도와 성공률의 교환 관계이지 전반적 개선이 아니다"라고 결론을 제한한다.
@@ -281,6 +281,8 @@ action head는 네 suite 모두에서 약 9배 빨라지고 측정된 model-forw
 
 세 drifting seed는 suite 안에서 비슷한 성공률을 낸다. Spatial은 60%, 64%, 68%, Goal은 52%, 51%, 53%, Long은 28%, 27%, 23%다. 거의 일정한 지연 시간과 달리 성공률 손실은 과제 horizon이 길어질수록 커진다. 성능 저하가 가장 큰 곳은 LIBERO-Long이며, 여기서 policy는 더 긴 action chunk 연쇄에 걸쳐 진행을 유지해야 한다.
 
+표 III의 설명에는 GR00T의 Long 집계에 예전 seed 1000도 포함한다고 적혀 있지만, Long 행에 실린 값은 67%와 82% 두 개다. 보고된 평균 74.5%는 이 두 값의 산술평균이다. 표만으로는 두 값이 각각 어느 seed인지 확정할 수 없다.
+
 ### 4.4 legacy 프로파일과 메모리 관찰
 
 초기 단일 실행 연구는 다른 checkpoint와 학습 방식을 썼다. 그 측정은 주 비교에 포함되지 않으며 Figure 2가 개발 이력을 기록하는 용도로만 재현한다. legacy 성공률을 다중 seed 결과와 직접 비교해서는 안 된다.
@@ -301,7 +303,7 @@ policy 스택은 RTX 4090과 Intel 14900KF 워크스테이션을 갖춘 LimX Tro
 
 보관된 타이밍 디렉토리의 pi0.5 평가는 모든 LIBERO suite에서 성공률 0.0%를 보고했다. 모든 suite에 걸친 0은 policy 결과보다 평가 실패나 action 매핑 실패에 더 부합하므로 주 비교에서 제외했다. 타이밍 CSV와 요약 JSON도 여러 pi0.5 과제에서 서로 어긋난다.
 
-legacy `drif_ov_libero0809` checkpoint도 두 가지 이유로 통제된 비교에서 제외했다. 첫째, 이 checkpoint는 A800 4장, GPU당 배치 256, 1만 5천 step으로 학습해 다중 seed checkpoint의 A800 2장 2만 step 레시피와 다르다. 둘째, 보고된 성공률이 단일 탐색 실행에서 나왔다. legacy 결과는 방법 품질의 근거가 아니라 개발 기록으로 부록에 남는다.
+legacy `drif_ov_libero0809` checkpoint도 두 가지 이유로 통제된 비교에서 제외했다. 첫째, 이 checkpoint는 A800 4장, GPU당 배치 256, 1만 5천 step으로 학습해 다중 seed checkpoint의 A800 2장 2만 step 레시피와 다르다. 둘째, 보고된 성공률이 단일 탐색 실행에서 나왔다. 그림 2에 이 초기 실행의 지연 시간과 성공률이 함께 실려 있다.
 
 보관된 object 요약에는 drifting 성공률 값이 없다. 따라서 object 지연 시간은 보고하되 성공률은 N/A로 둔다. 빠진 성공률 값을 legacy 실행이나 다른 suite의 평균으로 대체하지 않았다.
 
@@ -394,11 +396,11 @@ DrifOv는 같은 asynchronous 타임라인을 따르지만 추론 시점의 반�
 | id | page | caption | strategy | 추천 |
 |---|---|---|---|---|
 | fig01 | 6 | 속도와 성공률의 교환 관계 요약 (a) 평균 model-forward 시간 (b) suite별 성공률 | caption-region | ★ wiki 권장 (result) |
-| fig02 | 6 | legacy LIBERO-Long 프로파일, 개발 이력 기록용 | caption-region | (확인 필요, 주 비교에서 제외된 실행) |
+| fig02 | 6 | legacy LIBERO-Long 프로파일, 개발 이력 기록용 | caption-region | wiki 수록 (초기 단일 실행) |
 | fig03 | 7 | GPU 메모리 텔레메트리, drifting 17.752 GiB 대 GR00T 45.748 GiB | caption-region | ★ wiki 권장 (result, 일화적 관찰) |
-| fig04 | 7 | 실제 로봇 과제 1 장난감 담기 변형 | caption-region | (확인 필요, 데이터 수집 기록) |
-| fig05 | 7 | 산업용 부자재 포장 과제 주석 진행 화면 | caption-region | (확인 필요, 데이터 수집 기록) |
-| fig06 | 7 | 천 접기 데이터셋 개요 | caption-region | (확인 필요, 데이터 수집 기록) |
+| fig04 | 7 | 실제 로봇 과제 1 장난감 담기 변형 | caption-region | wiki 수록 (실제 로봇 데이터) |
+| fig05 | 7 | 산업용 부자재 포장 과제 주석 진행 화면 | caption-region | wiki 수록 (실제 로봇 데이터) |
+| fig06 | 7 | 천 접기 데이터셋 개요 | caption-region | wiki 수록 (실제 로봇 데이터) |
 | tab01 | 4 | 실험 설정 | manual | ★ wiki 권장 (protocol) |
 | tab02 | 5 | LIBERO model-forward 지연 시간 | table-region | ★ wiki 권장 (result) |
 | tab03 | 5 | LIBERO 성공률 | manual | ★ wiki 권장 (result) |

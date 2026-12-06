@@ -21,6 +21,16 @@ figures:
     bbox_norm: [0.1038, 0.0562, 0.8962, 0.3065]
     strategy: caption-region
     curated: true
+  - id: fig02
+    label: Figure 2
+    kind: figure
+    file: assets/shao-2026-one-step-drifting-action-heads/fig02.png
+    raw: raw/papers/shao-2026-one-step-drifting-action-heads-figures/fig02.png
+    caption: "초기 checkpoint로 측정한 legacy LIBERO-Long 프로파일. drifting 계열 두 구성이 29.3 ms에 성공률 48.0%와 46.0%를, GR00T N1.7이 69.9 ms에 36.0%를 기록했다. 학습 조건이 달라 본 비교에서 제외되며 개발 이력 기록으로만 남는다"
+    page: 6
+    bbox_norm: [0.0702, 0.3554, 0.5, 0.5567]
+    strategy: caption-region
+    curated: true
   - id: fig03
     label: Figure 3
     kind: figure
@@ -29,6 +39,36 @@ figures:
     caption: "같은 서버에서 두 학습 작업을 실행하며 기록한 GPU 메모리 텔레메트리. (a) drifting 실행의 선택 peak는 17.752 GiB, (b) GR00T N1.7 실행은 45.748 GiB, (c)는 두 구간을 이어 붙인 전체 추이다. 다른 작업과 유휴 구간이 섞여 있어 통제된 측정이 아니다"
     page: 7
     bbox_norm: [0.0702, 0.0562, 0.9298, 0.2142]
+    strategy: caption-region
+    curated: true
+  - id: fig04
+    label: Figure 4
+    kind: figure
+    file: assets/shao-2026-one-step-drifting-action-heads/fig04.png
+    raw: raw/papers/shao-2026-one-step-drifting-action-heads-figures/fig04.png
+    caption: "데이터 수집에 사용한 실제 로봇 과제 1의 변형들. 장난감과 필기구를 지정한 바구니에 담는 설정이다"
+    page: 7
+    bbox_norm: [0.0702, 0.2546, 0.5, 0.3436]
+    strategy: caption-region
+    curated: true
+  - id: fig05
+    label: Figure 5
+    kind: figure
+    file: assets/shao-2026-one-step-drifting-action-heads/fig05.png
+    raw: raw/papers/shao-2026-one-step-drifting-action-heads-figures/fig05.png
+    caption: "산업용 부자재 포장 과제의 주석 작업 진행 화면. 전체 2,562개 rollout trajectory 중 2,492개가 처리된 상태를 보여준다"
+    page: 7
+    bbox_norm: [0.1276, 0.3835, 0.4426, 0.7585]
+    strategy: caption-region
+    curated: true
+  - id: fig06
+    label: Figure 6
+    kind: figure
+    file: assets/shao-2026-one-step-drifting-action-heads/fig06.png
+    raw: raw/papers/shao-2026-one-step-drifting-action-heads-figures/fig06.png
+    caption: "실제 로봇 배치 중 수집한 천 접기 데이터셋 개요. 성공 시연 데이터와 실패 시도, 사람이 개입해 이어받은 구간을 함께 담았다"
+    page: 7
+    bbox_norm: [0.5, 0.2546, 0.9298, 0.4918]
     strategy: caption-region
     curated: true
   - id: tab01
@@ -56,7 +96,7 @@ figures:
     kind: table
     file: assets/shao-2026-one-step-drifting-action-heads/tab03.png
     raw: raw/papers/shao-2026-one-step-drifting-action-heads-figures/tab03.png
-    caption: "LIBERO 성공률. drifting은 seed 1, 42, 1000의 3회, GR00T는 seed 1과 42의 대응 실행에 Spatial과 Goal과 Long 한정으로 구형 seed 1000 checkpoint를 더해 집계했다. Object suite는 drifting 성공률이 없어 평균을 내지 않고 N/A로 둔다"
+    caption: "LIBERO 성공률. DrifOv의 Long 평균은 seed 3회, GR00T는 표에 실린 2회의 평균이다. GR00T의 seed 1000은 이전 평가에서 가져온 참조값이며, DrifOv의 Object 성공률은 미보고다"
     page: 5
     bbox_norm: [0.2152, 0.2974, 0.7848, 0.4596]
     strategy: manual
@@ -65,14 +105,14 @@ figures:
 
 ## 요약
 
-이 technical report는 GR00T N1.7의 action head를 반복 평가형에서 단발 평가형으로 바꾼 결과를 보고한다. action head는 VLM backbone이 만든 표현을 받아 실제 로봇 action 수치로 바꾸는 출력 모듈이다. GR00T N1.7은 여기에 DiT를 쓰는데, DiT는 잡음에서 출발해 여러 번 네트워크를 평가하며 결과를 다듬는 구조라서 한 번의 action chunk를 만드는 데 비용이 크다. 저자는 이 자리를 Implicit Drifting Policy의 목적함수로 학습한 결정적 Transformer로 교체해, zero action seed에서 단 한 번의 평가로 chunk 전체를 내게 했다.
-
-결과는 긍정과 부정이 함께 나왔다. action head 시간은 45.3 ms에서 5.0 ms로 약 9배 줄었고 backbone까지 합한 model-forward 경로는 70.0 ms에서 30.6 ms로 줄었다. 그러나 LIBERO 성공률은 세 suite 모두에서 떨어졌다. Spatial 64.0 ± 4.0%, Goal 52.0 ± 1.0%, Long 26.0 ± 2.6%로, 같은 조건의 GR00T 기준선보다 각각 18.3%p, 30.3%p, 48.5%p 낮다.
-
-저자가 이 보고서를 개선 주장이 아니라 교환 관계 보고로 규정하는 근거는 seed 사이의 낮은 분산이다. drifting seed 3회의 표준편차가 모두 4%p 이하이므로 하락이 한 번의 불운한 초기화에서 온 잡음이 아니다. 동시에 실험은 어느 변경이 하락을 일으켰는지 분리하지 못했고, 저자는 원인 후보 다섯 가지와 각각을 검증할 실험을 함께 제시한다.
+로봇은 카메라 영상과 작업 지시를 보고 앞으로 실행할 명령 40개를 묶어 예측한다. 이 묶음이 action chunk이고, 영상과 지시를 읽은 결과를 명령으로 바꾸는 부분이 action head다. GR00T N1.7은 head를 여러 번 실행해 예측을 다듬는다. Shao는 한 번의 실행으로 40개를 모두 출력하는 DrifOv를 학습해 계산 시간과 과제 성공률을 각각 측정했다.
 
 ![[assets/shao-2026-one-step-drifting-action-heads/fig01.png]]
-*Figure 1: 속도와 성공률의 교환 관계 요약. (a) 평균 model-forward 시간, (b) suite별 성공률 (Shao 2026, p.6)*
+*Figure 1: 왼쪽은 명령 한 묶음을 계산하는 시간, 오른쪽은 LIBERO 과제 성공률이다. 오른쪽 오차 막대는 측정한 학습 seed 사이의 표준편차다 (Shao 2026, p.6)*
+
+왼쪽 그림에서 주황색은 action head가 쓴 시간이다. 세 과제군 평균이 45.3 ms에서 5.0 ms로 줄었다. 파란색은 영상과 지시를 처리하는 backbone이 쓴 시간이다. 이 부분에는 여전히 약 25 ms가 걸려 두 모듈을 합친 시간은 70.0 ms에서 30.6 ms로 줄었다.
+
+오른쪽 그림의 주황색은 DrifOv, 파란색은 GR00T다. 예를 들어 여러 동작을 이어 가야 하는 Long에서 성공률은 74.5%에서 26.0%로 낮아졌다. 두 모델 모두 기본 평가에서 명령 40개를 실행한 뒤 다음 묶음을 요청한다. 따라서 DrifOv가 시간을 절약해도 로봇이 도중에 물체 위치를 다시 확인하고 동작을 고칠 기회는 늘지 않는다. 저자는 이 실행 방식이 성공률에 미친 영향을 후속 실험으로 남겼다.
 
 ## 배경
 
@@ -260,7 +300,7 @@ GR00T와의 주 비교는 보관된 seed 비교 디렉토리의 seed 1과 seed 4
 
 action head는 네 suite 모두에서 약 9배 빨라졌고 표준편차가 0.3 ms 이하로 작다. 가속의 안정성은 seed와 suite에 걸쳐 유지된다.
 
-backbone 시간은 25 ms 안팎으로 거의 변하지 않는다. 이 사실이 결과 해석의 핵심이다. action head를 5 ms까지 줄인 뒤에도 model-forward 시간을 지배하는 쪽은 여전히 VLM backbone이므로, action head만 줄여서는 전체 파이프라인을 실시간으로 만들 수 없다. 전체 경로의 가속은 약 2.2배에서 2.4배에 그친다.
+Spatial 행에서 DrifOv가 한 묶음을 계산하는 데 걸린 29.38 ms 중 24.42 ms는 backbone에 쓰였다. 따라서 head를 약 9배 가속해도 두 모듈을 합친 시간의 가속 배율은 이 과제군에서 약 2.4배다. 카메라 입력부터 로봇이 명령을 실행할 때까지 걸리는 시간을 구하려면 전처리, 전송, 제어 시간도 따로 측정해야 한다.
 
 ### 성공률
 
@@ -284,6 +324,8 @@ backbone 시간은 25 ms 안팎으로 거의 변하지 않는다. 이 사실이 
 
 Object suite는 지연 시간만 있고 drifting 성공률이 없다. 저자는 빠진 값을 legacy 실행이나 다른 suite의 평균으로 채우지 않고 N/A로 남겼다.
 
+표 III의 설명에는 GR00T의 Long 집계에 예전 seed 1000도 포함한다고 적혀 있지만, Long 행에 실린 값은 67%와 82% 두 개다. 보고된 평균 74.5%는 이 두 값의 산술평균이다. 표만으로는 두 값이 각각 어느 seed인지 확정할 수 없다.
+
 ### 메모리 관찰
 
 ![[assets/shao-2026-one-step-drifting-action-heads/fig03.png]]
@@ -303,11 +345,27 @@ policy 스택은 RTX 4090과 Intel 14900KF 워크스테이션을 갖춘 LimX Tro
 | 과제 2 | 포장된 산업용 부자재를 목표 트레이에 담기 | 주석 rollout trajectory 2,562개. LIBERO 탐색 seed 실행보다 규모가 크지만 대응되는 policy 비교는 완료되지 않았다 |
 | 과제 3 | 천 접기 | 성공 시연 데이터(demonstration), 실패 시도, 사람이 이어받은 구간을 함께 수집. 변형체 manipulation 연구용이며 통제된 성공률 비교는 없다 |
 
-세 과제 모두 시스템 통합과 데이터 수집을 보여줄 뿐 통제된 policy 비교가 아니라고 저자는 반복해 밝힌다.
+![[assets/shao-2026-one-step-drifting-action-heads/fig04.png]]
+*Figure 4: 장난감과 필기구를 바구니에 담는 과제를 변형별로 정리한 주석 화면 (Shao 2026, p.7)*
+
+각 카드에서 탁자 위 물체와 바구니 배치를 확인할 수 있다. 수집자는 기록을 선별하기 위해 성공과 실패를 표시했다. LIBERO에서처럼 각 모델에 같은 횟수만큼 과제를 주고 성공 횟수를 센 실험과는 수집 조건이 다르다.
+
+![[assets/shao-2026-one-step-drifting-action-heads/fig05.png]]
+*Figure 5: 산업용 부자재 포장 과제의 주석 진행 화면. 촬영 시점에 전체 2,562개 중 2,492개를 처리했다 (Shao 2026, p.7)*
+
+이 과제에서는 로봇이 포장된 부품을 지정된 트레이로 옮긴다. 화면의 2,492는 주석 작업의 진행 건수다. 논문이 보고한 수집 규모는 2,562개 trajectory이며, 같은 조건에서 두 모델이 각각 몇 번 포장에 성공했는지는 보고하지 않았다.
+
+![[assets/shao-2026-one-step-drifting-action-heads/fig06.png]]
+*Figure 6: 천 접기 과정에서 수집한 데이터 묶음과 주석 상태 (Shao 2026, p.7)*
+
+천 접기 자료에는 완성된 시연과 실패한 시도 외에 사람이 조작을 이어받은 구간도 있다. 예를 들어 사람이 이어받아 천을 끝까지 접은 기록은 천이 어떻게 변형됐는지 연구하는 데 쓸 수 있다. 로봇 스스로 과제를 마친 비율을 계산하려면 사람의 개입 여부를 구분해야 한다.
 
 ### 주 비교에서 제외한 측정
 
-이 보고서는 무엇을 뺐는지도 함께 기록한다. 제외 기준은 측정 자체의 신뢰성과 프로토콜 일치 여부다.
+![[assets/shao-2026-one-step-drifting-action-heads/fig02.png]]
+*Figure 2: 초기 LIBERO-Long 실험에서 막대 높이는 계산 시간이고 막대 위 백분율은 해당 실행의 성공률이다 (Shao 2026, p.6)*
+
+왼쪽과 오른쪽의 drifting 모델은 모두 29.3 ms가 걸렸고 성공률은 각각 48%와 46%였다. 가운데 GR00T는 69.9 ms에 36%를 기록했다. 그림 1과 비교하면 더 빠른 모델은 같지만 성공률의 순서는 뒤집힌다. 그림 2는 다른 학습 조건의 초기 단일 실행이다. 논문은 이 결과를 개발 이력으로 제시하고, 주 비교에는 표 III의 다중 seed 결과를 사용했다.
 
 | 제외 대상 | 사유 |
 |---|---|
