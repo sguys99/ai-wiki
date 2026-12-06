@@ -1,0 +1,192 @@
+[
+  {
+    "id": "fig01",
+    "label": "Frame 05:26",
+    "kind": "figure",
+    "file": "fig01.png",
+    "timestamp": "05:26",
+    "strategy": "keyframe",
+    "caption": "얼굴 사진으로 모델 분포를 추정한 뒤 그 분포에서 새 얼굴을 뽑는 두 단계",
+    "curated": true
+  },
+  {
+    "id": "fig02",
+    "label": "Frame 07:58",
+    "kind": "figure",
+    "file": "fig02.png",
+    "timestamp": "07:58",
+    "strategy": "keyframe",
+    "caption": "손글씨 한 장을 네 픽셀의 결합확률로 쓰고 숫자 모양이 모이는 영역을 봉우리로 나타낸 그림",
+    "curated": true
+  },
+  {
+    "id": "fig03",
+    "label": "Frame 12:44",
+    "kind": "figure",
+    "file": "fig03.png",
+    "timestamp": "12:44",
+    "strategy": "keyframe",
+    "caption": "밀도를 다루는 방법과 표본을 만드는 방법에 따라 생성 모델을 배치한 강의 분류표",
+    "curated": true
+  },
+  {
+    "id": "fig04",
+    "label": "Frame 15:52",
+    "kind": "figure",
+    "file": "fig04.png",
+    "timestamp": "15:52",
+    "strategy": "keyframe",
+    "caption": "원본과 복원본 사이에 좁은 벡터를 두고 같은 위치의 픽셀을 비교하는 구조",
+    "curated": true
+  },
+  {
+    "id": "fig05",
+    "label": "Frame 20:22",
+    "kind": "figure",
+    "file": "fig05.png",
+    "timestamp": "20:22",
+    "strategy": "keyframe",
+    "caption": "깨끗한 입력에 잡음을 섞는 단계와 깨끗한 원본을 복원 목표로 쓰는 경로",
+    "curated": true
+  },
+  {
+    "id": "fig06",
+    "label": "Frame 25:24",
+    "kind": "figure",
+    "file": "fig06.png",
+    "timestamp": "25:24",
+    "strategy": "keyframe",
+    "caption": "한 점에 부호화하는 AE와 분포에서 벡터를 뽑는 VAE의 비교",
+    "curated": true
+  },
+  {
+    "id": "fig07",
+    "label": "Frame 32:20",
+    "kind": "figure",
+    "file": "fig07.png",
+    "timestamp": "32:20",
+    "strategy": "keyframe",
+    "caption": "베이즈 규칙에서 조건의 방향을 바꾸는 식과 사건을 네 조각으로 나눈 주변화 도식",
+    "curated": true
+  },
+  {
+    "id": "fig08",
+    "label": "Frame 36:58",
+    "kind": "figure",
+    "file": "fig08.png",
+    "timestamp": "36:58",
+    "strategy": "keyframe",
+    "caption": "정확한 사후분포의 분모에 남는 적분과 이를 우회하는 인코더",
+    "curated": true
+  },
+  {
+    "id": "fig09",
+    "label": "Frame 40:19",
+    "kind": "figure",
+    "file": "fig09.png",
+    "timestamp": "40:19",
+    "strategy": "keyframe",
+    "caption": "입력에 따라 달라지는 정규분포와 생성 때 사용하는 고정 표준정규분포",
+    "curated": true
+  },
+  {
+    "id": "fig10",
+    "label": "Frame 43:09",
+    "kind": "figure",
+    "file": "fig10.png",
+    "timestamp": "43:09",
+    "strategy": "keyframe",
+    "caption": "인코더의 평균과 표준편차에 독립 잡음을 결합해 디코더로 보내는 계산 경로",
+    "curated": true
+  },
+  {
+    "id": "fig11",
+    "label": "Frame 45:29",
+    "kind": "figure",
+    "file": "fig11.png",
+    "timestamp": "45:29",
+    "strategy": "keyframe",
+    "caption": "입출력 이미지를 잇는 재구성 항과 두 분포를 비교하는 정규화 항",
+    "curated": true
+  },
+  {
+    "id": "fig12",
+    "label": "Frame 49:58",
+    "kind": "figure",
+    "file": "fig12.png",
+    "timestamp": "49:58",
+    "strategy": "keyframe",
+    "caption": "로그 안의 곱을 세 항으로 분리하고 사후분포와의 KL 항을 분리하는 유도",
+    "curated": true
+  },
+  {
+    "id": "fig13",
+    "label": "Frame 53:35",
+    "kind": "figure",
+    "file": "fig13.png",
+    "timestamp": "53:35",
+    "strategy": "keyframe",
+    "caption": "이산 합과 연속 적분으로 쓴 KL divergence의 정의 및 순서를 바꾸었을 때의 비대칭성",
+    "curated": true
+  },
+  {
+    "id": "fig14",
+    "label": "Frame 57:16",
+    "kind": "figure",
+    "file": "fig14.png",
+    "timestamp": "57:16",
+    "strategy": "keyframe",
+    "caption": "한 이미지의 재구성 기댓값을 추정하는 식과 좌표별 가우시안 KL 계산식",
+    "curated": true
+  },
+  {
+    "id": "fig15",
+    "label": "Frame 58:50",
+    "kind": "figure",
+    "file": "fig15.png",
+    "timestamp": "58:50",
+    "strategy": "keyframe",
+    "caption": "표준정규분포에서 디코더로 이어지는 생성 경로와 사후분포 붕괴 조건",
+    "curated": true
+  },
+  {
+    "id": "fig16",
+    "label": "Frame 01:03:40",
+    "kind": "figure",
+    "file": "fig16.png",
+    "timestamp": "01:03:40",
+    "strategy": "keyframe",
+    "caption": "얼굴 격자의 가로 방향 시선 변화와 세로 방향 미소 변화, 오른쪽의 속성 조절 예시",
+    "curated": true
+  },
+  {
+    "id": "fig17",
+    "label": "Frame 01:05:25",
+    "kind": "figure",
+    "file": "fig17.png",
+    "timestamp": "01:05:25",
+    "strategy": "keyframe",
+    "caption": "2차원 손글씨 표현을 복호화하는 MNIST 실습과 숫자 모양이 바뀌는 격자",
+    "curated": true
+  },
+  {
+    "id": "fig18",
+    "label": "Frame 01:07:53",
+    "kind": "figure",
+    "file": "fig18.png",
+    "timestamp": "01:07:53",
+    "strategy": "keyframe",
+    "caption": "숫자 레이블을 인코더와 디코더에 함께 전달하는 조건부 생성 구조",
+    "curated": true
+  },
+  {
+    "id": "fig19",
+    "label": "Frame 01:09:49",
+    "kind": "figure",
+    "file": "fig19.png",
+    "timestamp": "01:09:49",
+    "strategy": "keyframe",
+    "caption": "레이블 3을 고정하고 서로 다른 세 벡터에서 생성한 손글씨",
+    "curated": true
+  }
+]

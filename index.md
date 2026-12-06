@@ -59,6 +59,7 @@ Vector DB, RAG 인프라, embedding store (pgvector, Qdrant, Weaviate 등).
 - [[llms/fairlab-2026-physical-ai-lecture-5-transformer-1|피지컬AI 5강 트랜스포머 1]]: station이 train의 정보를 읽는 계산에서 출발해 여러 헤드, 위치별 신경망, 위치 인코딩까지 수식과 강의 화면으로 따라가는 인코더 해설 (2026, video)
 - [[llms/fairlab-2026-physical-ai-lecture-6-transformer-2|피지컬AI 6강 트랜스포머 2]]: 영한 번역 한 문장으로 디코더의 마스크, 원문 참조, 학습 손실과 빔 탐색을 계산하고 BERT, GPT, LoRA, ViT로 이어 간다 (2026, video)
 - [[llms/fairlab-2026-physical-ai-lecture-7-vision-language-model|피지컬AI 7강 비전-언어 모델]]: 거리와 마진에서 출발해 SimCLR의 분모와 CLIP의 행별, 열별 손실을 계산하고 바나나 사진의 분류와 분포 변화 실험을 읽는다 (2026, video)
+- [[llms/fairlab-2026-physical-ai-lecture-8-variational-autoencoder|피지컬AI 8강 변분 autoencoder (VAE)]]: 손글씨 생성에서 출발해 베이즈 규칙과 ELBO를 유도하고, 재구성 손실과 KL 항의 계산부터 같은 숫자의 다른 필체를 만드는 조건부 생성까지 설명한다 (2026, video)
 - [[llms/perfology-clips-2026-andrej-karpathy-the-future-of|The Future of AI Is a Graph]]: 초기 번역기의 병목에서 출발해 Transformer의 정보 흐름을 그래프로 해석하고 nanoGPT의 다음 문자 예측으로 확인한다 (2026, video)
 - [[llms/lipman-2022-flow-matching-for-generative-modeling|Flow Matching]]: CNF를 ODE 시뮬레이션 없이 학습하는 목표. 조건부 vector field 회귀가 원 목표와 gradient가 같고 diffusion을 특수 사례로 포함하며 OT 직선 경로로 샘플링이 빨라진다 (2022, paper)
 - [[llms/rombach-2022-high-resolution-image-synthesis-with-latent|LDM (Latent Diffusion)]]: autoencoder latent에서 diffusion을 학습해 비용을 낮춘 모델. cross-attention 조건화, ImageNet FID 3.60 (2022, paper)
