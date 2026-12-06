@@ -1,0 +1,252 @@
+[
+  {
+    "id": "fig01",
+    "label": "Frame 03:40",
+    "kind": "figure",
+    "file": "fig01.png",
+    "timestamp": "03:40",
+    "strategy": "keyframe",
+    "caption": "검은 개를 기준으로 흰 개를 양성 짝으로 묶는 상대 레이블",
+    "curated": true
+  },
+  {
+    "id": "fig02",
+    "label": "Frame 06:20",
+    "kind": "figure",
+    "file": "fig02.png",
+    "timestamp": "06:20",
+    "strategy": "keyframe",
+    "caption": "같은 장소의 사진과 한 장의 사진을 변형해 얻은 양성 짝",
+    "curated": true
+  },
+  {
+    "id": "fig03",
+    "label": "Frame 10:20",
+    "kind": "figure",
+    "file": "fig03.png",
+    "timestamp": "10:20",
+    "strategy": "keyframe",
+    "caption": "네 사진을 같은 인코더로 옮긴 뒤 두 임베딩 사이에서 재는 거리",
+    "curated": true
+  },
+  {
+    "id": "fig04",
+    "label": "Frame 15:00",
+    "kind": "figure",
+    "file": "fig04.png",
+    "timestamp": "15:00",
+    "strategy": "keyframe",
+    "caption": "쌍의 레이블에 따라 거리 제곱과 마진 벌점 중 하나를 선택하는 손실",
+    "curated": true
+  },
+  {
+    "id": "fig05",
+    "label": "Frame 17:00",
+    "kind": "figure",
+    "file": "fig05.png",
+    "timestamp": "17:00",
+    "strategy": "keyframe",
+    "caption": "기준점에서 양성까지와 음성까지의 제곱거리를 비교하는 triplet loss",
+    "curated": true
+  },
+  {
+    "id": "fig06",
+    "label": "Frame 20:20",
+    "kind": "figure",
+    "file": "fig06.png",
+    "timestamp": "20:20",
+    "strategy": "keyframe",
+    "caption": "기준 인물과 구별하기 쉬운 얼굴 및 혼동하기 쉬운 얼굴의 손실 차이",
+    "curated": true
+  },
+  {
+    "id": "fig07",
+    "label": "Frame 25:40",
+    "kind": "figure",
+    "file": "fig07.png",
+    "timestamp": "25:40",
+    "strategy": "keyframe",
+    "caption": "두 증강 이미지가 같은 인코더와 투영층을 거쳐 유사도 계산에 이르는 경로",
+    "curated": true
+  },
+  {
+    "id": "fig08",
+    "label": "Frame 27:40",
+    "kind": "figure",
+    "file": "fig08.png",
+    "timestamp": "27:40",
+    "strategy": "keyframe",
+    "caption": "개 사진 한 장에서 자르기와 색 변형 등으로 얻은 다양한 보기",
+    "curated": true
+  },
+  {
+    "id": "fig09",
+    "label": "Frame 31:00",
+    "kind": "figure",
+    "file": "fig09.png",
+    "timestamp": "31:00",
+    "strategy": "keyframe",
+    "caption": "원본 네 장에서 만든 보기 여덟 개 중 기준과 짝 하나 및 음성 여섯 개",
+    "curated": true
+  },
+  {
+    "id": "fig10",
+    "label": "Frame 34:20",
+    "kind": "figure",
+    "file": "fig10.png",
+    "timestamp": "34:20",
+    "strategy": "keyframe",
+    "caption": "자기 자신을 제외한 분모와 양방향 평균을 함께 제시한 SimCLR 손실",
+    "curated": true
+  },
+  {
+    "id": "fig11",
+    "label": "Frame 40:20",
+    "kind": "figure",
+    "file": "fig11.png",
+    "timestamp": "40:20",
+    "strategy": "keyframe",
+    "caption": "경마 사진의 표현을 고정해 분류층만 학습하는 경로와 전체를 조정하는 경로",
+    "curated": true
+  },
+  {
+    "id": "fig12",
+    "label": "Frame 47:00",
+    "kind": "figure",
+    "file": "fig12.png",
+    "timestamp": "47:00",
+    "strategy": "keyframe",
+    "caption": "이미지와 문장 쌍으로 학습한 두 인코더를 후보 범주 분류에 사용하는 과정",
+    "curated": true
+  },
+  {
+    "id": "fig13",
+    "label": "Frame 51:40",
+    "kind": "figure",
+    "file": "fig13.png",
+    "timestamp": "51:40",
+    "strategy": "keyframe",
+    "caption": "같은 행사 사진에 붙일 수 있는 캡션과 대체 텍스트 및 메타데이터",
+    "curated": true
+  },
+  {
+    "id": "fig14",
+    "label": "Frame 55:00",
+    "kind": "figure",
+    "file": "fig14.png",
+    "timestamp": "55:00",
+    "strategy": "keyframe",
+    "caption": "바나나 사진의 패치에 위치 정보를 더하고 첫 위치에서 읽는 이미지 벡터",
+    "curated": true
+  },
+  {
+    "id": "fig15",
+    "label": "Frame 57:00",
+    "kind": "figure",
+    "file": "fig15.png",
+    "timestamp": "57:00",
+    "strategy": "keyframe",
+    "caption": "바나나 설명 문장의 마지막 토큰 위치에서 읽는 텍스트 벡터",
+    "curated": true
+  },
+  {
+    "id": "fig16",
+    "label": "Frame 57:40",
+    "kind": "figure",
+    "file": "fig16.png",
+    "timestamp": "57:40",
+    "strategy": "keyframe",
+    "caption": "각 이미지의 원래 문장을 대각선에 표시한 학습 목표 행렬",
+    "curated": true
+  },
+  {
+    "id": "fig17",
+    "label": "Frame 01:00:20",
+    "kind": "figure",
+    "file": "fig17.png",
+    "timestamp": "01:00:20",
+    "strategy": "keyframe",
+    "caption": "첫 이미지의 행과 첫 문장의 열에 각각 적용하는 두 교차 엔트로피",
+    "curated": true
+  },
+  {
+    "id": "fig18",
+    "label": "Frame 01:02:20",
+    "kind": "figure",
+    "file": "fig18.png",
+    "timestamp": "01:02:20",
+    "strategy": "keyframe",
+    "caption": "후보 범주 열 개의 문장 벡터와 새로운 사진 한 장을 비교하는 분류",
+    "curated": true
+  },
+  {
+    "id": "fig19",
+    "label": "Frame 01:05:00",
+    "kind": "figure",
+    "file": "fig19.png",
+    "timestamp": "01:05:00",
+    "strategy": "keyframe",
+    "caption": "한 범주의 프롬프트별 벡터를 평균하는 방법과 ImageNet 정확도 변화",
+    "curated": true
+  },
+  {
+    "id": "fig20",
+    "label": "Frame 01:07:40",
+    "kind": "figure",
+    "file": "fig20.png",
+    "timestamp": "01:07:40",
+    "strategy": "keyframe",
+    "caption": "이미지 인코더 여덟 종과 배치 크기 및 대형 ResNet의 학습 자원",
+    "curated": true
+  },
+  {
+    "id": "fig21",
+    "label": "Frame 01:09:00",
+    "kind": "figure",
+    "file": "fig21.png",
+    "timestamp": "01:09:00",
+    "strategy": "keyframe",
+    "caption": "데이터셋별로 비교한 zero-shot CLIP과 ResNet-50 선형 분류기의 점수 차이",
+    "curated": true
+  },
+  {
+    "id": "fig22",
+    "label": "Frame 01:11:00",
+    "kind": "figure",
+    "file": "fig22.png",
+    "timestamp": "01:11:00",
+    "strategy": "keyframe",
+    "caption": "바나나 예시와 함께 비교한 ImageNet 및 다섯 변형 데이터셋의 정확도",
+    "curated": true
+  },
+  {
+    "id": "fig23",
+    "label": "Frame 01:12:20",
+    "kind": "figure",
+    "file": "fig23.png",
+    "timestamp": "01:12:20",
+    "strategy": "keyframe",
+    "caption": "이미지별 후보 설명의 순위와 항공기 사진에서 엇갈린 정답과 예측",
+    "curated": true
+  },
+  {
+    "id": "fig24",
+    "label": "Frame 01:13:00",
+    "kind": "figure",
+    "file": "fig24.png",
+    "timestamp": "01:13:00",
+    "strategy": "keyframe",
+    "caption": "공유 공간 검색에서 문장 생성과 물체 위치 연결로 확장되는 모델 계열",
+    "curated": true
+  },
+  {
+    "id": "fig25",
+    "label": "Frame 01:13:40",
+    "kind": "figure",
+    "file": "fig25.png",
+    "timestamp": "01:13:40",
+    "strategy": "keyframe",
+    "caption": "ViT-B/32로 후보 문장과 사진의 유사도를 계산하는 실습의 입출력",
+    "curated": true
+  }
+]
