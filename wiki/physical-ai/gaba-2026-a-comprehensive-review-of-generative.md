@@ -9,6 +9,7 @@ raw_filename: "gaba-2026-a-comprehensive-review-of-generative.pdf"
 source_collection: external
 authors: "Satyam Gaba, Krutiksinh Rana, Siva Sai, Vinay Chamola, Dusit Niyato"
 arxiv_id: "2609.18111"
+url: "https://arxiv.org/pdf/2609.18111v1"
 tags: [physical-ai, vla, world-model, robot-learning, imitation-learning, benchmark, safety]
 figures:
   - id: fig01
@@ -92,6 +93,16 @@ figures:
     page: 3
     strategy: table-region
     curated: true
+  - id: tab02
+    label: Table II
+    kind: table
+    file: assets/gaba-2026-a-comprehensive-review-of-generative/tab02.png
+    raw: raw/papers/gaba-2026-a-comprehensive-review-of-generative-figures/tab02.png
+    caption: "서베이에서 쓰는 약어 24개 목록. CNN, DPM, DPPO, DT, GPAI, HRI, HRL 등 (Table II, p.3)"
+    page: 3
+    bbox_norm: [0.500, 0.544, 0.930, 0.938]
+    strategy: table-region
+    curated: true
   - id: tab03
     label: Table III
     kind: table
@@ -119,6 +130,22 @@ figures:
 저자들은 GPAI를 다섯 모델 계열로 나눈다. 교차 플랫폼 기술 전이를 담당하는 Robot Foundation Model(RFM), 멀티모달 perception과 제어를 종단간으로 잇는 Vision Language Action Model(VLA), 사람다운 동작을 생성하는 Large Behavior Model(LBM), 시간적으로 일관된 action 열을 만드는 Diffusion Policy Model(DPM), 물리 법칙에 맞는 시뮬레이션과 데이터를 생성하는 World Foundation Model(WFM)이다.
 
 다섯 계열은 경쟁 관계가 아니라 보완 관계다. WFM이 VLA와 DPM의 학습 데이터를 만들고, RFM이 학습된 policy를 여러 플랫폼에 배치하며, LBM이 자연스러운 동작의 사전 지식을 제공한다. 서베이는 여기에 자율주행부터 의료 로봇까지 일곱 분야의 실제 배치 사례와 한계 9가지, 향후 방향 네 가지를 덧붙여 연구 지도를 그린다.
+
+### 그림으로 읽는 순서
+
+논문에 나오는 로봇 팔이 “테이블 왼쪽의 빨간 컵을 집어라”라는 명령을 받았다고 하자. 같은 장면에서도 모델이 답해야 할 문제는 서로 다르다. 다음 표는 컵을 예로 들어 원문의 도식에서 입력과 출력을 따라가는 방법을 보여준다.
+
+| 원문 도식 | 먼저 볼 곳 | 컵을 집는 예 |
+|---|---|---|
+| 그림 1, 4 | 카메라에서 제어 명령까지 이어지는 화살표 | 그림 1에서는 그리퍼를 움직인 결과를 카메라로 다시 관찰한다. 그림 4에서는 컵 사진, 명령, 로봇의 현재 자세가 다음 동작을 정하는 입력이다. |
+| 그림 6 | 아래쪽에 나란히 놓인 시간별 action 칸 | 로봇 팔이 컵으로 다가갈 때 이어서 수행할 여러 동작을 함께 만든다. 왼쪽에는 이미 관찰한 정보가, 아래쪽에는 앞으로 실행할 동작이 놓인다. |
+| 그림 7 | WFM에서 계획기로 향하는 예측 결과 | 후보 동작을 따라 팔을 움직였을 때 컵과 그리퍼가 어디에 있을지 예측한다. 계획기는 예상 결과를 비교해 먼저 실행할 동작을 고른다. |
+| 표 III, IV | 모델별 데이터 열과 한계별 위험 열 | 어떤 자료로 집는 동작을 배웠는지와, 실제 컵의 마찰이 학습 조건과 다를 때 어떤 문제가 생기는지를 차례로 볼 수 있다. |
+
+![[assets/gaba-2026-a-comprehensive-review-of-generative/tab02.png]]
+*Table II: 도식과 본문에 쓰이는 약어 24개의 원문 표기 (Gaba 2026, p.3)*
+
+표 II에서 VLA, DPM, WFM은 위 세 그림에 나오는 모델을 가리킨다. 반면 IMU는 로봇의 움직임을 측정하는 관성 센서이고, LiDAR는 빛으로 주변 물체까지의 거리를 측정하는 센서다. 그림 1의 perception 상자에 이 두 약어가 있는 이유는 로봇이 제어에 쓸 센서 측정값을 얻는 위치이기 때문이다.
 
 ## 배경
 
@@ -164,6 +191,8 @@ GPAI 관련 서베이는 늘고 있지만 분야별로 흩어져 있다. 저자�
 
 ![[assets/gaba-2026-a-comprehensive-review-of-generative/tab01.png]]
 *Table I: 선행 Physical AI 서베이 5편과 본 서베이의 비교 (Gaba 2026, p.3)*
+
+표 오른쪽 세 열의 ✓는 해당 주제를 폭넓게 다룬다는 뜻이고, 빈 원은 일부만 다룬다는 뜻이며, ✗는 다루지 않았다는 뜻이다. 예를 들어 Xu 등의 서베이는 응용 사례와 벤치마크 두 열에 ✓가 있지만 모델 계열의 포괄 범위에는 빈 원이 있다. 기호는 저자들이 판단한 문헌의 범위를 표시한다.
 
 공통점은 각 서베이가 하나의 하위 영역에 머문다는 것이다. perception에서 cognition을 거쳐 actuation에 이르는 파이프라인 전체를 관통해 generative 기법을 연결한 틀이 없었고, 안전 보증과 데이터 부족과 sim2real과 윤리 같은 횡단 과제를 통합해 다룬 연구도 없었다. 이 서베이는 그 빈자리를 메우는 것을 목표로 삼는다.
 
@@ -348,9 +377,9 @@ RFM과의 결정적 차이가 여기서 드러난다. RFM은 학습이 끝난 �
 
 | 모델 | 규모와 backbone | 핵심 설계 | 성능 |
 |---|---|---|---|
-| RT-1 | 파라미터 3,500만 개 Transformer | USE로 지시문 임베딩, EfficientNet-B3로 시각 토큰 생성, FiLM 층으로 언어에 따라 시각 특징 조절, TokenLearner로 시각 토큰 81개를 8개로 압축 | manipulation 과제 700종 이상에서 성공률 67% |
+| RT-1 | 파라미터 3,500만 개 Transformer | USE로 지시문 임베딩, EfficientNet-B3로 시각 토큰 생성, FiLM 층으로 언어에 따라 시각 특징 조절, TokenLearner로 시각 토큰 81개를 8개로 압축 | 학습에서 본 과제 성공률 97%. SayCan이 계획한 주방 과제의 실행 성공률 67% |
 | RT-2 | 파라미터 550억 개 | action을 언어처럼 다뤄 단어와 시각 토큰과 같은 표현 공간의 텍스트형 토큰으로 임베딩. PaLI-X와 PaLM-E를 로보틱스 데이터셋과 웹 규모 코퍼스로 co-fine-tuning | 미학습 과제 성공률 62%로 RT-1의 32%를 상회 |
-| OpenVLA | Prismatic-7B 비전 언어 backbone과 Llama 2 | DINOv2와 SigLIP 특징을 합친 이중 시각 인코더. 7자유도 action space를 256개 구간으로 이산화하고 Llama 토크나이저 어휘에 전용 action 토큰을 예약 | 벤치마크 29종에서 RT-2-X를 상회하면서 파라미터는 7분의 1 |
+| OpenVLA | Prismatic-7B 비전 언어 backbone과 Llama 2 | DINOv2와 SigLIP 특징을 합친 이중 시각 인코더. 7자유도 action space를 256개 구간으로 이산화하고 Llama 토크나이저 어휘에 전용 action 토큰을 예약 | 과제 29개에서 RT-2-X보다 평균 성공률이 16.5%p 높고 파라미터 수는 약 7분의 1 |
 | Gemini Robotics VLA | Gemini 2.0과 ALOHA teleoperation 플랫폼 | 양팔 협응 manipulation에 초점을 둔 고정밀 제어 | 단일 팔을 넘어선 협응 양팔 동작 |
 
 RT-1의 설계를 좀 더 뜯어보면 GPAI의 공학적 선택이 드러난다. TokenLearner는 vision 인코더와 Transformer 코어 사이에 놓여 연산 부담을 줄이는 모듈로, attention 기반 학습 가능한 중요도 가중치로 공간적으로 중요한 특징을 골라 시각 토큰 81개를 핵심 8개로 압축한다. 성능을 유지하면서 하위 처리의 연산량을 줄이는 장치다.
@@ -429,7 +458,7 @@ DPM의 이론적 이점은 mode collapse 회피다. 전통 behavioral cloning에
 
 최근 진전은 두 방향이다. 3D Diffusion Policy(DP3)는 point cloud 기반 공간 일반화를 가능하게 했고, DPPO(Diffusion Proximal Policy Optimization)는 강화학습과 결합해 희소하거나 잡음 많은 reward 조건에서도 안정적 fine-tuning을 지원한다. 노이즈 일정을 과제 구간에 맞추면 긴 action 열의 불일치가 줄고, 구조화된 latent 공간은 작업 공간 한계와 접촉력 같은 제약을 후처리 없이 강제한다.
 
-diffusion 기반 policy는 현대 VLA 구조의 action 디코더로도 통합된다. UC Berkeley의 Octo가 diffusion policy로 연속 관절 trajectory를 생성해 빠른 적응을 얻은 사례다. 실증 평가에서 diffusion 요소를 결합한 VLA 구조는 로봇 manipulation 과제 성공률 80% 이상을 기록해, 결합하지 않은 구현의 40% 미만을 크게 앞섰다.
+diffusion 기반 policy는 현대 VLA 구조의 action 디코더로도 통합된다. UC Berkeley의 Octo가 diffusion policy로 연속 관절 trajectory를 생성해 빠른 적응을 얻은 사례다. 실증 평가에서 diffusion 요소를 결합한 VLA 구조는 로봇 manipulation 과제 성공률 80% 초과을 기록해, 결합하지 않은 구현의 40% 미만을 크게 앞섰다.
 
 ### WFM의 예측과 planning 결합
 
@@ -557,20 +586,22 @@ BMW 그룹의 Virtual Factory가 대표 사례다. 전 세계 생산 거점 30�
 
 ## 결과
 
-서베이가 모아 놓은 정량 결과는 GPAI의 진전을 가늠하는 기준선이 된다.
+다음 수치는 각 연구가 서로 다른 조건에서 측정한 결과다. 성공률은 정해진 과제를 완료한 비율이고, 성공률 개선은 비교 대상과의 차이다. 추론 시간과 동작 갱신 빈도는 다시 별도의 지표다.
 
 | 모델 | 보고된 수치 |
 |---|---|
-| RT-1 | manipulation 과제 700종 이상에서 성공률 67% |
+| RT-1 | 학습에서 본 과제 성공률 97%. SayCan이 계획한 주방 과제의 실행 성공률 67% |
 | RT-2 | 미학습 과제 성공률 62%. RT-1은 같은 조건에서 32% |
-| OpenVLA | 벤치마크 29종에서 RT-2-X를 상회하면서 파라미터는 7분의 1 |
+| OpenVLA | 과제 29개에서 RT-2-X보다 평균 성공률이 16.5%p 높고 파라미터 수는 약 7분의 1 |
 | Diffusion Policy | 벤치마크 4종의 과제 12개에서 평균 성공률 47% 개선 |
-| VLA와 diffusion 결합 | manipulation 성공률 80% 이상. 결합하지 않은 구현은 40% 미만 |
+| VLA와 diffusion 결합 | manipulation 성공률 80% 초과. 결합하지 않은 구현은 40% 미만 |
 | NVIDIA Groot N1 | 파라미터 22억 개, 추론 64ms, VLM 10Hz, Diffusion Transformer 120Hz |
 
-이 수치들은 세 가지를 말한다. 첫째, RT-1에서 RT-2로 가면서 미학습 과제 성공률이 32%에서 62%로 30%p 올랐는데, 이는 웹 규모 비전 언어 지식을 action 표현에 끌어들인 효과다. 둘째, OpenVLA가 파라미터를 7분의 1로 줄이고도 RT-2-X를 앞섰다는 것은 규모만이 성능의 원천이 아니며 인코더 구성과 action 토큰 설계가 실질적 차이를 만든다는 뜻이다. 셋째, VLA에 diffusion 디코더를 결합했을 때 성공률이 40% 미만에서 80% 이상으로 두 배 넘게 오른 것은 taxonomy가 강조한 계열 간 보완성을 실측으로 뒷받침한다.
+서베이 10쪽은 RT-1의 67%를 700종 이상의 과제와 함께 소개한다. RT-1 원 논문의 표 2에서 학습 때 본 과제의 성공률은 97%다. 67%는 표 6에서 SayCan이 여러 단계로 계획한 주방 과제를 RT-1이 끝까지 실행한 비율이다. RT-2 연구의 32%와 62%는 그 연구 안에서 두 모델에 같은 미학습 조건을 적용한 결과이므로, 이 둘의 차이는 30%p로 읽을 수 있다. [[physical-ai/brohan-2022-rt-1-robotics-transformer-for-real-world|RT-1]] 및 [[physical-ai/brohan-2023-rt-2-vision-language-action-models-transfer-web|RT-2]]
 
-산업 배치의 수치도 같은 방향을 가리킨다. 아마존의 로봇 75만 대와 생산성 25% 개선, BMW의 생산 거점 30곳 digital twin과 계획 비용 최대 30% 절감, da Vinci의 시술 1,400만 건과 사망률 0.12%는 GPAI가 실험실 수준을 넘어 운영 단계에 들어섰음을 보여준다.
+OpenVLA 원 논문은 여러 로봇에 걸친 과제 29개에서 평균 성공률을 비교했다. 서베이 11쪽의 ‘벤치마크 29종’은 이 평가를 가리킨다. 한편 서베이가 인용한 Diffusion Policy의 47%는 비교 방법 대비 평균 개선 폭이다. VLA에 diffusion을 결합한 사례의 80% 초과는 과제 성공률이므로 두 숫자를 같은 척도로 비교할 수 없다. [[physical-ai/kim-2024-openvla-an-open-source-vision-language-action-model|OpenVLA]]
+
+산업 사례에서는 측정 대상과 시점도 다르다. 예를 들어 아마존의 75만 대는 누적 배치 규모이고, BMW의 계획 비용 최대 30% 절감은 전망치다. da Vinci의 누적 시술 1,400만 건과 사망률 0.12%도 분모가 다르다. 사망률은 서베이가 별도로 인용한 1만 건 이상의 시술에서 나온 값이다.
 
 ## 한계
 

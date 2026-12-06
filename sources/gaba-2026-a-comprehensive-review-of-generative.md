@@ -8,6 +8,7 @@ raw_filename: "gaba-2026-a-comprehensive-review-of-generative.pdf"
 source_collection: external
 authors: "Satyam Gaba, Krutiksinh Rana, Siva Sai, Vinay Chamola, Dusit Niyato"
 arxiv_id: "2609.18111"
+url: "https://arxiv.org/pdf/2609.18111v1"
 tags: [physical-ai, vla, world-model, robot-learning, imitation-learning, benchmark, safety]
 figures:
   - id: fig01
@@ -109,7 +110,7 @@ figures:
     page: 3
     bbox_norm: [0.500, 0.544, 0.930, 0.938]
     strategy: table-region
-    curated: false
+    curated: true
   - id: tab03
     label: Table III
     kind: table
@@ -264,9 +265,9 @@ RFM이 학습 후 보조 제어 헤드나 외부 policy 층을 덧붙여 로보�
 
 | 모델 | 규모와 backbone | 핵심 설계 | 성능 |
 |---|---|---|---|
-| RT-1 | 파라미터 3,500만 개 Transformer | USE로 지시문 임베딩, EfficientNet-B3로 시각 토큰, FiLM 층으로 언어에 따른 시각 특징 조절, TokenLearner가 시각 토큰 81개를 8개로 압축. action 11차원을 각각 256개 구간으로 이산화 | manipulation 과제 700종 이상에서 성공률 67% |
+| RT-1 | 파라미터 3,500만 개 Transformer | USE로 지시문 임베딩, EfficientNet-B3로 시각 토큰, FiLM 층으로 언어에 따른 시각 특징 조절, TokenLearner가 시각 토큰 81개를 8개로 압축. action 11차원을 각각 256개 구간으로 이산화 | 학습에서 본 과제 성공률 97%. SayCan이 계획한 주방 과제의 실행 성공률 67% |
 | RT-2 | 파라미터 550억 개 | action을 언어처럼 취급해 단어와 시각 토큰과 같은 표현 공간의 텍스트형 토큰으로 임베딩. PaLI-X(시각 해석과 물체 grounding)와 PaLM-E(언어와 센서 융합)를 로보틱스 데이터셋과 웹 규모 멀티모달 코퍼스로 co-fine-tuning | 미학습 과제 성공률 62%로 RT-1의 32%를 상회 |
-| OpenVLA | Prismatic-7B 비전 언어 backbone + Llama 2 | DINOv2와 SigLIP 특징을 합친 이중 시각 인코더. 7자유도 action space를 256개 구간으로 이산화하고 Llama 토크나이저 어휘에 전용 action 토큰을 예약 | 벤치마크 29종에서 RT-2-X를 상회하면서 파라미터는 7분의 1 |
+| OpenVLA | Prismatic-7B 비전 언어 backbone + Llama 2 | DINOv2와 SigLIP 특징을 합친 이중 시각 인코더. 7자유도 action space를 256개 구간으로 이산화하고 Llama 토크나이저 어휘에 전용 action 토큰을 예약 | 과제 29개에서 RT-2-X보다 평균 성공률이 16.5%p 높고 파라미터 수는 약 7분의 1 |
 | Gemini Robotics VLA | Gemini 2.0 + ALOHA teleoperation 플랫폼 | 양팔 협응 manipulation에 초점 | 단일 팔을 넘어선 협응 양팔 동작 |
 
 RT-1의 action 11차원은 위치 변위(x, y, z), 회전 조정(roll, pitch, yaw), 그리퍼 상태 전이, 종료 신호를 담아 6자유도 manipulation과 grasping을 지원한다.
@@ -304,7 +305,7 @@ DPM은 action을 직접 예측하는 대신 가우시안 노이즈를 반복 den
 
 학습 데이터셋은 RoboMimic(사람이 teleoperation한 trajectory로 물체 들기, 놓기, 삽입, 다중 팔 협응을 다루며 조작자 숙련도를 다양하게 섞음), CALVIN(여러 환경의 long-horizon 언어 조건 과제), LIBERO(공간 추론, 물체 manipulation, 목표 지향 과제)를 쓴다. 평가 지표는 과제 성공률, 멀티모달 action 분포 coverage, 시간적 일관성, 실시간 추론 성능, 교차 플랫폼 일반화(2자유도에서 6자유도까지의 action space), perturbation 하의 견고성이다. 평가 프로토콜에는 T자 블록을 정확한 목표에 맞추는 Push-T 같은 기하 정밀 과제가 들어간다.
 
-최근 진전으로 point cloud 기반 공간 일반화를 가능하게 한 3D Diffusion Policy(DP3)와, 희소하거나 잡음 많은 reward에서 안정적 fine-tuning을 위해 강화학습과 결합한 DPPO(Diffusion Proximal Policy Optimization)가 있다. diffusion 기반 policy는 현대 VLA 구조의 action 디코더로도 통합되는데, UC Berkeley의 Octo가 diffusion policy로 연속 관절 trajectory를 생성한다. 실증 평가에서 diffusion 요소를 결합한 VLA 구조는 로봇 manipulation 과제 성공률 80% 이상을 기록해 결합하지 않은 구현의 40% 미만을 크게 앞섰다.
+최근 진전으로 point cloud 기반 공간 일반화를 가능하게 한 3D Diffusion Policy(DP3)와, 희소하거나 잡음 많은 reward에서 안정적 fine-tuning을 위해 강화학습과 결합한 DPPO(Diffusion Proximal Policy Optimization)가 있다. diffusion 기반 policy는 현대 VLA 구조의 action 디코더로도 통합되는데, UC Berkeley의 Octo가 diffusion policy로 연속 관절 trajectory를 생성한다. 실증 평가에서 diffusion 요소를 결합한 VLA 구조는 로봇 manipulation 과제 성공률 80% 초과을 기록해 결합하지 않은 구현의 40% 미만을 크게 앞섰다.
 
 ### 3.12 World Foundation Models (WFM)
 
@@ -349,13 +350,17 @@ Table III의 비교는 다섯 모델 계열이 로봇 제어 파이프라인의 
 
 ### 4.1 모델별 보고 수치
 
+서베이 10쪽은 RT-1의 67%를 700종 이상의 과제와 함께 서술한다. RT-1 원 논문의 표 2에서 학습 때 본 과제의 성공률은 97%이고, 표 6의 67%는 SayCan이 여러 단계로 계획한 과제를 RT-1이 두 주방에서 각각 끝까지 수행한 비율이다. 아래 표는 원 논문의 평가 조건을 따른다. [[physical-ai/brohan-2022-rt-1-robotics-transformer-for-real-world|RT-1]]
+
+서베이 11쪽은 OpenVLA의 평가 단위를 벤치마크 29종으로 적었으나, OpenVLA 원 논문은 여러 로봇에 걸친 과제 29개로 명시한다. [[physical-ai/kim-2024-openvla-an-open-source-vision-language-action-model|OpenVLA]]
+
 | 모델 | 수치 |
 |---|---|
-| RT-1 | manipulation 과제 700종 이상에서 성공률 67% |
+| RT-1 | 학습에서 본 과제 성공률 97%. SayCan이 계획한 주방 과제의 실행 성공률 67% |
 | RT-2 | 미학습 과제 성공률 62% (RT-1은 32%) |
-| OpenVLA | 벤치마크 29종에서 RT-2-X 상회, 파라미터는 7분의 1 |
+| OpenVLA | 과제 29개에서 RT-2-X보다 평균 성공률이 16.5%p 높고 파라미터 수는 약 7분의 1 |
 | Diffusion Policy | 벤치마크 4종의 과제 12개에서 평균 성공률 47% 개선 |
-| VLA + diffusion 결합 | manipulation 성공률 80% 이상 (결합하지 않은 구현은 40% 미만) |
+| VLA + diffusion 결합 | manipulation 성공률 80% 초과 (결합하지 않은 구현은 40% 미만) |
 | NVIDIA Groot N1 | 파라미터 22억 개, 추론 64ms, VLM 10Hz, Diffusion Transformer 120Hz |
 
 ### 4.2 분야별 적용 사례
@@ -456,6 +461,6 @@ Table I이 비교한 선행 서베이는 다섯 편이다.
 | fig07 | 15 | WFM 학습과 closed-loop 제어 구조 | caption-region | 별표 wiki 권장 (method) |
 | fig08 | 17 | GPAI 적용 분야 일곱 가지와 대표 사례 | caption-region | 별표 wiki 권장 (application) |
 | tab01 | 3 | 선행 서베이 5편과의 비교 | table-region | 별표 wiki 권장 (related work) |
-| tab02 | 3 | 약어 24개 목록 | table-region | (제외 권장, 한글 본문에서 용어를 직접 풀이한다) |
+| tab02 | 3 | 약어 24개 목록 | table-region | wiki 수록 (도식의 모델명과 센서 약어 대조) |
 | tab03 | 16 | 다섯 모델 계열 비교표 | table-region | 별표 wiki 권장 (result) |
 | tab04 | 20 | 한계 9가지 요약표 | table-region | 별표 wiki 권장 (limitation) |
