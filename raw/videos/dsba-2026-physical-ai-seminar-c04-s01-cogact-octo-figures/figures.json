@@ -1,0 +1,252 @@
+[
+  {
+    "id": "slide06",
+    "label": "Slide 6",
+    "kind": "figure",
+    "file": "slide06.png",
+    "timestamp": "02:10",
+    "strategy": "keyframe",
+    "caption": "토큰으로 나눈 제어값과 장애물 양쪽으로 나뉘는 이동 경로",
+    "curated": true
+  },
+  {
+    "id": "slide07",
+    "label": "Slide 7",
+    "kind": "figure",
+    "file": "slide07.png",
+    "timestamp": "03:30",
+    "strategy": "keyframe",
+    "caption": "로봇별 데이터 구성과 카메라 하나만 쓰는 기존 학습 방식",
+    "curated": true
+  },
+  {
+    "id": "slide09",
+    "label": "Slide 9",
+    "kind": "figure",
+    "file": "slide09.png",
+    "timestamp": "05:30",
+    "strategy": "keyframe",
+    "caption": "CogACT와 Octo의 학습 출발점, 요약 벡터와 출력 모듈 비교",
+    "curated": true
+  },
+  {
+    "id": "slide12",
+    "label": "Slide 12",
+    "kind": "figure",
+    "file": "slide12.png",
+    "timestamp": "07:30",
+    "strategy": "keyframe",
+    "caption": "카메라와 지시문에서 16스텝의 손끝 명령까지 이어지는 CogACT의 구조",
+    "curated": true
+  },
+  {
+    "id": "slide13",
+    "label": "Slide 13",
+    "kind": "figure",
+    "file": "slide13.png",
+    "timestamp": "08:50",
+    "strategy": "keyframe",
+    "caption": "두 시각 인코더의 패치 특징과 마지막 토큰에 모이는 장면 정보",
+    "curated": true
+  },
+  {
+    "id": "slide14",
+    "label": "Slide 14",
+    "kind": "figure",
+    "file": "slide14.png",
+    "timestamp": "10:50",
+    "strategy": "keyframe",
+    "caption": "요약 벡터 하나와 노이즈가 섞인 명령 16개를 처리하는 DiT",
+    "curated": true
+  },
+  {
+    "id": "slide15",
+    "label": "Slide 15",
+    "kind": "figure",
+    "file": "slide15.png",
+    "timestamp": "12:10",
+    "strategy": "keyframe",
+    "caption": "정답에 섞은 노이즈를 맞히는 학습과 DDIM 10단계 추론",
+    "curated": true
+  },
+  {
+    "id": "slide16",
+    "label": "Slide 16",
+    "kind": "figure",
+    "file": "slide16.png",
+    "timestamp": "14:10",
+    "strategy": "keyframe",
+    "caption": "같은 실행 시점에 해당하는 예측을 세로로 모아 결합하는 과정",
+    "curated": true
+  },
+  {
+    "id": "slide17",
+    "label": "Slide 17",
+    "kind": "figure",
+    "file": "slide17.png",
+    "timestamp": "16:10",
+    "strategy": "keyframe",
+    "caption": "시뮬레이션 조건 두 가지와 실제 로봇 과제 사진",
+    "curated": false
+  },
+  {
+    "id": "slide18",
+    "label": "Slide 18",
+    "kind": "figure",
+    "file": "slide18.png",
+    "timestamp": "17:30",
+    "strategy": "keyframe",
+    "caption": "Google Robot과 WidowX 시뮬레이션의 과제별 성공률",
+    "curated": true
+  },
+  {
+    "id": "slide19",
+    "label": "Slide 19",
+    "kind": "figure",
+    "file": "slide19.png",
+    "timestamp": "18:50",
+    "strategy": "keyframe",
+    "caption": "같은 시연으로 학습한 세 모델의 Realman과 Franka 결과",
+    "curated": true
+  },
+  {
+    "id": "slide20",
+    "label": "Slide 20",
+    "kind": "figure",
+    "file": "slide20.png",
+    "timestamp": "19:30",
+    "strategy": "keyframe",
+    "caption": "새 테이블과 방해물, 낯선 색과 모양 및 물체 종류에서의 성공률",
+    "curated": true
+  },
+  {
+    "id": "slide21",
+    "label": "Slide 21",
+    "kind": "figure",
+    "file": "slide21.png",
+    "timestamp": "20:50",
+    "strategy": "keyframe",
+    "caption": "출력 모듈의 구조와 크기에 따른 시뮬레이션 평균 성공률",
+    "curated": true
+  },
+  {
+    "id": "slide22",
+    "label": "Slide 22",
+    "kind": "figure",
+    "file": "slide22.png",
+    "timestamp": "22:50",
+    "strategy": "keyframe",
+    "caption": "미래 예측 길이와 실행 명령 결합 방식을 각각 바꾼 실험",
+    "curated": true
+  },
+  {
+    "id": "slide26",
+    "label": "Slide 26",
+    "kind": "figure",
+    "file": "slide26.png",
+    "timestamp": "26:10",
+    "strategy": "keyframe",
+    "caption": "Octo의 공통 Transformer와 새 입력 및 출력을 연결하는 위치",
+    "curated": true
+  },
+  {
+    "id": "slide27",
+    "label": "Slide 27",
+    "kind": "figure",
+    "file": "slide27.png",
+    "timestamp": "27:30",
+    "strategy": "keyframe",
+    "caption": "언어 목표와 카메라 영상을 과제 토큰과 시점별 입력 토큰으로 바꾸는 과정",
+    "curated": true
+  },
+  {
+    "id": "slide28",
+    "label": "Slide 28",
+    "kind": "figure",
+    "file": "slide28.png",
+    "timestamp": "29:30",
+    "strategy": "keyframe",
+    "caption": "시점별 readout 토큰이 과제와 장면 정보를 읽는 방향",
+    "curated": true
+  },
+  {
+    "id": "slide29",
+    "label": "Slide 29",
+    "kind": "figure",
+    "file": "slide29.png",
+    "timestamp": "30:50",
+    "strategy": "keyframe",
+    "caption": "공통 표현을 한 번 계산한 뒤 작은 출력 모듈에서 반복하는 노이즈 제거",
+    "curated": true
+  },
+  {
+    "id": "slide30",
+    "label": "Slide 30",
+    "kind": "figure",
+    "file": "slide30.png",
+    "timestamp": "32:10",
+    "strategy": "keyframe",
+    "caption": "데이터셋별 샘플링 비중과 컵 시연에서 목표 이미지를 얻는 예",
+    "curated": true
+  },
+  {
+    "id": "slide31",
+    "label": "Slide 31",
+    "kind": "figure",
+    "file": "slide31.png",
+    "timestamp": "33:30",
+    "strategy": "keyframe",
+    "caption": "새 센서 인코더와 제어용 출력 모듈을 추가하는 Octo의 학습 구조",
+    "curated": true
+  },
+  {
+    "id": "slide32",
+    "label": "Slide 32",
+    "kind": "figure",
+    "file": "slide32.png",
+    "timestamp": "34:50",
+    "strategy": "keyframe",
+    "caption": "추가 학습 없이 평가한 로봇 세 곳과 추가 학습을 거친 환경 여섯 곳",
+    "curated": false
+  },
+  {
+    "id": "slide33",
+    "label": "Slide 33",
+    "kind": "figure",
+    "file": "slide33.png",
+    "timestamp": "36:10",
+    "strategy": "keyframe",
+    "caption": "학습에서 본 로봇 세 종류에서 환경을 바꾼 언어 과제 성공률",
+    "curated": true
+  },
+  {
+    "id": "slide34",
+    "label": "Slide 34",
+    "kind": "figure",
+    "file": "slide34.png",
+    "timestamp": "37:30",
+    "strategy": "keyframe",
+    "caption": "힘 센서와 관절 제어를 포함한 여섯 환경의 추가 학습 결과",
+    "curated": true
+  },
+  {
+    "id": "slide35",
+    "label": "Slide 35",
+    "kind": "figure",
+    "file": "slide35.png",
+    "timestamp": "38:50",
+    "strategy": "keyframe",
+    "caption": "Octo의 데이터 구성과 출력 방식에 따른 성공률 및 크기별 경향",
+    "curated": true
+  },
+  {
+    "id": "slide38",
+    "label": "Slide 38",
+    "kind": "figure",
+    "file": "slide38.png",
+    "timestamp": "41:30",
+    "strategy": "keyframe",
+    "caption": "장면 요약, 명령 생성과 새 로봇 적응 방식으로 본 두 모델의 차이",
+    "curated": true
+  }
+]

@@ -148,6 +148,7 @@ VLA, world model, robot learning, sim2real 등 물리 세계와 상호작용하�
 - [[physical-ai/dsba-2026-physical-ai-seminar-c03-s01-diffusion-policy-flow-matching|Diffusion Policy와 flow matching (DSBA C03-S01)]]: 우회 경로 학습, 명령 묶음의 재계획, π₀의 속도 예측을 슬라이드 11장으로 설명한다. (2026, video)
 - [[physical-ai/dsba-2026-physical-ai-seminar-c03-s02-dit-fast|DiT와 FAST (DSBA 세미나 C03-S02)]]: DiT의 조건 주입과 이미지 생성 실험, FAST의 로봇 명령 압축과 과제별 성능을 강의 화면 13장으로 살펴본다. (2026, video)
 - [[physical-ai/dsba-2026-physical-ai-seminar-c03-s03-dp3-idp3|DP3와 iDP3 (DSBA 세미나 C03-S03)]]: 입력을 point cloud로 바꾼 DP3의 적은 시연 성능과 humanoid로 옮긴 iDP3의 일반화를 강의 화면 20장으로 정리한다. (2026, video)
+- [[physical-ai/dsba-2026-physical-ai-seminar-c04-s01-cogact-octo|CogACT와 Octo (DSBA 세미나 C04-S01)]]: CogACT가 손끝 명령 16스텝을 생성하는 과정과 Octo가 새 센서와 제어 방식에 적응하는 과정을 강의 슬라이드 23장과 실험 결과로 설명한다. (2026, video)
 - [[physical-ai/engiuniverse-2025-14-key-physical-ai-papers|Physical AI 핵심 논문 14편 리뷰 (엥지유니버스)]]: RT-1 이후 3년의 VLA 연구를 네 단계로 배열한 한국어 27분 총결산 영상. 성능 비교가 아니라 계보를 훑는 지도로 쓴다 (2025, video)
 - [[physical-ai/learnopencv-2025-vision-language-action-models-vla|VLA & Policies for Robots (LearnOpenCV)]]: RT-2부터 Gemini Robotics까지 아홉 모델을 계보순으로 소개하고 네 모델은 실행 코드까지 붙인 튜토리얼 (2025, article)
 - [[physical-ai/engiuniverse-2025-rt1-rt2-robotics-transformer-review|구글 RT-1, RT-2 핵심 논문 리뷰 (엥지유니버스)]]: RT-1과 RT-2 두 논문의 아키텍처를 텐서 크기를 대입해 대조한 한국어 20분 영상. 벤치마크 수치는 다루지 않는다 (2025, video)
