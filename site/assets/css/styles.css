@@ -71,9 +71,6 @@
     /* 작은 글자용 강조색과, 강조색으로 채운 칩 위 글자색. 다크는 --signal 이 글자 대비를 이미 넘는다 */
     --signal-text: var(--signal);
     --signal-ink: var(--bg);
-    /* 채움 버튼(활성 필터 칩, NEW 배지)만 Spotify green. 히어로 글자와 그래프는 --signal 유지. ink 대비 8.90 */
-    --btn: #1ed760;
-    --btn-ink: #04210f;
 
     /* 타입스케일 (모듈러 ~1.2, rem) */
     --text-xs: 0.78rem;
@@ -204,7 +201,7 @@
     --faint: #686f7c; /* AA: bg 4.76 / surface 5.06 / surface-2 4.55 */
     --hairline: #e3e7ee;
     /* 강조색은 밝은 틸로 두고(큰 글자와 그래픽 3:1: bg 3.12 / surface 3.32), 작은 글자는 --signal-text(bg 5.68 / surface-2 5.42 /
-       -dim 틴트 위 4.67 이상), 강조색으로 채운 칩과 배지 위 글자는 짙은 잉크 --signal-ink(5.10) 로 AA 를 맞춘다 (Phase 7 개정 3B).
+       -dim 틴트 위 4.67 이상), 강조색으로 채운 칩 위 글자는 짙은 잉크 --signal-ink(5.10) 로 AA 를 맞춘다 (Phase 7 개정 3B).
        --signal-physical oklch(0.501 0.127 57): bg 5.87 / surface 6.23 / surface-2 5.61 / 틴트 위 4.50 이상 */
     --signal: #0d9f87;
     --signal-dim: rgba(13, 159, 135, 0.14);
@@ -305,8 +302,6 @@
     --signal-dim: var(--signal-physical-dim);
     --signal-text: var(--signal-physical);
     --signal-ink: var(--bg);
-    --btn: var(--signal);
-    --btn-ink: var(--signal-ink);
   }
 }
 
@@ -736,16 +731,16 @@
     border-color: var(--signal);
   }
   .filter-chip.is-active {
-    color: var(--btn-ink);
-    background: var(--btn);
-    border-color: var(--btn);
+    color: var(--signal-ink);
+    background: var(--signal);
+    border-color: var(--signal);
   }
   .filter-count {
     font-size: var(--text-xs);
     color: var(--faint);
   }
   .filter-chip.is-active .filter-count {
-    color: var(--btn-ink); /* 칩 바탕이 --btn 이라 섞으면 AA 미달 */
+    color: inherit;
   }
 
   /* ── 카테고리 밴드 ── */
@@ -939,8 +934,8 @@
     font-size: var(--text-xs);
     font-weight: 600;
     letter-spacing: 0.06em;
-    color: var(--btn-ink);
-    background: var(--btn);
+    color: var(--signal-text);
+    background: var(--signal-dim);
     border-radius: var(--radius-sm);
     padding: 0.05em 0.45em;
     line-height: 1.5;
