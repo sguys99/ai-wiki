@@ -1,0 +1,222 @@
+[
+  {
+    "id": "slide11",
+    "label": "Slide 11",
+    "kind": "figure",
+    "file": "slide11.png",
+    "timestamp": "05:35",
+    "strategy": "keyframe",
+    "caption": "22종 로봇의 데이터 규모와 로봇별 장면, 실행 기록, 스킬 분포",
+    "curated": true
+  },
+  {
+    "id": "slide12",
+    "label": "Slide 12",
+    "kind": "figure",
+    "file": "slide12.png",
+    "timestamp": "07:11",
+    "strategy": "keyframe",
+    "caption": "대표 카메라와 7차원 명령을 맞춘 뒤에도 남는 좌표계와 제어 주기의 차이",
+    "curated": true
+  },
+  {
+    "id": "slide13",
+    "label": "Slide 13",
+    "kind": "figure",
+    "file": "slide13.png",
+    "timestamp": "09:35",
+    "strategy": "keyframe",
+    "caption": "이미지와 지시문을 로봇 명령으로 바꾸는 RT-1-X와 RT-2-X의 구조",
+    "curated": true
+  },
+  {
+    "id": "slide14",
+    "label": "Slide 14",
+    "kind": "figure",
+    "file": "slide14.png",
+    "timestamp": "11:37",
+    "strategy": "keyframe",
+    "caption": "9종 로봇으로 구성한 학습 데이터와 두 모델의 학습 및 실행 환경",
+    "curated": false
+  },
+  {
+    "id": "slide16",
+    "label": "Slide 16",
+    "kind": "figure",
+    "file": "slide16.png",
+    "timestamp": "14:44",
+    "strategy": "keyframe",
+    "caption": "소규모 다섯 도메인의 성공률과 단일 로봇 학습 대비 RT-1-X의 이득",
+    "curated": true
+  },
+  {
+    "id": "slide17",
+    "label": "Slide 17",
+    "kind": "figure",
+    "file": "slide17.png",
+    "timestamp": "15:33",
+    "strategy": "keyframe",
+    "caption": "Bridge 두 연구실과 Google Robot에서 모델 크기에 따라 달라진 성공률",
+    "curated": true
+  },
+  {
+    "id": "slide18",
+    "label": "Slide 18",
+    "kind": "figure",
+    "file": "slide18.png",
+    "timestamp": "16:35",
+    "strategy": "keyframe",
+    "caption": "WidowX의 위치 이동 과제를 Google Robot에서 수행한 스킬 전이 실험",
+    "curated": true
+  },
+  {
+    "id": "slide19",
+    "label": "Slide 19",
+    "kind": "figure",
+    "file": "slide19.png",
+    "timestamp": "17:40",
+    "strategy": "keyframe",
+    "caption": "Bridge 데이터, 이미지 이력, 웹 pre-training 조건을 바꾼 스킬 전이 실험",
+    "curated": true
+  },
+  {
+    "id": "slide23",
+    "label": "Slide 23",
+    "kind": "figure",
+    "file": "slide23.png",
+    "timestamp": "21:10",
+    "strategy": "keyframe",
+    "caption": "가중치 공개와 새 로봇 적응을 포함한 OpenVLA의 네 가지 기여",
+    "curated": false
+  },
+  {
+    "id": "slide24",
+    "label": "Slide 24",
+    "kind": "figure",
+    "file": "slide24.png",
+    "timestamp": "22:20",
+    "strategy": "keyframe",
+    "caption": "가지와 그릇이 있는 장면에서 두 시각 인코더와 언어 모델을 거쳐 명령을 생성하는 과정",
+    "curated": true
+  },
+  {
+    "id": "slide25",
+    "label": "Slide 25",
+    "kind": "figure",
+    "file": "slide25.png",
+    "timestamp": "23:28",
+    "strategy": "keyframe",
+    "caption": "연속 제어값을 256개 구간으로 나누고 기존 어휘에 대응시키는 학습 절차",
+    "curated": true
+  },
+  {
+    "id": "slide26",
+    "label": "Slide 26",
+    "kind": "figure",
+    "file": "slide26.png",
+    "timestamp": "24:38",
+    "strategy": "keyframe",
+    "caption": "카메라와 팔 형식에 따른 데이터 선별, 혼합 비율 조정, DROID의 사용 시점",
+    "curated": true
+  },
+  {
+    "id": "slide27",
+    "label": "Slide 27",
+    "kind": "figure",
+    "file": "slide27.png",
+    "timestamp": "25:40",
+    "strategy": "keyframe",
+    "caption": "이미지 해상도와 시각 인코더 학습 여부를 정한 소규모 실험 및 학습 비용",
+    "curated": false
+  },
+  {
+    "id": "slide29",
+    "label": "Slide 29",
+    "kind": "figure",
+    "file": "slide29.png",
+    "timestamp": "27:20",
+    "strategy": "keyframe",
+    "caption": "WidowX의 시각, 동작, 물리, 의미 일반화 및 지시 대상 선택 성공률",
+    "curated": true
+  },
+  {
+    "id": "slide30",
+    "label": "Slide 30",
+    "kind": "figure",
+    "file": "slide30.png",
+    "timestamp": "28:20",
+    "strategy": "keyframe",
+    "caption": "Google Robot의 익숙한 과제와 낯선 조건에서 비교한 네 모델의 성공률",
+    "curated": true
+  },
+  {
+    "id": "slide31",
+    "label": "Slide 31",
+    "kind": "figure",
+    "file": "slide31.png",
+    "timestamp": "29:10",
+    "strategy": "keyframe",
+    "caption": "Bridge 8개 과제에서 로봇 데이터 pre-training과 두 번째 시각 인코더를 차례로 제외한 결과",
+    "curated": true
+  },
+  {
+    "id": "slide32",
+    "label": "Slide 32",
+    "kind": "figure",
+    "file": "slide32.png",
+    "timestamp": "30:26",
+    "strategy": "keyframe",
+    "caption": "시연 데이터로 적응시킨 두 Franka 환경의 제어 주기와 비교 모델",
+    "curated": false
+  },
+  {
+    "id": "slide33",
+    "label": "Slide 33",
+    "kind": "figure",
+    "file": "slide33.png",
+    "timestamp": "31:20",
+    "strategy": "keyframe",
+    "caption": "두 Franka 환경의 단일 지시 과제와 여러 물체 중 대상을 선택하는 과제별 성공률",
+    "curated": true
+  },
+  {
+    "id": "slide34",
+    "label": "Slide 34",
+    "kind": "figure",
+    "file": "slide34.png",
+    "timestamp": "31:50",
+    "strategy": "keyframe",
+    "caption": "전체 가중치 학습과 LoRA의 성공률, 갱신 파라미터 수, 학습 메모리 비교",
+    "curated": true
+  },
+  {
+    "id": "slide35",
+    "label": "Slide 35",
+    "kind": "figure",
+    "file": "slide35.png",
+    "timestamp": "32:45",
+    "strategy": "keyframe",
+    "caption": "추론 정밀도별 GPU 메모리와 Bridge 성공률 및 기기별 초당 명령 수",
+    "curated": true
+  },
+  {
+    "id": "slide36",
+    "label": "Slide 36",
+    "kind": "figure",
+    "file": "slide36.png",
+    "timestamp": "33:35",
+    "strategy": "keyframe",
+    "caption": "단일 카메라 입력, 추론 속도와 반복 사용 시 신뢰성에 남은 한계",
+    "curated": false
+  },
+  {
+    "id": "slide37",
+    "label": "Slide 37",
+    "kind": "figure",
+    "file": "slide37.png",
+    "timestamp": "35:05",
+    "strategy": "keyframe",
+    "caption": "데이터 공개와 모델 가중치 공개가 후속 실험에 제공하는 기반",
+    "curated": false
+  }
+]
