@@ -1726,6 +1726,7 @@
     .nav-tags,
     .nav-graph,
     .nav-about,
+    .nav-maintainer,
     .nav-github {
       display: none;
     }
@@ -1764,7 +1765,7 @@
     display: none;
   }
   @media (max-width: 560px) {
-    html:not(.js) :is(.nav-tags, .nav-graph, .nav-about, .nav-github) {
+    html:not(.js) :is(.nav-tags, .nav-graph, .nav-about, .nav-maintainer, .nav-github) {
       display: inline-flex;
     }
   }
