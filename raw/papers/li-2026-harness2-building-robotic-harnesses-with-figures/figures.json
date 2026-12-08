@@ -1,0 +1,615 @@
+[
+  {
+    "id": "fig01",
+    "label": "Figure 1",
+    "kind": "figure",
+    "file": "assets/li-2026-harness2-building-robotic-harnesses-with/fig01.png",
+    "raw": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/fig01.png",
+    "page": 2,
+    "caption": "Figure 1 Overview of Harness 2 . A VLM used directly as the policy fails at fine-grained manipulation: some stages need geometry it cannot perceive at the millimeter level, and others need control more reliable and faster than its calls. In Harness 2 , an outer harness (Claude) rolls out the inner h",
+    "bbox": [
+      88.38,
+      57.76,
+      523.64,
+      349.08
+    ],
+    "bbox_norm": [
+      0.1444,
+      0.0729,
+      0.8556,
+      0.4408
+    ],
+    "dpi": 300,
+    "area_frac": 0.262,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/_overlay/p02.png"
+  },
+  {
+    "id": "fig02",
+    "label": "Figure 2",
+    "kind": "figure",
+    "file": "assets/li-2026-harness2-building-robotic-harnesses-with/fig02.png",
+    "raw": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/fig02.png",
+    "page": 4,
+    "caption": "Figure 2 Pipeline of Harness 2 . In simulation, the outer harness (Claude) builds the inner harness of each task: it decomposes the task into stages, allocates a tool type to each stage with the takeover probe, and then rolls the inner harness out, localizes the first failing stage, and revises that",
+    "bbox": [
+      73.0,
+      69.0,
+      539.0,
+      359.0
+    ],
+    "bbox_norm": [
+      0.1193,
+      0.0871,
+      0.8807,
+      0.4533
+    ],
+    "dpi": 300,
+    "area_frac": 0.279,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/_overlay/p04.png"
+  },
+  {
+    "id": "fig03",
+    "label": "Figure 3",
+    "kind": "figure",
+    "file": "assets/li-2026-harness2-building-robotic-harnesses-with/fig03.png",
+    "raw": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/fig03.png",
+    "page": 10,
+    "caption": "Figure 3 Keypoint localizer vs. SAM3-based localization on plug_in_charger . Top: frames from the head and wrist cameras in simulation and on the real robot. KPNet predicts keypoints on the power strip (dots) and recovers the outlet positions ( × ) by PnP; SAM3 segments the strip (orange), and the o",
+    "bbox": [
+      68.0,
+      62.0,
+      545.0,
+      301.0
+    ],
+    "bbox_norm": [
+      0.1111,
+      0.0783,
+      0.8905,
+      0.3801
+    ],
+    "dpi": 300,
+    "area_frac": 0.235,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/_overlay/p10.png"
+  },
+  {
+    "id": "fig04",
+    "label": "Figure 4",
+    "kind": "figure",
+    "file": "assets/li-2026-harness2-building-robotic-harnesses-with/fig04.png",
+    "raw": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/fig04.png",
+    "page": 20,
+    "caption": "Figure 4 Stage decomposition found by the outer agent in simulation, shown on the real robot. Each row starts from a randomized layout and shows the end of each stage: fill_egg_holder (grasp, lift, carry, place), plug_in_charger and insert_key (grasp, carry to the handover pose, hand over, align and",
+    "bbox": [
+      64.87,
+      57.78,
+      547.12,
+      301.38
+    ],
+    "bbox_norm": [
+      0.106,
+      0.073,
+      0.894,
+      0.3805
+    ],
+    "dpi": 300,
+    "area_frac": 0.242,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/_overlay/p20.png"
+  },
+  {
+    "id": "fig05",
+    "label": "Figure 5",
+    "kind": "figure",
+    "file": "assets/li-2026-harness2-building-robotic-harnesses-with/fig05.png",
+    "raw": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/fig05.png",
+    "page": 20,
+    "caption": "Figure 5 The complete outer harness : an unmodified coding agent and the plain text it reads. The method note states the three decisions (decompose, allocate, revise) in a few sentences and gives a generic training recipe; every task- specific decision is made by the agent. The builds of Table 8 sta",
+    "bbox": [
+      66.03,
+      360.7,
+      301.63,
+      424.87
+    ],
+    "bbox_norm": [
+      0.1079,
+      0.4554,
+      0.4929,
+      0.5365
+    ],
+    "dpi": 300,
+    "area_frac": 0.031,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/_overlay/p20.png"
+  },
+  {
+    "id": "tab01",
+    "label": "Table 1",
+    "kind": "table",
+    "file": "assets/li-2026-harness2-building-robotic-harnesses-with/tab01.png",
+    "raw": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/tab01.png",
+    "page": 5,
+    "caption": "Table 1 Inner harnesses built by the outer agent in simulation. Per task, the stages run by VLA skills and by scripts, and the visual localizers used. KPNet: keypoint network; SegNet: segmentation network; parentheses: camera, or the held object for Toolbox. The VLM selects each tool and executes th",
+    "bbox": [
+      312.0,
+      60.0,
+      544.0,
+      231.0
+    ],
+    "bbox_norm": [
+      0.5098,
+      0.0758,
+      0.8889,
+      0.2917
+    ],
+    "dpi": 300,
+    "area_frac": 0.082,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/_overlay/p05.png"
+  },
+  {
+    "id": "tab02",
+    "label": "Table 2",
+    "kind": "table",
+    "file": "assets/li-2026-harness2-building-robotic-harnesses-with/tab02.png",
+    "raw": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/tab02.png",
+    "page": 8,
+    "caption": "Table 2 First-attempt success rate (%, ↑ ) on all official layouts of each task: 165 (3 seeds × 55), 188 for fill_egg_holder ; for Pack and Mugs, the mean of base and random layouts, as on the leaderboard (Pack: 165 base and 90 random; Mugs: 90 and 90). Plug: plug_in_charger ; Key: insert_key ; Tube",
+    "bbox": [
+      94.0,
+      60.0,
+      518.0,
+      159.0
+    ],
+    "bbox_norm": [
+      0.1536,
+      0.0758,
+      0.8464,
+      0.2008
+    ],
+    "dpi": 300,
+    "area_frac": 0.087,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/_overlay/p08.png"
+  },
+  {
+    "id": "tab03",
+    "label": "Table 3",
+    "kind": "table",
+    "file": "assets/li-2026-harness2-building-robotic-harnesses-with/tab03.png",
+    "raw": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/tab03.png",
+    "page": 8,
+    "caption": "Table 3 Real-robot results , 10 trials per task. Harness 2 is deployed zero-shot from simulation; π 0 . 5 is post-trained on teleoperated demonstrations on the same setup. 95% Wilson intervals: 59.6–98.2 (9/10), 23.7–76.3 (5/10), 5.7– 51.0 (2/10), 0–27.8 (0/10); Harness 2 vs. π 0 . 5 , Fisher exact ",
+    "bbox": [
+      317.0,
+      264.0,
+      539.0,
+      360.0
+    ],
+    "bbox_norm": [
+      0.518,
+      0.3333,
+      0.8807,
+      0.4545
+    ],
+    "dpi": 300,
+    "area_frac": 0.044,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/_overlay/p08.png"
+  },
+  {
+    "id": "tab04",
+    "label": "Table 4",
+    "kind": "table",
+    "file": "assets/li-2026-harness2-building-robotic-harnesses-with/tab04.png",
+    "raw": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/tab04.png",
+    "page": 9,
+    "caption": "Table 4 Takeover probe on plug_in_charger (S1–S3: grasp, carry, handover; S4–S5: align, insert), 14 handover layouts × 2. Rows 2–3 use an earlier student (25/28 handover).",
+    "bbox": [
+      116.0,
+      60.0,
+      252.0,
+      113.0
+    ],
+    "bbox_norm": [
+      0.1895,
+      0.0758,
+      0.4118,
+      0.1427
+    ],
+    "dpi": 300,
+    "area_frac": 0.015,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/_overlay/p09.png"
+  },
+  {
+    "id": "tab05",
+    "label": "Table 5",
+    "kind": "table",
+    "file": "assets/li-2026-harness2-building-robotic-harnesses-with/tab05.png",
+    "raw": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/tab05.png",
+    "page": 9,
+    "caption": "Table 5 Ablations on official layouts (first-attempt success, %). Every variant removes one part of the final inner harness and runs on all 55 layouts of seed 0 with the same initial states and step budgets. Full inner harness: Plug re-run on all 165 layouts (159/165, 53/55 on seed 0; Table 2 report",
+    "bbox": [
+      312.0,
+      60.0,
+      544.0,
+      159.0
+    ],
+    "bbox_norm": [
+      0.5098,
+      0.0758,
+      0.8889,
+      0.2008
+    ],
+    "dpi": 300,
+    "area_frac": 0.047,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/_overlay/p09.png"
+  },
+  {
+    "id": "tab06",
+    "label": "Table 6",
+    "kind": "table",
+    "file": "assets/li-2026-harness2-building-robotic-harnesses-with/tab06.png",
+    "raw": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/tab06.png",
+    "page": 9,
+    "caption": "Table 6 Localizer accuracy on plug_in_charger : mean xy error of the three outlet positions over 1174 frames at which the VLM called the localizer after the handover (official seeds 0 and 2); Near: 963 frames with the gripper",
+    "bbox": [
+      312.0,
+      279.0,
+      544.0,
+      370.0
+    ],
+    "bbox_norm": [
+      0.5098,
+      0.3523,
+      0.8889,
+      0.4672
+    ],
+    "dpi": 300,
+    "area_frac": 0.044,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/_overlay/p09.png"
+  },
+  {
+    "id": "tab07",
+    "label": "Table 7",
+    "kind": "table",
+    "file": "assets/li-2026-harness2-building-robotic-harnesses-with/tab07.png",
+    "raw": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/tab07.png",
+    "page": 10,
+    "caption": "Table 7 Localizer accuracy on new frames of plug_in_- charger : all 1212 localizer calls after the handover in a rerun of the deployed harness on the 110 official layouts of seeds 0 and 2; Near: 996 frames with the gripper tip within 6 cm of the power strip. Columns as in Table 6 ; h/w: head/wrist c",
+    "bbox": [
+      68.0,
+      397.0,
+      300.0,
+      530.0
+    ],
+    "bbox_norm": [
+      0.1111,
+      0.5013,
+      0.4902,
+      0.6692
+    ],
+    "dpi": 300,
+    "area_frac": 0.064,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/_overlay/p10.png"
+  },
+  {
+    "id": "tab08",
+    "label": "Table 8",
+    "kind": "table",
+    "file": "assets/li-2026-harness2-building-robotic-harnesses-with/tab08.png",
+    "raw": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/tab08.png",
+    "page": 11,
+    "caption": "Table 8 Builds from scratch. Time: wall clock until the reported version, excluding the periods in which the outer agent had stopped and waited to be resumed; SR: its success rate (%); Human: human interventions until then. Each build exceeds the best leaderboard entry within hours, while the highes",
+    "bbox": [
+      115.0,
+      60.0,
+      252.0,
+      124.0
+    ],
+    "bbox_norm": [
+      0.1879,
+      0.0758,
+      0.4118,
+      0.1566
+    ],
+    "dpi": 300,
+    "area_frac": 0.018,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/_overlay/p11.png"
+  },
+  {
+    "id": "tab09",
+    "label": "Table 9",
+    "kind": "table",
+    "file": "assets/li-2026-harness2-building-robotic-harnesses-with/tab09.png",
+    "raw": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/tab09.png",
+    "page": 11,
+    "caption": "Table 9 Deployment efficiency on plug_in_charger with the same VLM (Astra). Medians per episode of the number of VLM calls and of the time to success, where a failed episode counts as the time at the episode limit. Direct control never succeeds, so its time is the time to reach that limit ( Section ",
+    "bbox": [
+      74.0,
+      244.0,
+      294.0,
+      297.0
+    ],
+    "bbox_norm": [
+      0.1209,
+      0.3081,
+      0.4804,
+      0.375
+    ],
+    "dpi": 300,
+    "area_frac": 0.024,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/_overlay/p11.png"
+  },
+  {
+    "id": "tab10",
+    "label": "Table 10",
+    "kind": "table",
+    "file": "assets/li-2026-harness2-building-robotic-harnesses-with/tab10.png",
+    "raw": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/tab10.png",
+    "page": 16,
+    "caption": "Table 10 Ratio to the best leaderboard entry per task (first- attempt success, %). Ours: Harness 2 ; Best: best entry; Ratio: Ours / Best. The largest ratio is 8.2 × (Egg); the group rows compare the group averages; Pack and Mugs: mean of base and random layouts.",
+    "bbox": [
+      361.0,
+      60.0,
+      495.0,
+      203.0
+    ],
+    "bbox_norm": [
+      0.5899,
+      0.0758,
+      0.8088,
+      0.2563
+    ],
+    "dpi": 300,
+    "area_frac": 0.04,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/_overlay/p16.png"
+  },
+  {
+    "id": "tab11",
+    "label": "Table 11",
+    "kind": "table",
+    "file": "assets/li-2026-harness2-building-robotic-harnesses-with/tab11.png",
+    "raw": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/tab11.png",
+    "page": 16,
+    "caption": "Table 11 First-attempt success of Harness 2 per official seed (totals as in the main results; for pack_objects_into_-",
+    "bbox": [
+      312.0,
+      269.0,
+      544.0,
+      402.0
+    ],
+    "bbox_norm": [
+      0.5098,
+      0.3396,
+      0.8889,
+      0.5076
+    ],
+    "dpi": 300,
+    "area_frac": 0.064,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/_overlay/p16.png"
+  },
+  {
+    "id": "tab12",
+    "label": "Table 12",
+    "kind": "table",
+    "file": "assets/li-2026-harness2-building-robotic-harnesses-with/tab12.png",
+    "raw": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/tab12.png",
+    "page": 17,
+    "caption": "Table 12 Teacher training compared with TD3 [ 10 ]. The critics and target updates follow TD3. The teacher acts in action chunks, anchors the actor to a reference controller and later to its best policy, and is initialized by behavior cloning on the reference ( Section B.1 ).",
+    "bbox": [
+      312.0,
+      60.0,
+      544.0,
+      131.0
+    ],
+    "bbox_norm": [
+      0.5098,
+      0.0758,
+      0.8889,
+      0.1654
+    ],
+    "dpi": 300,
+    "area_frac": 0.034,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/_overlay/p17.png"
+  },
+  {
+    "id": "tab13",
+    "label": "Table 13",
+    "kind": "table",
+    "file": "assets/li-2026-harness2-building-robotic-harnesses-with/tab13.png",
+    "raw": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/tab13.png",
+    "page": 18,
+    "caption": "Table 13 Student data collection compared with DAgger [ 39 ]. As in DAgger, the student is retrained on teacher-labeled data aggregated over iterations. Each action chunk, rather than each step, is executed by the teacher with probability β and otherwise by the student. Each retraining starts from t",
+    "bbox": [
+      68.0,
+      60.0,
+      300.0,
+      126.0
+    ],
+    "bbox_norm": [
+      0.1111,
+      0.0758,
+      0.4902,
+      0.1591
+    ],
+    "dpi": 300,
+    "area_frac": 0.032,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/_overlay/p18.png"
+  },
+  {
+    "id": "tab14",
+    "label": "Table 14",
+    "kind": "table",
+    "file": "assets/li-2026-harness2-building-robotic-harnesses-with/tab14.png",
+    "raw": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/tab14.png",
+    "page": 18,
+    "caption": "Table 14 Student hyperparameters for data collection and training ( Section B.2 ); the last row is the encoder abla- tion.",
+    "bbox": [
+      312.0,
+      60.0,
+      544.0,
+      195.0
+    ],
+    "bbox_norm": [
+      0.5098,
+      0.0758,
+      0.8889,
+      0.2462
+    ],
+    "dpi": 300,
+    "area_frac": 0.065,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/_overlay/p18.png"
+  },
+  {
+    "id": "tab15",
+    "label": "Table 15",
+    "kind": "table",
+    "file": "assets/li-2026-harness2-building-robotic-harnesses-with/tab15.png",
+    "raw": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/tab15.png",
+    "page": 21,
+    "caption": "Table 15 Simpler alternatives to the decisions of the outer agent , each measured as an inner-harness variant. Triples: Plug / Key / Tubes.",
+    "bbox": [
+      68.0,
+      60.0,
+      300.0,
+      224.0
+    ],
+    "bbox_norm": [
+      0.1111,
+      0.0758,
+      0.4902,
+      0.2828
+    ],
+    "dpi": 300,
+    "area_frac": 0.078,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/_overlay/p21.png"
+  },
+  {
+    "id": "tab16",
+    "label": "Table 16",
+    "kind": "table",
+    "file": "assets/li-2026-harness2-building-robotic-harnesses-with/tab16.png",
+    "raw": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/tab16.png",
+    "page": 21,
+    "caption": "Table 16 Versions of the insert_key build from scratch. Time: as in Table 8 ; SR: success on official seed 1 (%), each version tested once. v4 is also tested once on official seed 2 (96.4%).",
+    "bbox": [
+      82.0,
+      267.0,
+      285.0,
+      462.0
+    ],
+    "bbox_norm": [
+      0.134,
+      0.3371,
+      0.4657,
+      0.5833
+    ],
+    "dpi": 300,
+    "area_frac": 0.082,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/_overlay/p21.png"
+  },
+  {
+    "id": "tab17",
+    "label": "Table 17",
+    "kind": "table",
+    "file": "assets/li-2026-harness2-building-robotic-harnesses-with/tab17.png",
+    "raw": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/tab17.png",
+    "page": 22,
+    "caption": "Table 17 KPNet vs. DINOv3 keypoint localization on plug_- in_charger . Error of the measured offset that alignment corrects, on wrist-camera frames in which the receiving gripper holds the charger within 20 mm of the target. The trained methods use the same simulator labels ( Sec- tion B.3 ).",
+    "bbox": [
+      68.0,
+      60.0,
+      300.0,
+      123.0
+    ],
+    "bbox_norm": [
+      0.1111,
+      0.0758,
+      0.4902,
+      0.1553
+    ],
+    "dpi": 300,
+    "area_frac": 0.03,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/li-2026-harness2-building-robotic-harnesses-with-figures/_overlay/p22.png"
+  }
+]

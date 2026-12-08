@@ -86,6 +86,8 @@ Vector DB, RAG 인프라, embedding store (pgvector, Qdrant, Weaviate 등).
 
 VLA, world model, robot learning, sim2real 등 물리 세계와 상호작용하는 방법.
 
+- [[physical-ai/li-2026-harness2-building-robotic-harnesses-with|Harness²]]: 코딩 에이전트가 정밀 조작 단계별 제어 스킬과 위치 추정기를 학습한다. RoboDojo 여덟 과제 평균 69.0%, 실제 충전기와 열쇠 삽입에서 각각 9/10을 기록했다. (2026, paper)
+
 - [[physical-ai/open-x-embodiment-2023-robotic-learning-datasets-and-rt-x|Open X-Embodiment / RT-X 프로젝트 페이지]]: 로봇 데이터셋 60종을 한 형식으로 합친 데이터셋과 그 위에서 다시 학습한 RT-1-X, RT-2-X를 소개하는 공식 사이트 (2023, article)
 - [[physical-ai/lu-2026-aspire-agentic-skills-discovery-for|ASPIRE (NVIDIA GEAR)]]: 로봇 policy를 신경망 가중치가 아니라 코딩 에이전트가 고쳐 쓰는 Python 프로그램으로 두는 지속학습 시스템. 검증된 수정을 skill library에 쌓아 재사용한다 (2026, paper)
 - [[physical-ai/li-2026-roboclaw-an-agentic-framework-for|RoboClaw (AgiBot)]]: 데이터 수집과 policy 학습과 과제 실행을 하나의 VLM 컨트롤러 아래로 합친 agentic 프레임워크. forward 동작에 inverse 복구 동작을 짝지어 사람 없이 환경을 리셋한다 (2026, paper)
