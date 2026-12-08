@@ -248,6 +248,7 @@ VLA, world model, robot learning, sim2real 등 물리 세계와 상호작용하�
 
 ## Agents (agents)
 
+- [[agents/runkle-2026-building-persistent-agents|장기 목표를 맡는 에이전트 설계]]: LangChain의 영업 사례와 원문 도식 16장으로 메모리 갱신, 실행 재개, 지연된 성과 평가, 사용자별 권한 집행을 설명한다 (2026, article)
 Agentic 시스템, tool use, planning, LangGraph 등.
 
 - [[agents/hu-2026-building-always-on-agents|상시 에이전트의 실행과 상태 관리]]: 수신함과 타이머가 에이전트를 깨우고 메모리, 권한, 발신함이 다음 실행과 사용자 응답을 잇는 과정을 설명한다. (2026, article)
