@@ -357,6 +357,7 @@ Agentic 시스템, tool use, planning, LangGraph 등.
 
 RAG 응용, 도메인 적용 사례, 제품 패턴.
 
+- [[applications/anthropics-knowledge-work-plugins|Claude 직무별 업무 플러그인]]: Anthropic의 플러그인 11종을 직무와 연결 서비스별로 정리하고, Cowork와 Claude Code에서 설치해 팀의 업무 절차에 맞추는 방법을 설명한다 (2026, repo)
 - [[applications/tt-a1i-archify|Archify]]: 자연어 설명과 코드를 10종의 대화형 다이어그램이나 한 페이지 해설로 만드는 스킬. Codex 설치부터 HTML 생성, 의존성 진단과 PR 해설까지 다룬다 (2026, repo)
 - [[applications/shatzkamer-2026-thinking-about-the-evolution-of|AI 도입 현장에서 달라진 FDE의 역할]]: 플랫폼 구축에서 AI 시제품 배포, 고객의 독립 운영까지 FDE의 책임이 어떻게 넓어졌는지 세 시기로 나눠 설명한다 (2026, article)
 - [[applications/maier-2025-llms-reproduce-human-purchase-intent|가상 소비자의 구매 의향을 읽는 법]]: 미국 소비자 9,300명의 설문과 가상 패널을 비교한다. 서술형 답을 점수 분포로 바꾸는 방법과 제품별 구매 의향에서 상관 달성률 90%가 뜻하는 바를 설명한다 (2025, paper)
