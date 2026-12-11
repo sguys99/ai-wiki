@@ -112,18 +112,19 @@ ${extraScripts}
 
 // ── 헤더 (sticky frosted) ─────────────────────────────────────────────────────
 //
-// 데스크톱: 워드마크 + [검색][About][테마].
-// 모바일(≤560px): 워드마크 + 아이콘 행([검색][테마][☰ 햄버거]) — About/홈/GitHub 는
-//   햄버거가 여는 #site-menu 시트로 이동(nav.js 가 토글). 검색·테마는 항상 노출.
+// 그래프·검색·테마는 모든 화면에 표시하고 좁은 화면의 보조 링크는 메뉴에 모은다.
 function header() {
   return `<header class="site-header">
   <a class="wordmark" href="${href('/')}">ai<span class="wordmark-dot">·</span>wiki</a>
   <nav class="site-nav" aria-label="주요">
+    <a class="nav-btn nav-graph" href="${href('/graph/')}">
+      <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10 11-6M4 10l11 6" fill="none" stroke="currentColor" stroke-width="1.6"/><g fill="currentColor"><circle cx="4" cy="10" r="2.5"/><circle cx="15" cy="4" r="2.5"/><circle cx="15" cy="16" r="2.5"/></g></svg>
+      그래프
+    </a>
     <button type="button" class="nav-btn" data-search-trigger data-pagefind="${escapeHtml(href('/pagefind/pagefind.js'))}" aria-label="검색 ⌘K" title="검색 (Ctrl/⌘ K)">
       <span class="nav-btn-ico" aria-hidden="true">⌕</span><span class="nav-btn-label">검색</span><kbd class="nav-kbd">⌘K</kbd>
     </button>
     <a class="nav-btn nav-tags" href="${href('/tags/')}">태그</a>
-    <a class="nav-btn nav-graph" href="${href('/graph/')}">그래프</a>
     <a class="nav-btn nav-about" href="${href('/about/')}">About</a>
     <a class="nav-btn nav-maintainer" href="${escapeHtml(SITE.maintainerUrl)}" target="_blank" rel="noopener">운영자</a>
     <a class="nav-btn nav-github" href="${escapeHtml(GH_URL)}" target="_blank" rel="noopener" aria-label="GitHub 저장소" title="GitHub 저장소">
@@ -137,7 +138,6 @@ function header() {
   <div id="site-menu" class="site-menu" hidden>
     <a href="${href('/')}">홈</a>
     <a href="${href('/tags/')}">태그</a>
-    <a href="${href('/graph/')}">그래프</a>
     <a href="${href('/about/')}">About</a>
     <a href="${escapeHtml(SITE.maintainerUrl)}" target="_blank" rel="noopener">운영자</a>
     <a href="${escapeHtml(GH_URL)}" target="_blank" rel="noopener">GitHub ↗</a>
@@ -214,6 +214,7 @@ export function home(data) {
       <div><dt>links</dt><dd>${stats.links}</dd></div>
       <div><dt>categories</dt><dd>${stats.categories}</dd></div>
     </dl>
+    <a class="hero-graph-link" href="${href('/graph/')}">전체 그래프 열기</a>
   </div>
 </section>`;
 

@@ -53,9 +53,9 @@
 
     // 데스크톱 폭으로 넘어가면(메뉴가 인라인으로 노출되므로) 시트 상태 초기화.
     if (window.matchMedia) {
-      var mq = window.matchMedia('(min-width: 561px)');
+      var mq = window.matchMedia('(max-width: 780px)');
       var onWide = function (e) {
-        if (e.matches && isOpen()) setOpen(false);
+        if (!e.matches && isOpen()) setOpen(false);
       };
       if (mq.addEventListener) mq.addEventListener('change', onWide);
       else if (mq.addListener) mq.addListener(onWide);
