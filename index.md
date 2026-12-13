@@ -81,6 +81,7 @@ Vector DB, RAG 인프라, embedding store (pgvector, Qdrant, Weaviate 등).
 - [[llms/raschka-2026-gpt-6-astra-looped-transformers-and|Looped Transformer와 GPT-6 Astra]]: 가중치를 공유하는 깊이 반복의 구조와 비용, 반복 횟수 결정, Huginn 결과, CoT monitorability 논쟁을 세 글로 통합 정리 (2026, article)
 - [[llms/anthropic-2026-which-claude-model-should-you|Which Claude Model Should You Build With?]]: Claude 네 모델 선택 가이드. Opus 5.5 medium에서 시작해 effort level과 검증을 먼저 조정하고 완료 과제당 비용으로 비교한다 (2026, article)
 - [[llms/yang-2023-looped-transformers-are-better-at|Looped Transformers (ICLR 2024)]]: 1층 블록을 입력 주입과 함께 반복하는 looped transformer 학습법. 12층 대비 1/12 파라미터로 in-context 회귀에서 대등하거나 낫다 (2023, paper)
+- [[llms/ryan-2026-generative-curation-yields-bigger-and|Generative Curation과 Atlantic-CC]]: 웹 문서 선별과 추출을 자연어 명세로 정의하고 소형 분류기와 추출기로 재현해 17조 1,000억 토큰을 확보했다. 학습량과 혼합 비율에 따른 성능 차이를 분석한다 (2026, paper)
 
 ## Physical AI (physical-ai)
 

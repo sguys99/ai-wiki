@@ -1,0 +1,791 @@
+[
+  {
+    "id": "fig01",
+    "label": "Figure 1",
+    "kind": "figure",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/fig01.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/fig01.png",
+    "page": 1,
+    "caption": "Figure 1: Traditional Web Data Curation relies on a chain of rule-based extractors and filters, while GC-LLM and GC-Cascade perform the process with models. Generative Curation yields more to- kens and lower loss on Uncheatable Eval using the DCLM-400M-1x Pool, extending the Pareto Frontier for data",
+    "bbox": [
+      121.8,
+      521.98,
+      490.2,
+      679.91
+    ],
+    "bbox_norm": [
+      0.199,
+      0.6591,
+      0.801,
+      0.8585
+    ],
+    "dpi": 300,
+    "area_frac": 0.12,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p01.png"
+  },
+  {
+    "id": "fig02",
+    "label": "Figure 2",
+    "kind": "figure",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/fig02.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/fig02.png",
+    "page": 2,
+    "caption": "Figure 2: Left : Traditional data curation pipeline (here DCLM ( Li et al. , 2024 )) drops a math page due to the language ID and token repetition, and deletes code due to extraction rules. Right : On the same pages, our spec-driven curator retains both and preserves math and code formatting.",
+    "bbox": [
+      100.85,
+      220.64,
+      510.18,
+      385.11
+    ],
+    "bbox_norm": [
+      0.1648,
+      0.2786,
+      0.8336,
+      0.4863
+    ],
+    "dpi": 300,
+    "area_frac": 0.139,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p02.png"
+  },
+  {
+    "id": "fig03",
+    "label": "Figure 3",
+    "kind": "figure",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/fig03.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/fig03.png",
+    "page": 5,
+    "caption": "Figure 3: Relative Throughput and Agreement of our classifiers versus the full GC-LLM Qwen 8B system. We build our cascade by taking a Pareto- dominant config from each model family and tuning thresholds so they work together. Our final cascade achieves an F1 of 0.871 with 921 × the throughput.",
+    "bbox": [
+      293.88,
+      287.04,
+      510.29,
+      421.8
+    ],
+    "bbox_norm": [
+      0.4802,
+      0.3624,
+      0.8338,
+      0.5326
+    ],
+    "dpi": 300,
+    "area_frac": 0.06,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p05.png"
+  },
+  {
+    "id": "fig04",
+    "label": "Figure 4",
+    "kind": "figure",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/fig04.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/fig04.png",
+    "page": 7,
+    "caption": "Figure 4: Olmix eval bpb on data mixes tuned for Olmix evals. All data from DCLM-400M-1x pool. At the 1B and 2.9B scales GC-Cascade reaches the lowest best observed bpb of any curation strategy, and at 157M GC-LLM does. DCLM is lowest at small budgets, but degrades quickly upon exhausting its unique",
+    "bbox": [
+      102.0,
+      75.86,
+      510.0,
+      233.08
+    ],
+    "bbox_norm": [
+      0.1667,
+      0.0958,
+      0.8333,
+      0.2943
+    ],
+    "dpi": 300,
+    "area_frac": 0.132,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p07.png"
+  },
+  {
+    "id": "fig05",
+    "label": "Figure 5",
+    "kind": "figure",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/fig05.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/fig05.png",
+    "page": 8,
+    "caption": "Figure 5: Highest MMLU choice log-probability per target domain at the 1B scale (higher is better) swept from 3e18 to 3e20 FLOPs. Each plot represents training on a different data mix optimized for that domain. GC-Cascade dominates the top spot in every domain.",
+    "bbox": [
+      102.0,
+      75.35,
+      509.92,
+      190.24
+    ],
+    "bbox_norm": [
+      0.1667,
+      0.0951,
+      0.8332,
+      0.2402
+    ],
+    "dpi": 300,
+    "area_frac": 0.097,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p08.png"
+  },
+  {
+    "id": "fig06",
+    "label": "Figure 6",
+    "kind": "figure",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/fig06.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/fig06.png",
+    "page": 9,
+    "caption": "Figure 6: By filtering less aggressively (right), our data produces similar topic distributions to the web (demonstrated by Resiliparse), while other datasets produce more skewed distributions (left).",
+    "bbox": [
+      121.8,
+      75.97,
+      489.82,
+      216.05
+    ],
+    "bbox_norm": [
+      0.199,
+      0.0959,
+      0.8004,
+      0.2728
+    ],
+    "dpi": 300,
+    "area_frac": 0.106,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p09.png"
+  },
+  {
+    "id": "fig07",
+    "label": "Figure 7",
+    "kind": "figure",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/fig07.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/fig07.png",
+    "page": 24,
+    "caption": "Figure 7: The GC-LLM harness. An LLM with the filter spec reads the Resiliparse text of each document and decides whether to keep it. Kept documents are extracted from HTML in chunks by an LLM with the extraction spec, and guards check extractions and trigger repairs (Table 5 ).",
+    "bbox": [
+      138.15,
+      75.86,
+      475.72,
+      256.93
+    ],
+    "bbox_norm": [
+      0.2257,
+      0.0958,
+      0.7773,
+      0.3244
+    ],
+    "dpi": 300,
+    "area_frac": 0.126,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p24.png"
+  },
+  {
+    "id": "fig08",
+    "label": "Figure 8",
+    "kind": "figure",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/fig08.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/fig08.png",
+    "page": 35,
+    "caption": "Figure 8: Olmix eval bpb on natural data mixes, with no Olmix re-weighting. All data from DCLM- 400M-1x pool. Dashed ticks mark where each dataset finishes its first epoch, so to the left of a tick that dataset has not seen any token twice. Without mixing, GC-Cascade comes within 1% of DCLM while ke",
+    "bbox": [
+      102.0,
+      227.48,
+      509.99,
+      380.89
+    ],
+    "bbox_norm": [
+      0.1667,
+      0.2872,
+      0.8333,
+      0.4809
+    ],
+    "dpi": 300,
+    "area_frac": 0.129,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p35.png"
+  },
+  {
+    "id": "fig09",
+    "label": "Figure 9",
+    "kind": "figure",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/fig09.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/fig09.png",
+    "page": 37,
+    "caption": "Figure 9: Olmix eval bpb on data mixes tuned for Olmix evals, holding the Cascade Extractor fixed and varying the filter. All data from DCLM-400M-1x pool. Both the LLM Filter and the Cascade Filter beat No-Filter at every model size and token budget, even though No-Filter has 3.6 × as many tokens. T",
+    "bbox": [
+      102.0,
+      123.47,
+      510.0,
+      299.85
+    ],
+    "bbox_norm": [
+      0.1667,
+      0.1559,
+      0.8333,
+      0.3786
+    ],
+    "dpi": 300,
+    "area_frac": 0.148,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p37.png"
+  },
+  {
+    "id": "fig10",
+    "label": "Figure 10",
+    "kind": "figure",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/fig10.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/fig10.png",
+    "page": 37,
+    "caption": "Figure 10: Olmix eval bpb on data mixes tuned for Olmix evals, holding the LLM Filter fixed and varying the extractor. All data from DCLM-400M-1x pool. Both corpora contain the same documents with the same mixture weights. The Cascade Extractor matches the LLM Extractor at 157M parameters, but wins ",
+    "bbox": [
+      102.0,
+      447.0,
+      510.0,
+      623.38
+    ],
+    "bbox_norm": [
+      0.1667,
+      0.5644,
+      0.8333,
+      0.7871
+    ],
+    "dpi": 300,
+    "area_frac": 0.148,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p37.png"
+  },
+  {
+    "id": "fig11",
+    "label": "Figure 11",
+    "kind": "figure",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/fig11.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/fig11.png",
+    "page": 38,
+    "caption": "Figure 11 repeats Figure 4 on Uncheatable Eval, and Figure 12 repeats Figure 5 at the 157M scale. Both show the same trends as the main results.",
+    "bbox": [
+      102.0,
+      132.3,
+      510.0,
+      286.5
+    ],
+    "bbox_norm": [
+      0.1667,
+      0.1671,
+      0.8333,
+      0.3617
+    ],
+    "dpi": 300,
+    "area_frac": 0.13,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p38.png",
+    "duplicate_pages": [
+      38
+    ]
+  },
+  {
+    "id": "fig12",
+    "label": "Figure 12",
+    "kind": "figure",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/fig12.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/fig12.png",
+    "page": 38,
+    "caption": "Figure 12: Highest MMLU choice log-probability per target domain at the 157M scale (higher is better) swept from 1e17 to 3e20 FLOPs. Each plot represents training on a different data mix opti- mized for that domain. GC-LLM or GC-Cascade methods dominate the top spot in every domain.",
+    "bbox": [
+      102.0,
+      358.52,
+      509.82,
+      474.41
+    ],
+    "bbox_norm": [
+      0.1667,
+      0.4527,
+      0.833,
+      0.599
+    ],
+    "dpi": 300,
+    "area_frac": 0.098,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p38.png"
+  },
+  {
+    "id": "fig13",
+    "label": "Figure 13",
+    "kind": "figure",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/fig13.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/fig13.png",
+    "page": 40,
+    "caption": "Figure 13: Olmix eval bpb on data mixes tuned for Olmix evals, as in Figure 4 , but with the released DCLM-baseline and Nemotron-CC datasets filtered to the DCLM-400M-1x pool. Resiliparse, GC- LLM, and GC-Cascade are the corpora of Section 5 . GC-Cascade or GC-LLM has the lowest bpb in 18 of 25 sett",
+    "bbox": [
+      102.0,
+      78.95,
+      510.0,
+      241.09
+    ],
+    "bbox_norm": [
+      0.1667,
+      0.0997,
+      0.8333,
+      0.3044
+    ],
+    "dpi": 300,
+    "area_frac": 0.136,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p40.png"
+  },
+  {
+    "id": "fig14",
+    "label": "Figure 14",
+    "kind": "figure",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/fig14.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/fig14.png",
+    "page": 40,
+    "caption": "Figure 14: Uncheatable Eval bpb for the data mixes of Figure 13 . GC-Cascade has the lowest bpb in 21 of 25 settings, and GC-LLM in the other 4.",
+    "bbox": [
+      102.0,
+      310.16,
+      510.0,
+      469.17
+    ],
+    "bbox_norm": [
+      0.1667,
+      0.3916,
+      0.8333,
+      0.5924
+    ],
+    "dpi": 300,
+    "area_frac": 0.134,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p40.png"
+  },
+  {
+    "id": "fig15",
+    "label": "Figure 15",
+    "kind": "figure",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/fig15.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/fig15.png",
+    "page": 40,
+    "caption": "Figure 15: Olmix eval bpb on natural data mixes, with no Olmix re-weighting, as in Figure 8 , but with the released baselines filtered to the DCLM-400M-1x pool. Atlantic-CC (released) is our GC- Cascade release, filtered the same way; it is missing one run (157M parameters at 2 × 10 20 FLOPs). Dashe",
+    "bbox": [
+      102.0,
+      505.37,
+      509.98,
+      654.9
+    ],
+    "bbox_norm": [
+      0.1667,
+      0.6381,
+      0.8333,
+      0.8269
+    ],
+    "dpi": 300,
+    "area_frac": 0.126,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p40.png"
+  },
+  {
+    "id": "fig16",
+    "label": "Figure 16",
+    "kind": "figure",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/fig16.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/fig16.png",
+    "page": 41,
+    "caption": "Figure 16: Olmix eval bpb on data mixes tuned for Olmix evals, for an example single-spec corpus, Single-Spec (High Quality), and our two-spec systems, GC-LLM and GC-Cascade. All data from the DCLM-400M-1x pool. Single-Spec (High Quality) also uses a much stricter spec, so this is not a controlled c",
+    "bbox": [
+      102.0,
+      235.08,
+      509.99,
+      387.53
+    ],
+    "bbox_norm": [
+      0.1667,
+      0.2968,
+      0.8333,
+      0.4893
+    ],
+    "dpi": 300,
+    "area_frac": 0.128,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p41.png"
+  },
+  {
+    "id": "fig17",
+    "label": "Figure 17",
+    "kind": "figure",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/fig17.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/fig17.png",
+    "page": 43,
+    "caption": "Figure 17: Uncheatable Eval macro loss for a 157M-parameter model trained on data curated from 100 WARC files with five curation strategies (unique tokens in the legend). Dashed vertical lines mark one epoch of each corpus, and shading marks the best strategy. HQ is best up to 1.6B tokens, MQ up to ",
+    "bbox": [
+      201.0,
+      268.77,
+      410.99,
+      413.62
+    ],
+    "bbox_norm": [
+      0.3284,
+      0.3394,
+      0.6716,
+      0.5222
+    ],
+    "dpi": 300,
+    "area_frac": 0.063,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p43.png"
+  },
+  {
+    "id": "fig18",
+    "label": "Figure 18",
+    "kind": "figure",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/fig18.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/fig18.png",
+    "page": 43,
+    "caption": "Figure 18: Predicted best spec as a function of parameter count and compute budget, from our modified version of the Sedova et al. ( 2026 ) scaling law (Appendix O.3 ). Pink (LQ), yellow (MQ), and green (HQ) regions mark where the fit prefers that spec in more than 95% of 100 bootstrap resamples. Or",
+    "bbox": [
+      102.0,
+      484.42,
+      510.0,
+      614.3
+    ],
+    "bbox_norm": [
+      0.1667,
+      0.6116,
+      0.8333,
+      0.7756
+    ],
+    "dpi": 300,
+    "area_frac": 0.109,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p43.png"
+  },
+  {
+    "id": "tab01",
+    "label": "Table 1",
+    "kind": "table",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/tab01.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/tab01.png",
+    "page": 4,
+    "caption": "Table 1: Token F1, Content Preservation & Spec Adherence pass rates. Distilled Qwen3- 8B (Ours) leads in its class and approaches the GPT-OSS-120B teacher on all metrics. ± 1000- sample bootstrap stdev.",
+    "bbox": [
+      307.92,
+      147.62,
+      510.0,
+      315.9
+    ],
+    "bbox_norm": [
+      0.5031,
+      0.1864,
+      0.8333,
+      0.3989
+    ],
+    "dpi": 300,
+    "area_frac": 0.07,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p04.png"
+  },
+  {
+    "id": "tab02",
+    "label": "Table 2",
+    "kind": "table",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/tab02.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/tab02.png",
+    "page": 8,
+    "caption": "Table 2: Extraction quality on WebMainBench (WMB) and our devset. Generative curation leads every devset column and recovers the most target content. On WMB, it beats all baselines except MinerU-HTML, which was developed alongside WMB and makes similar editorial decisions.",
+    "bbox": [
+      102.0,
+      235.41,
+      510.02,
+      380.51
+    ],
+    "bbox_norm": [
+      0.1667,
+      0.2972,
+      0.8334,
+      0.4804
+    ],
+    "dpi": 300,
+    "area_frac": 0.122,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p08.png"
+  },
+  {
+    "id": "tab03",
+    "label": "Table 3",
+    "kind": "table",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/tab03.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/tab03.png",
+    "page": 9,
+    "caption": "Table 3: Self-repetition score of extract- ed/rephrased text on 1k pages. Extrac- tion with our spec is close to rule-based ( ∼ 2.75), while rephrasing often raises cross-doc repetition 1.7-3.3 × .",
+    "bbox": [
+      339.6,
+      597.36,
+      510.01,
+      658.02
+    ],
+    "bbox_norm": [
+      0.5549,
+      0.7542,
+      0.8333,
+      0.8308
+    ],
+    "dpi": 300,
+    "area_frac": 0.021,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p09.png"
+  },
+  {
+    "id": "tab04",
+    "label": "Table 4",
+    "kind": "table",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/tab04.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/tab04.png",
+    "page": 10,
+    "caption": "Table 4: Share of 1,000 Common Crawl pages with hallucinations and spacing issues, by extraction method, judged by gemini-3-flash-preview. Among LLM extractors, stronger models have lower hallucination rates, suggesting this lim- itation is mitigated by scale.",
+    "bbox": [
+      339.6,
+      109.99,
+      510.0,
+      227.16
+    ],
+    "bbox_norm": [
+      0.5549,
+      0.1389,
+      0.8333,
+      0.2868
+    ],
+    "dpi": 300,
+    "area_frac": 0.041,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p10.png"
+  },
+  {
+    "id": "tab05",
+    "label": "Table 5",
+    "kind": "table",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/tab05.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/tab05.png",
+    "page": 24,
+    "caption": "Table 5: Guardrails applied around the LLM extraction. Each triggers a fix: adjusting the prepro- cessing, re-extracting the chunk, re-chunking the document, or removing spans from the extraction.",
+    "bbox": [
+      102.0,
+      351.8,
+      510.15,
+      518.56
+    ],
+    "bbox_norm": [
+      0.1667,
+      0.4442,
+      0.8336,
+      0.6547
+    ],
+    "dpi": 300,
+    "area_frac": 0.14,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p24.png"
+  },
+  {
+    "id": "tab06",
+    "label": "Table 6",
+    "kind": "table",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/tab06.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/tab06.png",
+    "page": 31,
+    "caption": "Table 6: Architecture sweep. Every model is trained on the same 1,000,000 HTML pages at 8,192 tokens of context and scored on the 100k evaluation sample. L is the number of transformer layers and d the hidden width. Parameter counts include the 50,368-entry embedding table, which is why the pruned m",
+    "bbox": [
+      131.67,
+      541.17,
+      480.33,
+      678.06
+    ],
+    "bbox_norm": [
+      0.2151,
+      0.6833,
+      0.7849,
+      0.8561
+    ],
+    "dpi": 300,
+    "area_frac": 0.098,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p31.png"
+  },
+  {
+    "id": "tab07",
+    "label": "Table 7",
+    "kind": "table",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/tab07.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/tab07.png",
+    "page": 32,
+    "caption": "Table 7: Every configuration of the selected models in Figure 3 . “Pages” is the number of training pages (10M is 10,002,709 and 90M is 88,839,133); for FastText it is the number of training lines after subsampling, with the number of source WARC files in parentheses. “Context” is the number of toke",
+    "bbox": [
+      125.58,
+      188.04,
+      486.42,
+      485.95
+    ],
+    "bbox_norm": [
+      0.2052,
+      0.2374,
+      0.7948,
+      0.6136
+    ],
+    "dpi": 300,
+    "area_frac": 0.222,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p32.png"
+  },
+  {
+    "id": "tab08",
+    "label": "Table 8",
+    "kind": "table",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/tab08.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/tab08.png",
+    "page": 36,
+    "caption": "Table 8: AdamH hyperparameter recipe. B / D are the run’s batch size and token count; B 0 / D 0 the reference values; r/r 0 = ( B D 0 ) / ( B 0 D ) . Learning rates are capped at 10 − 2 . The bottom block lists settings that are not scaled; both learning rates follow the same schedule.",
+    "bbox": [
+      143.43,
+      221.96,
+      468.57,
+      357.17
+    ],
+    "bbox_norm": [
+      0.2344,
+      0.2803,
+      0.7656,
+      0.451
+    ],
+    "dpi": 300,
+    "area_frac": 0.091,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p36.png"
+  },
+  {
+    "id": "tab09",
+    "label": "Table 9",
+    "kind": "table",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/tab09.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/tab09.png",
+    "page": 39,
+    "caption": "Table 9: Llama 3 tokens on the DCLM 400M-1x pool. Released, filtered to pool keeps the doc- uments of each released dataset that come from the pool’s WARCs. Reproduced on pool runs the dataset’s pipeline on the pool (the corpora of Section 5 ). Kept is the ratio of the two. For GC- Cascade, the rele",
+    "bbox": [
+      133.16,
+      126.28,
+      478.84,
+      213.36
+    ],
+    "bbox_norm": [
+      0.2176,
+      0.1594,
+      0.7824,
+      0.2694
+    ],
+    "dpi": 300,
+    "area_frac": 0.062,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p39.png"
+  },
+  {
+    "id": "tab10",
+    "label": "Table 10",
+    "kind": "table",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/tab10.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/tab10.png",
+    "page": 42,
+    "caption": "Table 10: Continued pretraining of Qwen3 base models, by curation method and scale. GC-LLM (G) matches or beats Resiliparse (R) in every (scale, domain) cell despite training on 2–4 × fewer tokens. ∆ values are gains over base.",
+    "bbox": [
+      101.71,
+      244.27,
+      510.29,
+      310.13
+    ],
+    "bbox_norm": [
+      0.1662,
+      0.3084,
+      0.8338,
+      0.3916
+    ],
+    "dpi": 300,
+    "area_frac": 0.056,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p42.png"
+  },
+  {
+    "id": "tab11",
+    "label": "Table 11",
+    "kind": "table",
+    "file": "assets/ryan-2026-generative-curation-yields-bigger-and/tab11.png",
+    "raw": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/tab11.png",
+    "page": 45,
+    "caption": "Table 11: Fitted parameters of the modified scaling law equation 1 . ( E, C, β, R D , R decay ) are shared across specs; ( B, δ, α ) are fit per spec. Aggregate RMSE = 0 . 085 across 299 runs.",
+    "bbox": [
+      231.88,
+      188.01,
+      380.12,
+      340.55
+    ],
+    "bbox_norm": [
+      0.3789,
+      0.2374,
+      0.6211,
+      0.43
+    ],
+    "dpi": 300,
+    "area_frac": 0.047,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/_overlay/p45.png"
+  }
+]

@@ -68,6 +68,7 @@ tags: [glossary, terminology, llms, synthesis]
 | cache read / cache write | cache read / cache write | 캐시 읽기·캐시 쓰기 | cache read는 이전 요청에서 저장한 프롬프트 접두부를 다시 읽어 쓰는 토큰이고, cache write는 그 접두부를 새로 저장하는 토큰이다 | API 필드명 `cache_read`와 `cache_write`는 코드 스팬으로 쓴다. prompt caching 행과 짝. 2026-09 4차 갱신 등재 (원어 52회 대 직역 6회) |
 | prompt caching | prompt caching | — | prompt caching은 반복되는 프롬프트 접두부를 서버에 저장해 두고 재사용해 비용과 지연을 줄이는 API 기능이다 | API 기능명은 원어를 권장한다. 프롬프트 캐싱 7회 대 원어 8회로 대등해 기계 검사는 두지 않는다 (지침). 2026-09 4차 갱신 등재 |
 | perplexity | perplexity | 혼란도·당혹도 | perplexity는 모델이 다음 토큰을 얼마나 못 맞히는지 재는 지표다 | |
+| bits per byte | bits per byte | — | bits per byte는 모델의 예측 확률로 평가 텍스트를 표현할 때 1바이트당 필요한 평균 비트 수다 | 약어 bpb를 병용한다. 텍스트 전체의 예측 확률이 P이고 길이가 B바이트면 `−log₂(P) / B`로 계산한다. 같은 평가 텍스트에서 값이 낮을수록 모델이 더 높은 확률을 부여했다는 뜻이다 |
 | VLM / VLA | VLM / VLA | — | VLM은 vision-language model, VLA는 vision-language-action model의 약어다 | 약어 그대로 |
 | in-context learning | in-context learning | 문맥 내 학습 | in-context learning은 가중치 갱신 없이 프롬프트 안의 예시만으로 과제를 배우는 능력이다 | 약어 ICL 병용 가능 |
 | zero-shot | zero-shot | — | zero-shot은 해당 과제의 예시를 하나도 보여 주지 않고 지시만으로 과제를 풀게 하는 설정이다 | few-shot, one-shot도 원어. 음차 "제로샷"은 2회로 원어가 정착했다. 지침만. 2026-09 4차 갱신 등재 (원어 207회) |
