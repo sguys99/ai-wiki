@@ -34,7 +34,9 @@ Anthropic은 Claude Cowork와 Claude Code에서 쓸 수 있는 직무별 플러�
 
 ## 3. 방법론 및 아키텍처 (Methodology and Architecture)
 
-스킬은 Claude가 요청에 맞춰 참고하는 전문 지식과 작업 절차다. 사용자가 특정 작업을 직접 시작할 때는 슬래시 커맨드을 쓴다. 커넥터는 외부 서비스와 Claude를 연결하며, 연결에는 도구와 데이터에 접근하는 표준 프로토콜인 MCP를 쓴다.
+README의 「Why Plugins」 절은 직무별 플러그인 하나에 스킬, 커넥터, 슬래시 커맨드, 서브에이전트를 묶는다고 설명한다. 스킬은 Claude가 요청에 맞춰 참고하는 전문 지식과 작업 절차다. 사용자가 특정 작업을 직접 시작할 때는 슬래시 커맨드를 쓴다. 커넥터는 외부 서비스와 Claude를 연결하며, 연결에는 도구와 데이터에 접근하는 표준 프로토콜인 MCP를 쓴다.
+
+「How Plugins Work」 절에는 아래 네 경로가 나온다. 각 구성 요소는 Markdown과 JSON 파일로 관리하며 별도 빌드 단계가 없다. 이 절의 디렉터리 예시에는 서브에이전트의 경로나 개별 역할이 나오지 않는다.
 
 | 경로 | 역할 |
 |---|---|
@@ -43,15 +45,21 @@ Anthropic은 Claude Cowork와 Claude Code에서 쓸 수 있는 직무별 플러�
 | `skills/` | 관련 요청에서 자동으로 참조하는 절차와 지식 |
 | `commands/` | 사용자가 직접 호출하는 명령 |
 
-Cowork에서는 플러그인 카탈로그에서 설치한다. Claude Code에서는 마켓플레이스를 등록한 다음 `sales@knowledge-work-plugins`처럼 원하는 플러그인을 지정한다. 설치 후에는 `/sales:call-prep`으로 영업 통화를 준비할 수 있다.
+「Getting Started」 절에 따르면 Cowork에서는 플러그인 카탈로그에서 설치한다. Claude Code에서는 마켓플레이스를 등록한 다음 `sales@knowledge-work-plugins`처럼 원하는 플러그인을 지정한다. 설치 후에는 관련 요청에 맞춰 Claude가 스킬을 자동으로 참고하며, 사용자는 세션에서 `/sales:call-prep`으로 영업 통화 준비를 직접 시작할 수도 있다.
+
+「Plugin Marketplace」 절에서 `sales`는 잠재 고객 조사와 통화 준비를 지원하며 HubSpot과 Close를 연결할 수 있다. 「Making Them Yours」 절은 팀에서 쓰는 서비스와 업무 절차를 각각 설정하는 방법을 설명한다. 연결할 서비스를 바꾸려면 `.mcp.json`을 수정한다. 팀의 업무 순서나 용어를 바꾸려면 `skills/`의 스킬 파일을 수정한다.
+
+같은 절의 플러그인 수정 지침은 팀 내부의 절차를 반영하는 데도 적용된다. 예를 들어 영업팀은 고객 정보를 어느 서비스에서 가져올지와 통화 전에 무엇을 확인할지를 따로 정할 수 있다.
 
 ## 4. 주요 결과와 벤치마크 (Key Results and Benchmarks)
 
-README가 제시하는 결과물은 설치 가능한 플러그인 11종이다. 직무별 활용 예시와 커넥터 목록을 제공하며, 작업 정확도나 소요 시간에 대한 벤치마크 수치는 제시하지 않는다.
+README가 제시하는 결과물은 설치 가능한 플러그인 11종이다. 「Plugin Marketplace」 절의 커넥터 목록을 보면 하나의 서비스가 여러 직무에 쓰인다. 예를 들어 `finance`와 `data`는 모두 BigQuery에 연결할 수 있다. 전자의 계정 대사에는 `/finance:reconciliation`을, 후자의 질의 작성에는 `/data:write-query`를 호출하는 예시가 나온다.
 
 ## 5. 한계와 향후 과제 (Limitations and Future Work)
 
-기본 스킬은 여러 조직에 공통인 업무를 다룬다. 팀의 용어, 조직 구조, 절차는 스킬 파일에 기록하고 실제 사용하는 서비스는 `.mcp.json`에서 지정한다. 외부 제작자가 자기 플러그인을 공개할 때는 Anthropic이 안내한 디렉터리 제출 페이지를 이용한다.
+기본 스킬은 여러 조직에 공통인 업무를 다룬다. README는 사내 용어와 조직 구조를 스킬에 기록하도록 권한다. 개별 커맨드의 출력 양식이나 서비스별 인증 절차, 작업 정확도나 소요 시간에 대한 벤치마크 수치는 제시하지 않는다.
+
+저장소의 `.claude-plugin/marketplace.json`은 Anthropic이 자체 제작한 플러그인을 열거한다. 외부 제작자가 자기 플러그인을 공개할 때는 Anthropic이 안내한 디렉터리 제출 페이지를 이용한다.
 
 ## 6. 관련 연구 (Related Work)
 
