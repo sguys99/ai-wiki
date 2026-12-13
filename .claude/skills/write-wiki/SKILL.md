@@ -1,6 +1,6 @@
 ---
 name: write-wiki
-version: "2.4.0"
+version: "2.5.0"
 description: sources/·wiki/ 한글 페이지를 작성하는 스킬 (CLAUDE.md Step 3 ~ Step 4). 트리거 — "sources 작성해줘", "wiki 페이지 만들어줘", "Step 3 진행", "요약 작성해줘", "wiki에 정리해줘", "이 자료 위키로", "wiki 갱신해줘". 도메인 용어집을 로드해 전문 용어를 원어로 유지하고, wiki는 교재식으로 재구성한다 (압축 금지, 표와 불릿 적극 사용). 수집(Step 1~2.5)은 해당 없음 — ingest-paper / ingest-article 을 쓸 것.
 ---
 
@@ -50,7 +50,16 @@ git commit은 하지 않는다 (사용자가 지시할 때만). humanize 자동 
 - **자명한 것은 풀이 생략**: 널리 알려진 약어(GPU, API, PDF)와 고유명사(Transformer, EfficientNet, Isaac Lab)는 풀이 없이 그대로.
 - **산문 문체**는 아래 "6. wiki 교재 문체 가이드"가 정본이다. 본문 골격(절 구성과 템플릿)은 references/templates.md의 Step 4 템플릿을 따른다.
 
-## 2. Step 4 wiki 작성 방법 (압축이 아니라 교재식 재구성)
+## 2. 핵심 관계를 찾아 설명하기
+
+신규 작성과 갱신에 모두 적용한다. 그림이 없는 자료도 같은 순서로 검토한다.
+
+1. **Step 3**에서 원문을 읽고 독자가 가장 헷갈릴 관계 하나를 고른다. 어떤 입력이 어디서 바뀌는지, 조건이 달라지면 무엇이 달라지는지, 결과를 어디까지 일반화할 수 있는지가 좋은 출발점이다. sources의 관련 절에 근거가 되는 동작과 조건을 기록하고 원문 위치를 남긴다. 원본 그림 후보와 분리한다.
+2. **Step 3.5**에서 원본 그림과 용어는 기존 절차를 유지한다. 승인받을 항목이 없으면 바로 진행한다. 새 해설 도식은 별도 승인 없이 Step 4에서 판단한다.
+3. **Step 4**에서 독자가 직접 과정을 따라갈 수 있도록 풀어 쓴다. 자료 속 입력 하나가 어느 단계를 거쳐 어떻게 달라지는지, 그 차이가 결과에 왜 중요한지 설명한다. 비절차형 글은 주장과 근거를 잇고 해석이 성립하는 조건을 밝힌다. 예시를 구성했다면 “예를 들어”로 구분하고 실측값처럼 쓰지 않는다. 원문이 밝히지 않은 원인, 성능, 순서를 추가하지 않는다.
+4. [해설 도식 선택과 생성](references/diagrams.md)에 따라 본문, 표, 원본 그림 풀이, 새 도식 중 이해에 맞는 방식을 고른다. 원본이 없거나 불충분하고 시각화가 관계를 더 잘 보여 주면 **한 편에 최대 한 장**을 자동으로 만든다. 갱신 때는 기존 도식을 재검토한다.
+
+### Step 4 wiki 작성 순서
 
 wiki 페이지는 sources를 줄여 쓰는 단계가 **아니다**. 독자가 원문 없이 이 페이지만 읽어도 핵심을 이해하도록 sources와 raw를 바탕으로 다시 설명하는 단계다.
 
@@ -59,7 +68,7 @@ wiki 페이지는 sources를 줄여 쓰는 단계가 **아니다**. 독자가 �
 1. `sources/{stem}.md` 전체를 읽는다.
 2. `raw/{type}/{stem}.*`을 읽어 sources에서 빠진 세부(수치, 예시, 비유, 전개 순서)를 확보한다. 원문이 한국어 해설이면 그 전개 구조 자체를 살린다. raw 재독은 누락 복원뿐 아니라 **근거 없는 서술 검출**에도 쓴다. sources와 기존 wiki가 적고 있는 주장을 raw에서 한 문장씩 대조하고, 근거가 없으면 양쪽을 함께 정정한다. 파일럿 osmani-2026에서는 양쪽이 공유하던 "재유도하는 토큰 낭비 제거"가 raw에 없어(원문은 재유도 반복 제거만 말한다) 정정했다.
 3. references/templates.md Step 4의 교재식 골격(요약 → 배경 → 핵심 개념 → 방법 → 결과 → 한계 → 핵심 용어 → 관련 페이지)으로 재구성한다.
-4. curated figure를 관련 절에 배치하고 캡션을 단다.
+4. 승인된 원본 그림은 관련 절에 배치하고, 축이나 기호를 읽는 방법과 그림에서 확인할 수 있는 차이를 설명한다. 해설 도식을 선택했다면 wiki 초안 저장 후 생성하고 해당 설명 곁에 둔다.
 5. 분량을 확인한다: wiki 본문이 sources 본문보다 짧으면 어딘가에서 정보를 잃은 것이다. 대조 기준은 **재작성 후 sources 본문**이다. sources를 문체 정비하며 본문이 늘었다면 게이트도 함께 올라간다.
 
 **figures 백필.** Step 2.5가 끝났는데 sources에 `figures:` 키가 없는 stem이 착수 실측 14개 있었다. `raw/{type}/{stem}-figures/figures.json`이 있는데 sources frontmatter에 `figures:`가 없으면, 매니페스트를 읽어 후보 전량을 `curated: false`로 기록하고 `## 8. 그림 후보` 절을 신설한 뒤 Step 3.5를 거쳐 wiki에는 curated 항목만 복제한다. caption은 크롭 이미지와 원문을 대조해 한글로 새로 쓴다.
@@ -147,10 +156,14 @@ wiki 페이지의 `## 핵심 용어` 표는 sources 용어집에서 이해에 �
 - [ ] `## 핵심 용어` 표가 있는가 (sources 용어집에서 3~6개)
 - [ ] wiki 본문이 sources 본문보다 짧지 않은가
 
-sources와 wiki 파일을 저장한 뒤 아래 넷을 돌려 경고 0을 확인한다.
+- [ ] 그림 없이도 핵심 관계를 따라갈 수 있고, 해설과 저자의 주장을 구분할 수 있는가
+- [ ] 해설 도식의 모든 연결과 종료 조건을 원문과 대조하고, 실제로 렌더링해 글자와 선을 확인했는가
+
+sources와 wiki 파일을 저장한 뒤 다음 검사를 실행한다. `figures:`가 없으면 `lint_figures.py`와 `audit_captions.py`만 생략한다. 해설 도식 검사는 원본 그림 유무와 관계없이 실행한다.
 
 ```bash
 .venv/bin/python scripts/lint_links.py sources/{stem}.md wiki/{category}/{stem}.md
+.venv/bin/python scripts/wiki_diagram.py {stem}
 .venv/bin/python scripts/lint_figures.py sources/{stem}.md
 .venv/bin/python scripts/audit_captions.py sources/{stem}.md wiki/{category}/{stem}.md
 .venv/bin/python scripts/lint_index.py --category {category} --strict
@@ -163,7 +176,7 @@ Claude Code의 Write/Edit와 Codex의 `apply_patch` 저장 훅은 `.claude/hooks
 .venv/bin/python scripts/lint_style.py sources/{stem}.md wiki/{category}/{stem}.md
 ```
 
-이 넷이 완료 게이트다. `lint_links`는 `bare-wikilink` warning까지 0으로 맞춘다. `lint_figures.py`는 `-figures/` 디렉토리와 frontmatter, 8절 표, wiki curated 사본의 정합을 한 stem 단위로 본다. `audit_captions.py`는 frontmatter `figures[].caption`의 금지 기호, 영어 전용, 파일 내 중복을 검사한다. `lint_index.py`는 index.md 해당 절의 항목 문법(구분자 `]]: `, `(YYYY, type)` 꼬리, 200자, 링크 category와 절 일치)을 검사한다. 사이트 빌드가 같은 문법으로 홈 카드를 만들므로 이 검사가 0건이어야 카드가 뜬다. `figures:` 키가 없는 자료는 `lint_figures.py`와 `audit_captions.py`를 뺀 둘만 실행한다.
+`lint_links`는 `bare-wikilink` warning까지 0으로 맞춘다. `wiki_diagram.py`는 근거 발췌, SVG 재현성, 본문의 임베드와 캡션을 검사한다. `lint_figures.py`는 `-figures/` 디렉토리와 frontmatter, 8절 표, wiki curated 사본의 정합을 한 stem 단위로 본다. `audit_captions.py`는 frontmatter `figures[].caption`의 금지 기호, 영어 전용, 파일 내 중복을 검사한다. `lint_index.py`는 index.md 해당 절의 항목 문법(구분자 `]]: `, `(YYYY, type)` 꼬리, 200자, 링크 category와 절 일치)을 검사한다. 사이트 빌드가 같은 문법으로 홈 카드를 만들므로 이 검사가 0건이어야 카드가 뜬다.
 
 한 카테고리를 배치로 재작성한 뒤에는 `lint_terms.py`와 `lint_style.py`에 `--category {name}`을 주어 그 카테고리 전체를 한 번에 확인한다. 훅은 방금 저장한 파일 하나만 보므로 배치 전체의 일관성은 이 단계에서 잡는다. 판정 기준이 frontmatter `category:` 값이라 flat한 `sources/`도 함께 걸린다.
 

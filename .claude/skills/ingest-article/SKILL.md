@@ -1,6 +1,6 @@
 ---
 name: ingest-article
-version: "1.0.0"
+version: "1.1.0"
 description: URL 하나로 웹 기사·블로그·LinkedIn/X 포스트의 본문 전문과 이미지를 raw/articles/ 에 수집하는 스킬 (Articles Step 1 ~ 2.5). 수집까지만 담당하고 sources/wiki 작성은 `write-wiki` 로 이어진다. 트리거 — "이 URL 기사로 수집해줘", "이 링크 wiki에 넣어줘", "이 주소 ingest", "기사 가져와서 wiki 작성", "이 글 raw에 저장해줘", "URL 넣으면 기사랑 이미지 캡처해줘". WebFetch 로는 원문 전문이 남지 않으므로(요약기라서) 기사 수집에는 항상 이 스킬을 쓴다. PDF 논문·리포트·도서·강의 슬라이드는 해당 없음 — `ingest-paper` 를 쓸 것. 유튜브 자막·GitHub README 는 CLAUDE.md 의 videos/repos 절차를 따를 것.
 ---
 
@@ -78,9 +78,11 @@ Step 4    wiki/{category}/{stem}.md + index.md
 
 ## 수집 후 인계
 
+그림이 없거나 전체 화면만 있어도 본문이 온전하면 Step 3으로 진행한다. 그림이 누락된 경우에는 먼저 아래 수집 검사를 한다. 원문 절 제목과 함께 독자가 놓치기 쉬운 관계 하나, 저장한 이미지가 보여 주는 범위와 빠진 부분을 `write-wiki`에 전달한다. 본문으로 확인할 수 없는 관계는 미확인으로 남긴다. 해설 도식은 Step 4에서만 만든다.
+
 스크립트가 마지막에 `## 8. 그림 후보` 표 초안을 출력한다. 이걸 그대로 `sources/{stem}.md` 에 옮기되, **캡션과 추천 마크는 실제 이미지를 보고 다시 쓴다** — 스크립트가 넣는 캡션은 alt 텍스트라 대개 부실하다.
 
-`figures.json` 이 `{stem}-figures/` 에 함께 생성된다. article 경로에서 이 매니페스트가 생기는 건 이번이 처음이므로, 기존 자료에는 없다는 점을 감안한다.
+저장한 그림이 있을 때만 `{stem}-figures/figures.json`과 후보 표가 생긴다. `--no-images`는 화면 캡처와 크롭도 생략한다.
 
 ## 수집 후 반드시 확인할 것
 

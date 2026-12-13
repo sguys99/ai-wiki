@@ -36,8 +36,9 @@ ai-wiki/
 ├── raw/{type}/       # 원본 자료 (cp, never symlink). type = papers|repos|articles|reports|videos|books|lectures
 │   └── {stem}-figures/   # Step 2.5 도식 아카이브 (불변 취급, repos는 없음)
 ├── sources/{stem}.md # 모든 자료의 LLM 요약 (flat, 한글). 이미지 임베드 ❌
+├── diagrams/{stem}.json  # 위키 해설 도식의 입력과 근거 (선택)
 ├── wiki/             # 정제된 wiki 페이지 (한글), Obsidian Vault 루트
-│   ├── assets/{stem}/    # curated figure 사본
+│   ├── assets/{stem}/    # curated figure 사본과 선택적 해설 도식
 │   └── {category}/       # database|llms|physical-ai|agents|evaluations|applications|etc|overviews
 ├── scripts/          # 수집·추출·lint 스크립트
 └── site/             # 정적 사이트 빌드
@@ -103,9 +104,9 @@ ai-wiki/
 Step 1    raw/에 원본 복사
 Step 2    텍스트 추출
 Step 2.5  이미지 추출 → raw/{type}/{stem}-figures/      (도식 없으면 생략)
-Step 3    sources/{stem}.md 작성 + figures 후보(curated: false) + "## 8. 그림 후보"
+Step 3    sources/{stem}.md 작성 + 핵심 관계와 근거 확인 + 원본 후보가 있으면 "## 8. 그림 후보"
 Step 3.5  사용자 confirm → 지정한 fig id만 curated: true
-Step 4    wiki/{category}/{stem}.md 작성 + curated figure를 wiki/assets/{stem}/로 cp + index.md 갱신
+Step 4    wiki/{category}/{stem}.md 해설 작성 + 승인된 원본 복사 + 필요시 해설 도식 생성 + index.md 갱신
 ```
 
 담당과 정본 문서:
@@ -117,7 +118,9 @@ Step 4    wiki/{category}/{stem}.md 작성 + curated figure를 wiki/assets/{stem
 | Step 1~2.5: repos, videos | 전용 스킬 없음 | `docs/ingest-repos-videos.md` |
 | Step 3~4: sources/wiki 작성 | `write-wiki` 스킬 | 스킬 본문 + `references/schema.md`(frontmatter, figures) + `references/templates.md`(본문 골격, index 문법) |
 
-검증은 두 층이다. `.claude/hooks/wiki-lint-reminder.sh`가 저장 직후 `lint_terms.py`와 `lint_style.py`를 자동으로 돌리고, `write-wiki`의 완료 게이트가 `lint_links.py`, `lint_figures.py`, `audit_captions.py`, `lint_index.py`를 맡는다.
+신규 작성과 갱신 때 원문에 근거해 독자가 놓치기 쉬운 관계를 풀어 쓴다. 원본 그림이 없거나 설명이 부족하고 시각화가 도움이 되면 [해설 도식 지침](.claude/skills/write-wiki/references/diagrams.md)에 따라 한 편에 최대 한 장을 자동으로 추가한다. 원본 그림은 사용자 승인을 유지한다. 해설 도식은 `raw/`, `figures:`, 8절 후보 표에 넣지 않는다.
+
+검증은 두 층이다. `.claude/hooks/wiki-lint-reminder.sh`가 저장 직후 `lint_terms.py`와 `lint_style.py`를 자동으로 돌리고, `write-wiki`의 완료 게이트가 `lint_links.py`, `wiki_diagram.py`, `lint_figures.py`, `audit_captions.py`, `lint_index.py`를 맡는다.
 
 `index.md` 항목은 `- [[category/stem|표시 이름]]: 한 줄 설명 (YYYY, type)` 한 가지 문법만 쓴다 (200자 이내). 사이트 빌드(`site/lib/content.mjs`)와 `lint_index.py`가 이 문법에 의존하므로 바꾸면 둘을 함께 고친다.
 

@@ -39,6 +39,8 @@ sources는 요약이지만 세부를 깎는 단계가 아니다. 실험 수치, 
 
 id 열은 한 행에 id 하나만 적는다. `fig04~fig07`이나 `fig08, fig09, fig10` 같은 범위 행과 병합 행은 `scripts/lint_figures.py`가 첫 셀 전체를 id로 읽어 candidate-table-mismatch로 잡는다 (2026-09 Phase 7-7에서 physical-ai sources 17편의 158건 중 대부분이 이 유형이었다). 같은 판정을 여러 id에 내리더라도 행을 나눈다.
 
+그림 후보가 없는 경우에도 3절 또는 결과 절에 핵심 관계, 성립 조건, 원문에서 확인할 위치를 적는다. 해설 도식을 위한 발췌는 이 본문에서 고른다. 8절은 원본 후보가 있을 때만 쓴다.
+
 ## Step 3.5 — 사용자 confirm
 
 사용자가 "fig01, fig02, tab01을 wiki에 넣어줘"처럼 지정하면, 에이전트는 `sources/{stem}.md` frontmatter에서 해당 id의 `curated: true`로 변경한다 (`wiki/{category}/{stem}.md`도 동일하게).
@@ -48,6 +50,8 @@ id 열은 한 행에 id 하나만 적는다. `fig04~fig07`이나 `fig08, fig09, 
 front-matter에 `source: {stem}.md`를 추가하고, sources의 `figures:` 리스트에서 **`curated: true` 항목만** 옮긴다. 전수 후보 아카이브는 sources frontmatter가 이미 들고 있으므로 트레이서빌리티는 유지되고, wiki frontmatter가 본문보다 커지는 비대화를 막는다.
 
 본문은 아래 교재식 골격을 기본으로 한다. 자료 성격에 따라 절을 더하거나 뺀다 (repo 소개면 "배경" 생략 가능, 해설 article이면 원문의 절 구성을 따라도 된다).
+
+핵심 관계를 처음 다루는 절에서 구체적인 입력과 결과를 연결해 설명한다. [해설 도식](diagrams.md)이 필요하면 해당 문단 곁에 생성기가 출력한 임베드와 캡션을 붙이고, 독자가 놓치기 쉬운 분기나 반복 범위를 다음 문단에서 예로 풀어 쓴다. 원본 그림과 같은 내용을 반복하지 않는다.
 
 ```markdown
 ## 요약

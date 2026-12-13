@@ -53,7 +53,7 @@ ai-wiki/
 │   └── lectures/           # 강의 코스 패키지 — 절차만 준비, 아직 자료 없음
 ├── sources/                # LLM 요약 (flat, 한글) — 이미지 임베드 ❌
 ├── wiki/                   # 정제된 wiki 페이지 (한글) — Obsidian Vault 루트
-│   ├── assets/{stem}/      # 큐레이션 도식 사본
+│   ├── assets/{stem}/      # 승인된 원본 그림과 해설 도식
 │   ├── database/           # Vector DB, RAG 인프라
 │   ├── llms/               # 모델 아키텍처, pre-training, fine-tuning
 │   ├── physical-ai/        # VLA, world model, robot learning, sim2real
@@ -83,12 +83,20 @@ ai-wiki/
 Step 1    raw/에 원본 복사
 Step 2    텍스트 추출
 Step 2.5  이미지 추출 → raw/{type}/{stem}-figures/      (도식 없으면 생략)
-Step 3    sources/{stem}.md 작성 + 그림 후보 표
-Step 3.5  사용자 confirm — wiki에 넣을 도식 지정
-Step 4    wiki/{category}/{stem}.md 작성 + 도식 사본 + index.md 갱신
+Step 3    sources/{stem}.md 작성 + 핵심 관계와 근거 + 원본 그림 후보 표
+Step 3.5  wiki에 넣을 원본 그림 승인
+Step 4    wiki/{category}/{stem}.md 해설 작성 + 승인된 사본과 필요한 해설 도식 + index.md 갱신
 ```
 
-에이전트는 "이 자료를 wiki에 추가해줘" 한마디로 끝까지 진행한다. Step 3.5가 사람이 개입하는 유일한 지점이다. 도식을 뽑은 자료라면 여기서 한 번 멈춰 어떤 그림을 넣을지 묻는다.
+“이 자료를 wiki에 추가해줘”라고 요청하면 에이전트가 원문을 읽고 작동 방식과 적용 조건을 예로 풀어 쓴다. 원본 그림이 있으면 Step 3.5에서 어떤 그림을 넣을지 묻는다.
+
+### 해설 도식
+
+새 글이나 갱신 글에서 원본 그림만으로 파악하기 어려운 순서, 반복, 분기가 있으면 에이전트가 [해설 도식 지침](.claude/skills/write-wiki/references/diagrams.md)에 따라 한 장까지 자동으로 만든다. 그림 아래에는 ‘위키 해설’과 근거 위치를 표시한다. 원본 그림으로 충분할 때는 읽는 법을 설명하고 수치 비교는 표로 정리한다.
+
+에이전트가 원문과 대조해 `diagrams/{stem}.json`을 작성하면 `python3 scripts/wiki_diagram.py {stem} --write`로 SVG를 만들고 출력한 두 줄을 본문에 붙인다. `python3 scripts/wiki_diagram.py --all`로 근거 문구와 SVG, 캡션을 다시 확인할 수 있다. 별도 플러그인은 필요 없다.
+
+### 유형별 수집
 
 Step 1부터 2.5까지는 유형마다 다르고 Step 3과 4는 공통이다. 명령과 옵션은 스킬이 정본이다.
 
@@ -99,8 +107,8 @@ Step 1부터 2.5까지는 유형마다 다르고 Step 3과 4는 공통이다. �
 | books | `ingest-paper --type books` | `raw/books/{stem}.pdf` 또는 챕터 분할 |
 | lectures | `ingest-paper --type lectures` | `raw/lectures/{stem}/`, `{stem}-figures/` |
 | articles, reports (웹) | `ingest-article` 스킬 | `raw/articles/{stem}.md`, `{stem}-figures/` |
-| repos | `CLAUDE.md`의 Repos 절차 | `raw/repos/{stem}.md` |
-| videos | `CLAUDE.md`의 Videos 절차 | `raw/videos/{stem}.md`, `{stem}-figures/` |
+| repos | [저장소 수집 절차](docs/ingest-repos-videos.md) | `raw/repos/{stem}.md` |
+| videos | [영상 수집 절차](docs/ingest-repos-videos.md) | `raw/videos/{stem}.md`, `{stem}-figures/` |
 | Step 3 ~ 4 (전 유형) | `write-wiki` 스킬 | `sources/{stem}.md`, `wiki/{category}/{stem}.md` |
 
 `ingest-paper`는 페이지를 통째로 캡처하지 않고 캡션을 앵커로 삼아 도식 영역만 자른다. 검출이 틀리면 `--bbox`로 다시 자른다. `ingest-article`은 네 단계 추출 사다리(jina → chrome → 로그인 프로필 → firecrawl)로 본문 전문과 이미지를 가져온다.
@@ -132,7 +140,7 @@ Step 1부터 2.5까지는 유형마다 다르고 Step 3과 4는 공통이다. �
 검증은 저장 직후와 작성 완료 시 두 층으로 돌아간다.
 
 - **저장 직후** Claude Code의 Write/Edit와 Codex의 `apply_patch`가 같은 훅을 사용한다. `sources/`, `wiki/`, 루트 `index.md`를 편집하면 `lint_terms.py`와 `lint_style.py`가 용어와 문체 위반을 알려준다. 셸에서 편집했거나 훅을 꺼 둔 경우에는 변경한 파일에 두 검사를 직접 실행한다. 용어집 파일은 문체만 검사한다.
-- **작성 완료 시**: `write-wiki` 스킬의 게이트가 `lint_links.py`(링크 해석), `lint_figures.py`(도식 정합), `audit_captions.py`(캡션), `lint_index.py`(카탈로그 문법)를 돌린다.
+- **작성 완료 시** `write-wiki` 스킬이 `lint_links.py`(링크 해석), `wiki_diagram.py`(해설 도식), `lint_figures.py`(원본 그림 정합), `audit_captions.py`(캡션), `lint_index.py`(카탈로그 문법)를 실행한다.
 
 `README.md`와 `temp-docs/`는 lint 대상이 아니다. 문체 정책은 `wiki/`와 `sources/` 전용이다.
 

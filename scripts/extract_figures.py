@@ -778,8 +778,16 @@ def main() -> int:
             apply_overrides(items, a.bbox, doc)
             items.sort(key=lambda it: it.sort_key)
         if not items:
-            log(f"✗ 캡션을 하나도 못 찾았다: {pdf.name} — 스캔 PDF 이거나 캡션 형식이 다르다.")
-            return 1
+            log(f"캡션 검출 0건: {pdf.name}. 실제 그림이 있으면 --bbox로 지정한다.")
+            if a.overlay_only or a.bbox or a.force:
+                log("요청한 추출 결과가 없어 기존 산출물을 변경하지 않았다.")
+                return 1
+            if not any(page.get_text().strip() for page in doc):
+                log("본문 텍스트도 검출되지 않았다. 원본을 확인한 뒤 수집을 보완한다.")
+                return 1
+            print("그림 파일을 쓰지 않았다. 본문이 충분한지 확인한 뒤 Step 3으로 이어간다.")
+            print("write-wiki에 핵심 관계와 근거 페이지를 전달하고 해설 도식을 검토한다.")
+            return 0
 
         figs = sum(1 for it in items if it.kind == "figure")
         tabs = len(items) - figs
@@ -820,6 +828,7 @@ def main() -> int:
     if weak:
         print(f"\n⚠ 확인 필요: {', '.join(weak)} — _overlay/ 를 보고 --bbox 로 고쳐라.")
     print(f"\n다음: Step 3 — sources/{a.stem}.md 작성. 캡션은 실제 이미지를 보고 다시 쓴다.")
+    print("write-wiki에 핵심 관계와 근거 페이지를 전달한다. 원본으로 설명이 부족하면 해설 도식을 검토한다.")
     return 0
 
 

@@ -18,6 +18,10 @@ figures: []                            # 옵션 — 도식/차트 후보 (스키
 
 `wiki/{category}/{stem}.md` 파일은 위에 더해 `source: {stem}.md` 키를 포함한다.
 
+## 해설 도식과 원본 그림의 구분
+
+원본 그림만 `figures:`에 등록한다. 위키 해설 도식은 [별도 입력 규격](diagrams.md)을 따르며 `diagrams/{stem}.json`과 `wiki/assets/{stem}/explanation.svg`를 한 쌍으로 보관한다. 이 파일은 원본 후보 표와 매니페스트에 넣지 않는다. 원본 그림이 없어도 해설 도식은 쓸 수 있다.
+
 ## figures 키 스키마 (sources/wiki 공통, Step 2.5 이후 작성)
 
 ```yaml
@@ -113,7 +117,7 @@ Step 4    큐레이션 사본  → wiki/assets/{stem}/ + 본문 ![[]] 임베드
 ### 핵심 원칙
 
 1. **하이브리드 선별**: 자동 검출 + 사람의 오버레이 확인 + LLM 후보 + 사용자 확정. 자동 임베드 ❌.
-2. **저장 분리**: `raw/{type}/{stem}-figures/`는 전수 아카이브, `wiki/assets/{stem}/`는 큐레이션 사본만 (Obsidian-friendly).
+2. **저장 분리**. `raw/{type}/{stem}-figures/`에 원본 후보를 보관한다. `wiki/assets/{stem}/`에는 승인된 원본 사본과 선택한 해설 도식을 둔다.
 3. **PDF 추출 전략**: 캡션을 앵커로 삼는 `scripts/extract_figures.py`. 페이지 통째가 아니라 도식 영역만 자른다. 검출이 틀리면 `--bbox`로 고친다.
 4. **id는 논문 라벨**: `fig03` = Figure 3, `tab02` = Table 2. 사람이 대응표를 손으로 만들 일이 없다.
 5. **Obsidian 임베드**: `![[assets/{stem}/figNN.png]]` + 다음 줄에 `*Figure N: caption*`. shortlink(`![[figNN]]`)는 동명 충돌 위험 → 항상 상대경로.

@@ -460,7 +460,6 @@ def md_image_urls(markdown: str, base: str) -> list[tuple[str, str]]:
 
 
 def download_images(pairs, figdir: Path, referer: str, timeout: int) -> list[dict]:
-    figdir.mkdir(parents=True, exist_ok=True)
     manifest, idx = [], 0
     for alt, url in pairs:
         try:
@@ -486,6 +485,7 @@ def download_images(pairs, figdir: Path, referer: str, timeout: int) -> list[dic
         # URL 의 확장자를 믿지 않는다 — licdn 은 .jpg 처럼 보이는 GIF 를 준다
         ext = CT_EXT.get(ctype, "bin")
         name = f"fig{idx:02d}.{ext}"
+        figdir.mkdir(parents=True, exist_ok=True)
         (figdir / name).write_bytes(data)
         manifest.append(
             {
@@ -629,10 +629,14 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
 
-    want_shot = a.shot == "full" and not a.dry_run
-    want_crop = a.crop and not a.dry_run
+    collect_images = bool(a.stem) and not a.dry_run and not a.no_images
+    want_shot = a.shot == "full" and collect_images
+    want_crop = a.crop and collect_images
     figdir = None
-    if a.stem and not a.dry_run:
+    if a.stem and not a.dry_run and (ARTICLES / f"{a.stem}.md").exists():
+        log(f"✗ 이미 존재한다: {a.stem}.md — 기존 기사와 그림을 덮어쓰지 않는다.")
+        return 1
+    if collect_images:
         figdir = ARTICLES / f"{a.stem}-figures"
 
     # 스크린샷·크롭은 Chrome tier 에서만 나온다. jina 로 끝나면 별도로 한 번 더 띄운다.
@@ -665,8 +669,7 @@ def main() -> int:
         return 1
 
     figures: list[dict] = []
-    if not a.no_images and not a.dry_run:
-        figdir = ARTICLES / f"{stem}-figures"
+    if collect_images:
         pairs = md_image_urls(res.body, a.url)
         log(f"이미지 후보 {len(pairs)}개 — 다운로드 중…")
         figures = download_images(pairs, figdir, a.url, a.timeout)
@@ -722,6 +725,11 @@ def main() -> int:
             cap = (f.get("caption") or "").replace("|", "/")[:60] or "(캡션 없음)"
             print(f"| {f['id']} | {cap} | {f['strategy']} | (선택) |")
     print(f"\n다음: Step 3 — sources/{stem}.md 작성. category 를 확정하라 (현재 '{a.category}').")
+    if not figures:
+        print("저장된 그림 없음. 원본 이미지 누락 여부와 본문 완전성을 확인한다.")
+    elif all(f["strategy"] == "screenshot" for f in figures):
+        print("전체 화면만 저장됨. 본문에서 읽기 어려운 관계를 확인한다.")
+    print("write-wiki에 핵심 관계와 근거 절을 전달한다. 원본으로 설명이 부족하면 해설 도식을 검토한다.")
     return 0
 
 

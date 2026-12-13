@@ -137,7 +137,7 @@ def render(spec, physical=False):
 
 
 def process(root, stem, write=False):
-    if not re.fullmatch(r"[a-z0-9][a-z0-9_-]*", stem):
+    if not re.fullmatch(r"[a-z0-9가-힣][a-z0-9가-힣_-]*", stem):
         raise ValueError("파일명 stem만 지정하세요")
     spec_path = root / "diagrams" / f"{stem}.json"
     asset = root / "wiki" / "assets" / stem / NAME
