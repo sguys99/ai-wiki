@@ -19,7 +19,7 @@ figures:
     page: 1
     bbox_norm: [0.199,0.6591,0.801,0.8585]
     strategy: caption-region
-    curated: false
+    curated: true
     caption: "기존 웹 정제 절차와 두 GC 방식의 구조 및 토큰 수에 따른 검증 손실"
   - id: fig02
     label: Figure 2
@@ -408,7 +408,7 @@ FineWeb-Edu는 교육적 가치를 점수화하고 WRAP은 웹 문서를 새 문
 
 | id | page | caption | strategy | 추천 |
 |---|---|---|---|---|
-| fig01 | 1 | 기존 웹 정제 절차와 두 GC 방식의 구조 및 토큰 수에 따른 검증 손실 | caption-region | 보관 |
+| fig01 | 1 | 기존 웹 정제 절차와 두 GC 방식의 구조 및 토큰 수에 따른 검증 손실 | caption-region | ★ wiki 권장 |
 | fig02 | 2 | 수학 문서를 버리거나 코드 일부를 지우는 규칙과 원문 구조를 보존하는 GC-LLM의 비교 | caption-region | ★ wiki 권장 |
 | fig03 | 5 | 분류기별 처리량과 GC-LLM의 문서 선별 결정을 재현한 F1 | manual | ★ wiki 권장 |
 | fig04 | 7 | Olmix로 혼합 비율을 조정한 뒤 모델 크기와 학습 토큰 수에 따라 달라지는 bpb | caption-region | ★ wiki 권장 |

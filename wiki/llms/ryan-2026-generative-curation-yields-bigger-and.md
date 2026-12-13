@@ -12,6 +12,16 @@ source_collection: external
 tags: [llms, pre-training, data-curation, common-crawl, distillation, atlantic-cc]
 source: ryan-2026-generative-curation-yields-bigger-and.md
 figures:
+  - id: fig01
+    label: Figure 1
+    kind: figure
+    file: assets/ryan-2026-generative-curation-yields-bigger-and/fig01.png
+    raw: raw/papers/ryan-2026-generative-curation-yields-bigger-and-figures/fig01.png
+    page: 1
+    bbox_norm: [0.199,0.6591,0.801,0.8585]
+    strategy: caption-region
+    curated: true
+    caption: "기존 웹 정제 절차와 두 GC 방식의 구조 및 토큰 수에 따른 검증 손실"
   - id: fig02
     label: Figure 2
     kind: figure
@@ -71,6 +81,13 @@ figures:
 같은 웹 아카이브에서 DCLM은 95억 토큰을 남겼다. 명세에 따라 LLM이 문서를 선별하고 본문을 추출하는 GC-LLM은 그 13.5배인 1,283억 토큰을 남겼다. **문서 선별과 학습 비율 조정**을 분리하면 처음에 폭넓게 확보한 자료를 여러 분야의 모델에 활용할 수 있다.
 
 저자들은 GC-LLM의 결정을 학습한 분류기와 규칙 기반 추출기를 조합해 GC-Cascade를 만들었다. 전체 Common Crawl에 이를 적용한 결과가 17조 1,000억 토큰의 Atlantic-CC다. 방법별 학습 성능은 이보다 작은 고정 표본에서 비교했으며 원래의 주제 비율을 그대로 유지한 실험에서는 DCLM이 평균적으로 근소하게 앞섰다.
+
+![[assets/ryan-2026-generative-curation-yields-bigger-and/fig01.png]]
+*Figure 1: 기존 웹 정제 절차와 두 GC 방식의 구조 및 토큰 수에 따른 검증 손실 (Ryan 등, 2026, p.1)*
+
+그림 1 왼쪽은 기존 정제 절차와 두 GC 방식이 HTML에서 학습용 문서를 만드는 과정을 보여 준다. 오른쪽 그래프에서 점이 오른쪽에 있을수록 같은 표본에서 확보한 토큰이 많고 아래에 있을수록 Uncheatable Eval의 최저 검증 손실이 낮다. GC-Cascade는 GC-LLM보다 토큰을 적게 남겼지만 검증 손실은 더 낮았다.
+
+각 점 옆의 괄호는 전체 코퍼스의 실제 규모나 추정치를 나타낸다. 예를 들어 GC-Cascade의 가로축 값은 고정 표본에서 얻은 1,035억 토큰이고 괄호의 17T는 전체 Atlantic-CC의 규모를 약 17조 토큰으로 표시한 값이다.
 
 ## 배경
 
