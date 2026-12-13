@@ -1,0 +1,27 @@
+{
+  "title": "계획은 한 번, 생성과 비평은 기본 3회",
+  "summary": "Critic이 수정한 설명을 Visualizer가 받아 다음 그림을 그린다.",
+  "reference": "PaperBanana README의 How It Works, Phase 1과 2",
+  "steps": [
+    {
+      "label": "계획 수립",
+      "detail": "그림의 구성을 글로 정한다",
+      "evidence": "고른 예시를 활용한 in-context learning으로 목표 다이어그램의 상세 텍스트 설명을 만든다"
+    },
+    {
+      "label": "Visualizer",
+      "detail": "설명을 바탕으로 그림을 그린다",
+      "evidence": "Visualizer | 설명을 이미지로 렌더링한다"
+    },
+    {
+      "label": "Critic",
+      "detail": "그림을 원문과 대조한다",
+      "evidence": "Critic | 생성 이미지를 원본 컨텍스트와 대조해 문제를 지적하고 수정된 설명을 돌려준다"
+    }
+  ],
+  "loop": {
+    "to": 2,
+    "label": "수정한 설명",
+    "evidence": "Phase 2는 Visualizer와 Critic이 기본 3회 반복하며"
+  }
+}
