@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>위키 도식 시안</title>
+<style>
+@font-face{font-family:Pretendard;src:local("Pretendard Variable"),url("../../site/node_modules/pretendard/dist/web/variable/woff2/PretendardVariable.woff2");font-weight:100 900}
+:root {
+  color-scheme:light; --bg:#fff; --ink:#182338; --sub:#516073; --line:#dce3ea;
+  --accent:#007466; --wash:#e0f4f0; --soft:#f0f4f8; --wire:#8796a8;
+  font:16px/1.55 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+}
+:root.dark {
+  color-scheme:dark; --bg:#101620; --ink:#edf3fa; --sub:#b2c0d1; --line:#2c3848;
+  --accent:#5eead4; --wash:#103e3d; --soft:#1c2737; --wire:#7d91a6;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);word-break:keep-all}
+header, main {width:min(1220px,92%);margin:auto}
+header,nav,h1,footer,button{display:flex;align-items:center}
+header{justify-content:space-between;gap:12px;flex-wrap:wrap;padding:23px 0;border-bottom:1px solid var(--line)}
+h1{font-size:20px;letter-spacing:-.04em;gap:10px;margin:0}
+nav{gap:10px}
+button{appearance:none;background:none;color:var(--sub);cursor:pointer;gap:6px;
+  padding:7px 10px;border:0;border-radius:7px;font:inherit;font-weight:550;font-size:14px}
+button svg,h1 svg{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+button:hover{color:var(--accent);background:var(--soft)}
+button[aria-pressed=true]{background:var(--wash);color:var(--accent)}
+button:focus-visible,[tabindex]:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:6%;padding-bottom:36px}
+article{padding:26px 0 20px;display:flex;flex-direction:column;border-bottom:1px solid var(--line)}
+h2{font-size:23px;margin:0;line-height:1.3;letter-spacing:-.035em}
+p{font-size:16px;color:var(--sub);margin:7px 0 0;letter-spacing:-.015em}
+figure{margin:auto 0 0;position:relative}
+figure>svg{display:block;width:100%;margin:12px 0}
+footer{justify-content:space-between;gap:6px;flex-wrap:wrap;font-size:13px;color:var(--sub);margin-top:5px}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--wire);text-underline-offset:4px}
+a:hover{color:var(--accent)}
+.action{background:var(--wash);color:var(--accent);font-size:13px;padding:5px 9px}
+.action:focus-visible{outline-offset:2px}
+.nofig figure,.nofig .action{display:none}
+.nofig footer{margin-top:18px}
+.single main{max-width:686px;display:block}
+.single article{padding:42px 0}
+@media(max-width:970px){
+ main{max-width:686px;display:block}
+ #size{display:none}
+}
+@media(max-width:540px){
+ header,main{width:92%} header{padding:14px 0} nav{gap:0}
+ h1{font-size:17px;gap:6px} h1 svg{width:21px}
+ h2{font-size:21px} p{font-size:15px} button{font-size:13px;padding:8px}
+ footer{font-size:12px} .action{font-size:12px} #theme span{display:none}
+}
+@media print{nav,.action{display:none}article{break-inside:avoid}main{display:block;max-width:600px}}
+</style>
+<header>
+  <h1><svg width="28" height="28" viewBox="0 0 28 28" style="color:var(--accent)" aria-hidden="true"><path d="M4 22 14 5l10 17M4 22l10-5 10 5"/><g fill="var(--bg)"><circle cx="4" cy="22" r="3"/><circle cx="14" cy="5" r="3"/><circle cx="24" cy="22" r="3"/><circle cx="14" cy="17" r="2.5" fill="currentColor"/></g></svg>위키 도식 시안</h1>
+  <nav aria-label="화면 설정">
+    <button id="size"><svg width="17" height="17" viewBox="0 0 18 18"><path d="M3 2v14M15 2v14M6 5h6M6 9h6M6 13h6"/></svg><span>본문 폭</span></button>
+    <button id="visibility"><svg width="17" height="17" viewBox="0 0 18 18"><path d="M1 9Q9-3 17 9Q9 21 1 9Z"/><circle cx="9" cy="9" r="2.6"/></svg><span>그림 숨기기</span></button>
+    <button id="theme" aria-label="어두운 화면"><svg width="17" height="17" viewBox="0 0 18 18"><path d="M16 11A7 7 0 0 1 7 2a7 7 0 1 0 9 9Z"/></svg><span>어두운 화면</span></button>
+  </nav>
+</header>
+<main>
+<article>
+  <h2>Latent Diffusion</h2>
+  <p>U-Net은 텍스트를 참고해 압축된 표현에서 노이즈를 줄인다. 디코더는 마지막에 이 표현을 이미지로 복원한다.</p>
+  <figure id="ldm"></figure>
+  <footer><a href="../../wiki/llms/rombach-2022-high-resolution-image-synthesis-with-latent.md">Rombach 외 (2022), 3.2~3.3절</a><span>텍스트 조건이 들어가는 경로 예시</span></footer>
+</article>
+<article>
+  <h2>PageIndex</h2>
+  <p>PageIndex는 문서의 목차 구조를 트리로 저장한다. LLM은 질의가 들어올 때마다 같은 트리에서 답에 필요한 절을 찾는다.</p>
+  <figure id="tree" aria-live="polite"></figure>
+  <footer><a href="../../wiki/database/vectifyai-pageindex.md">PageIndex README</a><span>가상 보고서 예시</span><button class="action" id="ask">다른 질문 보기 ↻</button></footer>
+</article>
+<article>
+  <h2>VQ와 FSQ</h2>
+  <p>VQ는 학습한 벡터 중 가장 가까운 값을 고른다. FSQ는 각 좌표의 범위를 제한한 뒤 반올림해 고정된 격자점을 고른다.</p>
+  <figure id="quant" aria-live="polite"></figure>
+  <footer><a href="../../wiki/llms/mentzer-2023-finite-scalar-quantization-vq-vae-made.md">Mentzer 외 (2023), 3절</a><span>가상 좌표 예시</span><button class="action" id="move">입력점 바꾸기 ↻</button></footer>
+</article>
+<article>
+  <h2>PaperBanana</h2>
+  <p>계획은 한 번만 세운다. Visualizer가 그림을 그리고 Critic이 원문과 대조하는 과정은 기본 설정에서 총 세 번 진행한다.</p>
+  <figure id="review" aria-live="polite"></figure>
+  <footer><a href="../../wiki/agents/llmsresearch-paperbanana.md">PaperBanana README</a><span>병렬 작업 예시</span><button class="action" id="revise">수정 결과 보기 ↻</button></footer>
+</article>
+</main>
+<script>
+const byId = id => document.getElementById(id);
+for (const [id, cls, off, on] of [
+  ['size','single','본문 폭','모아 보기'],
+  ['visibility','nofig','그림 숨기기','그림 보기'],
+  ['theme','dark','어두운 화면','밝은 화면']
+]) {
+  const button = byId(id);
+  button.onclick = () => {
+    const active = document.documentElement.classList.toggle(cls);
+    button.querySelector('span').textContent = active ? on : off;
+    button.setAttribute('aria-label', active ? on : off);
+  };
+}
+const ink='var(--ink)', sub='var(--sub)', wire='var(--wire)', bg='var(--bg)',
+      accent='var(--accent)', soft='var(--soft)', wash='var(--wash)', line='var(--line)';
+const draw = (id, alt, scene) => {
+  byId(id).innerHTML = `<svg viewBox="0 0 560 254" role="img" aria-label="${alt}" xmlns="http://www.w3.org/2000/svg"
+      fill="none" stroke-linejoin="round" stroke-linecap="round">${scene}</svg>`;
+};
+const path = (d, stroke=wire, width=1.5, fill='none', extra='') =>
+  `<path d="${d}" stroke="${stroke}" stroke-width="${width}" fill="${fill}" ${extra}/>`;
+const dot = (x,y,r,fill=ink,stroke='none',width=1) =>
+  `<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}" stroke="${stroke}" stroke-width="${width}"/>`;
+const label = (x,y,s,color=ink,size=18,weight=560,anchor='middle') =>
+  `<text x="${x}" y="${y}" font-size="${size}" fill="${color}" font-weight="${weight}" text-anchor="${anchor}">${s}</text>`;
+const arrow = (x,y,x2,y2,color=sub) => {
+  const angle = Math.atan2(y2-y,x2-x)*180/Math.PI;
+  return path(`M${x} ${y}L${x2} ${y2}`,color,1.7) +
+    `<g transform="translate(${x2} ${y2}) rotate(${angle})">${path('M-6 -4 0 0 -6 4',color,1.7)}</g>`;
+};
+const repeat = (n,fn) => Array.from({length:n},(_,i)=>fn(i)).join('');
+const dashed = 'stroke-dasharray="4 5"';
+
+// 텍스트 조건과 latent가 만나는 U-Net. 도형의 개수는 실제 층 수를 나타내지 않는다.
+function architecture() {
+  let s = label(88,31,'“산 위로 뜬 달”',ink,20,650) + arrow(161,24,195,24,accent)
+    + label(270,31,'텍스트 인코더',accent,19,680)
+    + label(284,78,'cross-attention',accent,17,570,'start');
+  s += repeat(144,i=>{
+    const n=Math.abs(Math.sin(i*31.751+7)*43758.5453)%1;
+    return dot(18+i%12*6,114+Math.floor(i/12)*6,0.6+1.95*n,n>.7?ink:n>.35?wire:line);
+  });
+  s+=arrow(97,147,131,147);
+  // U 모양의 해상도 변화와 건너뛰는 연결
+  s+=path('M149 99V87H342V99M178 116V103H313V116',wire,1.3,'none',dashed);
+  for(let i=0;i<7;i++) {
+    const level=Math.min(i,6-i), x=145+i*32, y=106+level*16, h=86-level*20;
+    const fill=i===4?accent:level===0?wire:sub;
+    s+=path(`M${x} ${y}l12 4v${h}l-12 -4Z`,fill,1,fill)
+      +path(`M${x+12} ${y+4}l7 -6v${h}l-7 6Z`,fill,1,soft)
+      +path(`M${x} ${y}l7 -6 12 4 -7 6Z`,fill,1,soft);
+    if(i<6) s+=path(`M${x+21} 163h9`,wire,1.5);
+  }
+  s+=arrow(279,43,279,132,accent);
+  s+=arrow(370,147,399,147)
+    +path('M406 130 444 108V186L406 164Z',wire,1.3,soft)
+    +repeat(4,i=>path(`M${413+i*8} ${130-i*5}v${34+i*10}`,wire,1))
+    +arrow(452,147,474,147);
+  // 출력 예시
+  s+='<rect x="482" y="105" width="76" height="84" rx="3" fill="#20354e"/>'
+    +dot(532,126,11,'#b6eee4')
+    +path('M482 158 505 131 529 156 546 143 558 157V189H482Z','none',0,'#619caa')
+    +path('M482 175 501 154 517 165 537 145 558 166V189H482Z','none',0,'#347077')
+    +path('M482 167 499 171 512 166 528 171 558 156V189H482Z','none',0,'#14373f')
+    +repeat(9,i=>dot(486+i*3.7,112+((i*7)%16),.8,'#d5e9f1'));
+  s+=label(51,229,'노이즈')+label(247,229,'U-Net',ink,20,680)
+    +label(422,229,'디코더')+label(520,229,'이미지');
+  draw('ldm','산 위로 뜬 달이라는 텍스트 조건이 cross-attention으로 U-Net에 들어간다. 디코더는 노이즈를 줄인 latent를 이미지로 변환한다.',s);
+}
+architecture();
+
+// 같은 목차에서 질문에 따라 다른 절과 페이지를 강조한다.
+let query=0;
+function searchTree() {
+  const topics=['매출','영업이익','연구비','특허'];
+  const questions=['올해 연구비는 얼마나 늘었나?', '지난해 영업이익은 얼마였나?', '신규 특허는 몇 건인가?', '분기별 매출은 어떻게 변했나?'];
+  const pick=[2,1,3,0][query], section=Math.floor(pick/2);
+  const pages=[8,12,24,28];
+  let s=label(280,30,'“'+questions[query]+'”',ink,20,650);
+  s+=path('M26 91H95V167H26Z',wire,1,soft)+path('M20 85H89V161H20Z',wire,1,bg)
+    +path('M14 79H83V155H14Z',wire,1,bg)
+    +path('M26 94h44M26 102h26',sub,1.6)
+    +repeat(5,i=>path(`M${29+10*i} 141v-${[13,20,12,23,30][i]}`,i===4?accent:wire,5))
+    +label(58,197,'연차 보고서',ink,18,630);
+  for(let i=0;i<2;i++) {
+    const y=94+i*102, active=section===i;
+    s+=path(`M106 132 C155 132 140 ${y} 191 ${y}`,active?accent:wire,active?2.6:1.3,'none',active?'':dashed)
+      +dot(191,y,active?5:3,active?accent:wire)
+      +label(254,y+6,i?'연구개발':'경영 실적',active?accent:sub,19,active?720:480);
+    for(let j=0;j<2;j++) {
+      const ix=i*2+j, ly=68+ix*51, hit=ix===pick;
+      s+=path(`M307 ${y} C348 ${y} 345 ${ly} 387 ${ly}`,hit?accent:wire,hit?2.6:1.3,'none',hit?'':dashed)
+        +dot(387,ly,hit?5:3,hit?accent:wire)
+        +label(407,ly+6,topics[ix],hit?accent:sub,18,hit?720:470,'start')
+        +label(541,ly+6,pages[ix]+'쪽',hit?accent:sub,17,hit?680:420,'end');
+      if(hit) s+=path(`M406 ${ly+13}H542`,accent,1.5);
+    }
+  }
+  draw('tree',questions[query]+' 연차 보고서의 '+(section?'연구개발':'경영 실적')+' 절에서 '+topics[pick]+' 항목 '+pages[pick]+'쪽을 확인하는 예시.',s);
+}
+byId('ask').onclick=()=>{query=(query+1)%4;searchTree()};
+searchTree();
+
+// 같은 좌표에서 두 양자화 규칙을 비교한다. Voronoi 경계는 점들의 수직 이등분선으로 계산한다.
+function cell(points,site){
+  let polygon=[[0,0],[224,0],[224,168],[0,168]];
+  for(const other of points){
+    if(site===other)continue;
+    const side=([x,y])=>(x-site[0])**2+(y-site[1])**2-(x-other[0])**2-(y-other[1])**2;
+    const next=[];
+    polygon.forEach((a,i)=>{
+      const b=polygon[(i+1)%polygon.length], da=side(a), db=side(b);
+      if(da<=0)next.push(a);
+      if((da<=0)!==(db<=0))next.push(a.map((v,j)=>v+(b[j]-v)*da/(da-db)));
+    });
+    polygon=next;
+  }
+  return 'M'+polygon.map(p=>p.join(' ')).join('L')+'Z';
+}
+const learned=[[14,22],[54,40],[98,12],[165,21],[201,34],[25,88],[78,78],[116,63],[149,104],[203,87],[29,139],[69,128],[103,148],[154,153],[190,131]];
+// 양 축에 각각 5개와 3개의 정수 레벨을 둔다.
+const grid=Array.from({length:15},(_,i)=>[16+i%5*48,36+Math.floor(i/5)*48]);
+let sample=0;
+function compare(){
+  const input=[[92,112],[44,65],[180,104],[133,56]][sample];
+  let s=label(139,23,'VQ',ink,20,700)+label(421,23,'FSQ',ink,20,700);
+  [learned,grid].forEach((points,i)=>{
+    const distance=p=>Math.hypot(p[0]-input[0],p[1]-input[1]);
+    const target=points.reduce((a,b)=>distance(a)<distance(b)?a:b);
+    s+=`<g transform="translate(${27+i*282} 39)">`;
+    for(const p of points)s+=path(cell(points,p),wire,.85,p===target?wash:soft);
+    for(const p of points)s+=dot(...p,3.2,sub);
+    const dx=target[0]-input[0],dy=target[1]-input[1],len=distance(target);
+    s+=arrow(...input,target[0]-6*dx/len,target[1]-6*dy/len,accent)
+      +dot(...target,5.5,accent)+dot(...input,4.8,bg,ink,2)
+      +'</g>';
+  });
+  s+=dot(179,235,4.8,bg,ink,2)+label(195,241,'입력점',sub,17,510,'start')
+    +dot(298,235,5.5,accent)+label(314,241,'선택된 점',sub,17,510,'start');
+  draw('quant','입력 예시 '+(sample+1)+'. 같은 입력점이 VQ의 불규칙한 영역과 FSQ의 직사각형 영역에서 각각 어느 점으로 이동하는지 보여 준다.',s);
+}
+byId('move').onclick=()=>{sample=(sample+1)%4;compare()};
+compare();
+
+// 계획과 반복 구간을 분리하고, 비평에 따라 달라지는 실제 배치를 함께 보여 준다.
+let revised=false;
+function review() {
+  let s=label(68,31,'계획 수립',ink,19,680)
+    +label(261,31,'Visualizer',ink,20,680)
+    +label(471,31,'Critic',ink,20,680);
+  s+=path('M41 62h54v65H41Z',wire,1.3,soft)
+    +path('M52 75h30 M52 84h22 M52 93h27 M52 102h16',sub,1.7)
+    +path('M81 118l-9 3 2-9 28-34 7 6Z',sub,1.4,bg)
+    +path('M74 112l7 6M99 82l7 6',sub,1.3)
+    +label(68,155,'한 번만 실행',sub,17,500)
+    +arrow(123,94,188,94)+label(155,79,'설명',sub,16)
+    +arrow(333,94,409,94)+label(371,79,'그림',sub,16);
+  function node(x,y,letter){
+    return dot(x,y,15,soft,wire,1.2)+label(x,y+6,letter,ink,17,630);
+  }
+  if(revised) {
+    s+=path('M261 53v7M219 72V60h81v12',accent,1.8)+dot(261,53,3,accent)
+      +node(219,94,'A')+node(300,94,'B')+label(261,155,'두 번째 그림은 병렬 실행',accent,17,630);
+  } else {
+    s+=node(219,94,'A')+arrow(238,94,280,94)+node(300,94,'B')
+      +label(261,155,'첫 그림은 순차 실행',sub,17,500);
+  }
+  s+=dot(463,86,26,soft,sub,2.3)+path('M482 105l19 19',sub,5)
+    +path('M449 79h28M449 86h21M449 93h24',accent,2)
+    +label(471,155,'원문과 대조',sub,17,500);
+  s+=path('M471 169v24q0 17 -17 17H278q-17 0 -17 -17V169m-5 7 5-7 5 7',accent,2)
+    +label(366,243,'“A와 B를 나란히 배치”',accent,18,670);
+  draw('review',revised?'Visualizer가 수정한 설명을 받아 두 작업을 병렬로 그린다. 계획은 그대로 쓴다.':'계획은 한 번만 세운다. Critic이 순차 실행으로 잘못 그려진 그림을 원문과 대조하고, 두 작업을 나란히 놓으라는 설명을 Visualizer에 보낸다.',s);
+}
+byId('revise').onclick=()=>{
+  revised=!revised;
+  byId('revise').textContent=revised?'첫 그림 보기 ↻':'수정 결과 보기 ↻';
+  review();
+};
+review();
+</script>
+</html>

@@ -476,6 +476,18 @@
     font-size: var(--text-sm);
     color: var(--muted);
   }
+  figure.fig .diagram-switch {
+    margin-top: var(--space-2);
+    padding: 0.45rem 0.85rem;
+    border: 0;
+    border-radius: var(--radius-md);
+    background: var(--signal-dim);
+    color: var(--signal-text);
+    font: inherit;
+    font-size: var(--text-sm);
+    font-weight: 600;
+    cursor: pointer;
+  }
 
   /* 디스플레이 수식($$…$$): 긴 식이 모바일 리딩 컬럼을 넘치지 않게 가로 스크롤 */
   .katex-display {

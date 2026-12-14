@@ -1,0 +1,43 @@
+{
+  "title": "질의에 맞춰 목차에서 절 찾기",
+  "summary": "가상의 연차 보고서에서 질문에 따라 탐색할 절을 바꾸는 예시다.",
+  "reference": "PageIndex README, Index와 Retrieve",
+  "layout": "process",
+  "root": "연차 보고서",
+  "icon": "document",
+  "evidence": "Index 단계에서 문서마다 tree structure index를 만들고, Retrieve 단계에서 LLM 추론으로 그 트리를 agentic하게 탐색한다",
+  "groups": [
+    {
+      "label": "경영 실적",
+      "items": [
+        "매출 8쪽",
+        "영업이익 12쪽"
+      ]
+    },
+    {
+      "label": "연구개발",
+      "items": [
+        "연구비 24쪽",
+        "특허 28쪽"
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "label": "올해 연구비는 얼마나 늘었나?",
+      "to": "연구비 24쪽"
+    },
+    {
+      "label": "지난해 영업이익은 얼마였나?",
+      "to": "영업이익 12쪽"
+    },
+    {
+      "label": "신규 특허는 몇 건인가?",
+      "to": "특허 28쪽"
+    },
+    {
+      "label": "분기별 매출은 어떻게 변했나?",
+      "to": "매출 8쪽"
+    }
+  ]
+}

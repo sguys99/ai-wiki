@@ -67,6 +67,41 @@
   update();
 })();
 
+// 설명 그림의 다른 예시를 SVG 내부 앵커로 선택한다. 스크립트 없이도 첫 예시는 보인다.
+async function setupDiagram(img) {
+  const url = img.src;
+  const response = await fetch(url, { mode: 'same-origin' });
+  if (!response.ok) return;
+  const doc = new DOMParser().parseFromString(await response.text(), 'image/svg+xml');
+  const views = Array.from(doc.querySelectorAll('g[id^="view-"]')).reverse();
+  if (views.length < 2) return;
+  const layout = doc.documentElement.dataset.layout;
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'diagram-switch';
+  const status = document.createElement('span');
+  status.className = 'sr-only';
+  status.setAttribute('aria-live', 'polite');
+  let index = 0;
+  function show() {
+    const view = views[index];
+    if (index || img.src !== url) img.src = index ? url + '#' + view.id : url;
+    const next = layout === 'interaction' ? (index ? '첫 그림 보기' : '수정 결과 보기')
+      : layout === 'process' ? '다른 질문 보기' : '입력점 바꾸기';
+    button.textContent = next + '  (' + (index + 1) + '/' + views.length + ')';
+    status.textContent = view.getAttribute('aria-label');
+  }
+  button.addEventListener('click', () => {
+    index = (index + 1) % views.length;
+    show();
+  });
+  show();
+  img.closest('figure').append(button, status);
+}
+document.querySelectorAll('.wiki-article figure img[src$="/explanation.svg"]').forEach(img => {
+  setupDiagram(img).catch(() => {}); // 파일 열기 등 fetch를 쓸 수 없는 환경에서는 정적 그림 유지
+});
+
 // ── 관련 페이지 그래프: 즉시 툴팁 + 목록 행과 양방향 강조 ──────────────────────
 //
 // native <title>의 ~1s 지연을 없애려고 커스텀 툴팁을 노드 위에 즉시 띄운다.

@@ -118,7 +118,7 @@ Step 4    wiki/{category}/{stem}.md 해설 작성 + 승인된 원본 복사 + �
 | Step 1~2.5: repos, videos | 전용 스킬 없음 | `docs/ingest-repos-videos.md` |
 | Step 3~4: sources/wiki 작성 | `write-wiki` 스킬 | 스킬 본문 + `references/schema.md`(frontmatter, figures) + `references/templates.md`(본문 골격, index 문법) |
 
-신규 작성과 갱신 때 원문에 근거해 독자가 놓치기 쉬운 관계를 풀어 쓴다. 원본 그림이 없거나 설명이 부족하고 시각화가 도움이 되면 [해설 도식 지침](.claude/skills/write-wiki/references/diagrams.md)에 따라 한 편에 최대 한 장을 자동으로 추가한다. 원본 그림은 사용자 승인을 유지한다. 해설 도식은 `raw/`, `figures:`, 8절 후보 표에 넣지 않는다.
+신규 작성과 갱신 때 원문에 근거해 독자가 놓치기 쉬운 관계를 풀어 쓴다. 글이나 표, 승인된 원본 그림으로 충분하면 해설 도식은 생략한다. 전체 구조나 핵심 동작을 이해하는 데 배치와 연결선이 꼭 필요한 경우에만 [해설 도식 지침](.claude/skills/write-wiki/references/diagrams.md)에 따라 한 편에 최대 한 장을 만든다. 원본 그림은 사용자 승인을 유지한다. 해설 도식은 `raw/`, `figures:`, 8절 후보 표에 넣지 않는다.
 
 검증은 두 층이다. `.claude/hooks/wiki-lint-reminder.sh`가 저장 직후 `lint_terms.py`와 `lint_style.py`를 자동으로 돌리고, `write-wiki`의 완료 게이트가 `lint_links.py`, `wiki_diagram.py`, `lint_figures.py`, `audit_captions.py`, `lint_index.py`를 맡는다.
 

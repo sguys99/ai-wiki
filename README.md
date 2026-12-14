@@ -92,9 +92,11 @@ Step 4    wiki/{category}/{stem}.md 해설 작성 + 승인된 사본과 필요�
 
 ### 해설 도식
 
-새 글이나 갱신 글에서 원본 그림만으로 파악하기 어려운 순서, 반복, 분기가 있으면 에이전트가 [해설 도식 지침](.claude/skills/write-wiki/references/diagrams.md)에 따라 한 장까지 자동으로 만든다. 그림 아래에는 ‘위키 해설’과 근거 위치를 표시한다. 원본 그림으로 충분할 때는 읽는 법을 설명하고 수치 비교는 표로 정리한다.
+글이나 표, 승인된 원본 그림으로 충분하면 해설 도식을 생략한다. 전체 구조나 핵심 동작을 파악하는 데 배치와 연결선이 꼭 필요할 때만 [해설 도식 지침](.claude/skills/write-wiki/references/diagrams.md)에 따라 한 편에 최대 한 장을 만든다. 예를 들어 설정별 파일 위치는 표에 적고, 반복되는 작업의 시작점과 범위는 되돌아가는 화살표로 보여 준다. 그림 아래에는 핵심 관계와 원문 위치를 적는다.
 
 에이전트가 원문과 대조해 `diagrams/{stem}.json`을 작성하면 `python3 scripts/wiki_diagram.py {stem} --write`로 SVG를 만들고 출력한 두 줄을 본문에 붙인다. `python3 scripts/wiki_diagram.py --all`로 근거 문구와 SVG, 캡션을 다시 확인할 수 있다. 별도 플러그인은 필요 없다.
+
+`write-wiki`가 설명할 관계에 따라 전체 구조, 탐색 과정, 두 방법의 비교, 에이전트 간 피드백 중 알맞은 [배치와 입력 형식](.claude/skills/write-wiki/references/diagrams.md#배치별-json)을 선택한다. 순서, 반복, 조건별 경로도 지원한다. 여러 예시가 있으면 웹에서 질문이나 입력점, 수정 전후의 그림을 바꿔 볼 수 있다. Obsidian에서는 같은 SVG의 첫 예시가 보인다.
 
 ### 유형별 수집
 
