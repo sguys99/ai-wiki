@@ -284,6 +284,7 @@ Agentic 시스템, tool use, planning, LangGraph 등.
 - [[agents/lee-jeongmin-2026-loop-engineering-claude-code|Loop Engineering과 RLM (Jeongmin Lee)]]: RLM 구조로 Claude Code dynamic workflow의 설계 의도를 해설한 한국어 LinkedIn 포스트 (2026, article)
 - [[agents/kang-2026-no-longer-prompting-claude|더 이상 Claude를 프롬프팅하지 않습니다 (Sujin Kang)]]: 최적화 단위가 prompt, context, harness, loop로 옮겨온 4단계 타임라인. 루프 구성 요소 6종과 리스크 3종에 정의를 붙였다 (2026, article)
 - [[agents/zhang-2026-recursive-language-models|Recursive Language Models]]: prompt를 REPL 변수로 offload하고 코드로 재귀 sub-LM을 호출하는 추론 패러다임 (2026, paper)
+- [[agents/wu-2026-training-language-models-to-orchestrate|LOrE (Training Language Models to Orchestrate Their Own Exploration)]]: 여러 풀이 방향을 고르고 병렬 실행 결과를 종합하는 모델을 합성 예시와 강화학습으로 훈련한다 (2026, paper)
 - [[agents/bytebytego-2026-how-openai-built-its-data|How OpenAI Built Its Data Agent (ByteByteGo)]]: 1.5 exabyte 규모 사내 data agent를 GPT-5.5 단일 모델과 여섯 개 context layer로 운영한 사례 (2026, article)
 - [[agents/bai-2026-how-do-ai-agents-spend|How Do AI Agents Spend Your Money?]]: SWE-bench Verified 500문제를 8개 모델로 4회씩 실행한 trajectory 분석. 비용은 input 토큰에서 나오고 토큰을 더 써도 정확도는 오르지 않는다 (2026, paper)
 - [[agents/runkle-2026-the-art-of-loop-engineering|The Art of Loop Engineering (Sydney Runkle)]]: agent, verification, event driven, hill climbing 네 겹 루프 스택을 LangChain 도구에 매핑한 글 (2026, article)

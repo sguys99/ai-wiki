@@ -1,0 +1,849 @@
+[
+  {
+    "id": "fig01",
+    "label": "Figure 1",
+    "kind": "figure",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/fig01.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/fig01.png",
+    "page": 1,
+    "caption": "Figure 1: (Left) Illustration of exploration contraction. With standard CoT reasoning, LLMs increasingly commit to existing approaches rather than exploring new directions. LOrE trains an orchestrator LLM to spend test-time compute exploring, and delegates the resulting directions to executor LLMs. ",
+    "bbox": [
+      56.0,
+      199.0,
+      556.0,
+      354.0
+    ],
+    "bbox_norm": [
+      0.0915,
+      0.2513,
+      0.9085,
+      0.447
+    ],
+    "dpi": 300,
+    "area_frac": 0.16,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p01.png"
+  },
+  {
+    "id": "fig02",
+    "label": "Figure 2",
+    "kind": "figure",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/fig02.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/fig02.png",
+    "page": 5,
+    "caption": "Figure 2: Understanding exploration contraction. (a) The share of reasoning devoted to new directions by incorrect CoT traces on TCSBench declines, while continuation and verification increase. (b) Next-token entropy, measured in 1,024-token windows, generally decreases with token position. (c) Remo",
+    "bbox": [
+      69.32,
+      85.32,
+      537.47,
+      216.08
+    ],
+    "bbox_norm": [
+      0.1133,
+      0.1077,
+      0.8782,
+      0.2728
+    ],
+    "dpi": 300,
+    "area_frac": 0.126,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p05.png"
+  },
+  {
+    "id": "fig03",
+    "label": "Figure 3",
+    "kind": "figure",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/fig03.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/fig03.png",
+    "page": 6,
+    "caption": "Figure 3: Analysis of new directions on TCSBench. The fraction of new di- rections declines with reasoning depth (measured via the number of sequen-",
+    "bbox": [
+      397.45,
+      332.83,
+      555.63,
+      500.81
+    ],
+    "bbox_norm": [
+      0.6494,
+      0.4202,
+      0.9079,
+      0.6323
+    ],
+    "dpi": 300,
+    "area_frac": 0.055,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p06.png"
+  },
+  {
+    "id": "fig04",
+    "label": "Figure 4",
+    "kind": "figure",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/fig04.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/fig04.png",
+    "page": 7,
+    "caption": "Figure 4: The LOrE harness. The orchestrator proposes directions and delegates them to executors running in parallel. The executor outputs summaries of its reasoning, which are added to an accumulated context. This process repeats until the orchestrator decides to stop or the turn limit is reached. ",
+    "bbox": [
+      276.0,
+      133.0,
+      556.0,
+      258.0
+    ],
+    "bbox_norm": [
+      0.451,
+      0.1679,
+      0.9085,
+      0.3258
+    ],
+    "dpi": 300,
+    "area_frac": 0.072,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p07.png"
+  },
+  {
+    "id": "fig05",
+    "label": "Figure 5",
+    "kind": "figure",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/fig05.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/fig05.png",
+    "page": 10,
+    "caption": "Figure 5: Constructing synthetic midtraining data. We iteratively propose and select directions, execute selected ones, and accumulate findings be- fore generating a final answer. We discard the pro- poser’s CoT and synthesize orchestration reasoning for the selected directions, and use execution re",
+    "bbox": [
+      358.06,
+      161.16,
+      545.34,
+      309.66
+    ],
+    "bbox_norm": [
+      0.5851,
+      0.2035,
+      0.8911,
+      0.391
+    ],
+    "dpi": 300,
+    "area_frac": 0.057,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p10.png"
+  },
+  {
+    "id": "fig06",
+    "label": "Figure 6",
+    "kind": "figure",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/fig06.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/fig06.png",
+    "page": 11,
+    "caption": "Figure 6: New directions on TCSBench for LOrE . Both the LOrE midtrained and RL mod- els continue to explore more new directions late into reasoning.",
+    "bbox": [
+      370.87,
+      79.04,
+      552.39,
+      255.31
+    ],
+    "bbox_norm": [
+      0.606,
+      0.0998,
+      0.9026,
+      0.3224
+    ],
+    "dpi": 300,
+    "area_frac": 0.066,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p11.png"
+  },
+  {
+    "id": "fig07",
+    "label": "Figure 7",
+    "kind": "figure",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/fig07.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/fig07.png",
+    "page": 13,
+    "caption": "Figure 7: Test-time scaling of the LOrE -MidT and LOrE -RL models. We evaluate both RL models at turns 𝑇 ∈{ 0 , 2 , ..., 12 } by forcing final-answer generation at each depth for non-terminated trajectories ( 𝑇 = 0 corresponds to no exploration turns). We plot benchmark performance against the mean ",
+    "bbox": [
+      56.36,
+      73.37,
+      555.64,
+      266.88
+    ],
+    "bbox_norm": [
+      0.0921,
+      0.0926,
+      0.9079,
+      0.337
+    ],
+    "dpi": 300,
+    "area_frac": 0.199,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p13.png"
+  },
+  {
+    "id": "fig08",
+    "label": "Figure 8",
+    "kind": "figure",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/fig08.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/fig08.png",
+    "page": 14,
+    "caption": "Figure 8: Orchestration behavior of 9B models across training stages. Evaluation on TCSBench using the LOrE harness with 𝑇 = 12 . The left panel reports four orchestration pathologies, while the right panels show the mean number of directions proposed per turn (top) and exploration turns used (botto",
+    "bbox": [
+      56.36,
+      79.04,
+      321.74,
+      262.65
+    ],
+    "bbox_norm": [
+      0.0921,
+      0.0998,
+      0.5257,
+      0.3316
+    ],
+    "dpi": 300,
+    "area_frac": 0.101,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p14.png"
+  },
+  {
+    "id": "fig09",
+    "label": "Figure 9",
+    "kind": "figure",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/fig09.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/fig09.png",
+    "page": 17,
+    "caption": "Figure 9: Benchmark performance change for 9B models when specific training roles are omitted. Midtraining removes the named role’s demonstrations and uses the base model for that role at evaluation. RL omits optimization of the named role. Removal of any training role negatively impacts LOrE perfor",
+    "bbox": [
+      56.36,
+      79.04,
+      319.31,
+      224.47
+    ],
+    "bbox_norm": [
+      0.0921,
+      0.0998,
+      0.5217,
+      0.2834
+    ],
+    "dpi": 300,
+    "area_frac": 0.079,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p17.png"
+  },
+  {
+    "id": "fig10",
+    "label": "Figure 10",
+    "kind": "figure",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/fig10.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/fig10.png",
+    "page": 19,
+    "caption": "Figure 10: Depth- vs. breadth tradeoff for test-time scaling performance of LOrE -RL-9B. We evaluate the default 𝐾 = 5 run at turns 𝑇 ∈{ 0 , 2 , ..., 12 } by forcing final-answer generation at each depth for non-terminated trajectories. We plot benchmark performance against the mean total number of ",
+    "bbox": [
+      56.36,
+      79.04,
+      555.64,
+      191.53
+    ],
+    "bbox_norm": [
+      0.0921,
+      0.0998,
+      0.9079,
+      0.2418
+    ],
+    "dpi": 300,
+    "area_frac": 0.116,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p19.png"
+  },
+  {
+    "id": "fig11",
+    "label": "Figure 11",
+    "kind": "figure",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/fig11.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/fig11.png",
+    "page": 20,
+    "caption": "Figure 11: Key directions identified across turns in successful LOrE -RL-9B rollouts. The orange line plots the % of rollouts containing at least one key direc- tion at or after each cutoff. The blue line plots the % of key directions at or after each cutoff that are classified as new di- rections. ",
+    "bbox": [
+      387.71,
+      82.65,
+      555.64,
+      176.16
+    ],
+    "bbox_norm": [
+      0.6335,
+      0.1044,
+      0.9079,
+      0.2224
+    ],
+    "dpi": 300,
+    "area_frac": 0.032,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p20.png"
+  },
+  {
+    "id": "fig12",
+    "label": "Figure 12",
+    "kind": "figure",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/fig12.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/fig12.png",
+    "page": 21,
+    "caption": "Figure 12: Pass@ 𝑘 scores on Arxiv- Math. We independently sample 𝑘 complete LOrE trajectories, and re- port the probability that at least one produces the correct answer. Per- formance improves with additional independent samples.",
+    "bbox": [
+      407.2,
+      379.0,
+      555.64,
+      535.61
+    ],
+    "bbox_norm": [
+      0.6654,
+      0.4785,
+      0.9079,
+      0.6763
+    ],
+    "dpi": 300,
+    "area_frac": 0.048,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p21.png"
+  },
+  {
+    "id": "fig13",
+    "label": "Figure 13",
+    "kind": "figure",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/fig13.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/fig13.png",
+    "page": 21,
+    "caption": "Figure 13: Understanding LOrE ’s test-time plateau. (a) Quality of approaches pursued by each turn’s directions. The orchestrator generally avoids directions with unsound underlying approaches. (b) Rate of abandonment of approaches of varying quality. The orchestrator’s tendency to abandon unsound a",
+    "bbox": [
+      56.36,
+      79.04,
+      555.64,
+      201.09
+    ],
+    "bbox_norm": [
+      0.0921,
+      0.0998,
+      0.9079,
+      0.2539
+    ],
+    "dpi": 300,
+    "area_frac": 0.126,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p21.png"
+  },
+  {
+    "id": "fig14",
+    "label": "Figure 14",
+    "kind": "figure",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/fig14.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/fig14.png",
+    "page": 22,
+    "caption": "Figure 14: Abandonment of unsound approaches under targeted feedback at different turns. We compare continuation without intervention against oracle hints identifying unsound approaches at early, middle, and late exploration turns. Oracle hints increase the likelihood of abandoning un- sound approac",
+    "bbox": [
+      349.16,
+      210.26,
+      552.17,
+      364.31
+    ],
+    "bbox_norm": [
+      0.5705,
+      0.2655,
+      0.9022,
+      0.46
+    ],
+    "dpi": 300,
+    "area_frac": 0.065,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p22.png"
+  },
+  {
+    "id": "fig15",
+    "label": "Figure 15",
+    "kind": "figure",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/fig15.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/fig15.png",
+    "page": 36,
+    "caption": "Figure 15: Candidate generation and screening in Stage 1 of the midtraining data pipeline. (a) Number of candidates generated per round in Stage 1a. (b) Direction-level funnel from generation through Stage 1b screening. (c) Fraction of proposed directions selected as a function of exploration round.",
+    "bbox": [
+      56.36,
+      79.04,
+      555.63,
+      435.17
+    ],
+    "bbox_norm": [
+      0.0921,
+      0.0998,
+      0.9079,
+      0.5495
+    ],
+    "dpi": 300,
+    "area_frac": 0.367,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p36.png"
+  },
+  {
+    "id": "fig16",
+    "label": "Figure 16",
+    "kind": "figure",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/fig16.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/fig16.png",
+    "page": 36,
+    "caption": "Figure 16: Shape and length of the collected midtraining demonstrations. (a) Number of Stage 1–2 exploration rounds completed per trajectory. (b) Median and 90th-percentile lengths of retained SFT rows under the Qwen3.5 tokenizer. (c) Fraction of trajectories stopped by the Stage 2 completion judge,",
+    "bbox": [
+      55.0,
+      476.0,
+      557.0,
+      626.0
+    ],
+    "bbox_norm": [
+      0.0899,
+      0.601,
+      0.9101,
+      0.7904
+    ],
+    "dpi": 300,
+    "area_frac": 0.155,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p36.png"
+  },
+  {
+    "id": "fig17",
+    "label": "Figure 17",
+    "kind": "figure",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/fig17.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/fig17.png",
+    "page": 39,
+    "caption": "Figure 17: Sensitivity to recent and early reasoning across omission sizes. Changes in observed-token NLL (top) and predictive entropy (bottom), relative to the full-context baseline, when omitting 𝑔 immediately preceding blocks (blue) or earliest blocks (orange), for 𝑔 ∈{ 1 , 2 , 3 , 4 } . Each blo",
+    "bbox": [
+      56.36,
+      79.04,
+      555.63,
+      260.85
+    ],
+    "bbox_norm": [
+      0.0921,
+      0.0998,
+      0.9079,
+      0.3294
+    ],
+    "dpi": 300,
+    "area_frac": 0.187,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p39.png"
+  },
+  {
+    "id": "fig18",
+    "label": "Figure 18",
+    "kind": "figure",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/fig18.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/fig18.png",
+    "page": 48,
+    "caption": "Figure 18: Compute-matched comparison of LOrE against alternative reasoning harnesses. Performance on TCSBench, ArxivMath, and IMO-ProofBench as a function of mean generated tokens per trajectory. We compare LOrE -RL-9B ( 𝐾 = 5 ) against Recursive Self-Aggregation (RSA) with several parallelism and ",
+    "bbox": [
+      56.36,
+      79.04,
+      555.63,
+      484.22
+    ],
+    "bbox_norm": [
+      0.0921,
+      0.0998,
+      0.9079,
+      0.6114
+    ],
+    "dpi": 300,
+    "area_frac": 0.417,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p48.png"
+  },
+  {
+    "id": "tab01",
+    "label": "Table 1",
+    "kind": "table",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/tab01.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/tab01.png",
+    "page": 8,
+    "caption": "Table 1: Benchmark performance (left) and orchestration behavior (right) for various open-weight models and reasoning harnesses. Solve indicates significant problem solving, Back-Gen indicates direction back-generation, Red indicates redundant directions, while Term indicates early termination on in",
+    "bbox": [
+      91.0,
+      155.0,
+      519.0,
+      250.0
+    ],
+    "bbox_norm": [
+      0.1487,
+      0.1957,
+      0.848,
+      0.3157
+    ],
+    "dpi": 300,
+    "area_frac": 0.084,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p08.png"
+  },
+  {
+    "id": "tab02",
+    "label": "Table 2",
+    "kind": "table",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/tab02.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/tab02.png",
+    "page": 11,
+    "caption": "Table 2: Benchmark performance of our LOrE midtrained models. Mid- training improves performance of the LOrE harness relative to standard CoT reasoning. LOrE evaluation conducted using 𝑇 = 12 maximum turns.",
+    "bbox": [
+      67.0,
+      79.0,
+      350.0,
+      255.0
+    ],
+    "bbox_norm": [
+      0.1095,
+      0.0997,
+      0.5719,
+      0.322
+    ],
+    "dpi": 300,
+    "area_frac": 0.103,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p11.png"
+  },
+  {
+    "id": "tab03",
+    "label": "Table 3",
+    "kind": "table",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/tab03.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/tab03.png",
+    "page": 12,
+    "caption": "Table 3: Benchmark performance of our LOrE midtrain and RL models. LOrE multi-turn RL training results in improved performance across both models on nearly all benchmarks. LOrE evaluation conducted using 𝑇 = 12 maximum turns.",
+    "bbox": [
+      111.58,
+      111.35,
+      497.92,
+      225.36
+    ],
+    "bbox_norm": [
+      0.1823,
+      0.1406,
+      0.8136,
+      0.2845
+    ],
+    "dpi": 300,
+    "area_frac": 0.091,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p12.png"
+  },
+  {
+    "id": "tab04",
+    "label": "Table 4",
+    "kind": "table",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/tab04.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/tab04.png",
+    "page": 14,
+    "caption": "Table 4: Benchmark performance of 9B models trained without LOrE multi-turn RL. We report performance under direct CoT (top) and compute-matched LOrE in- ference (bottom). Std. RL denotes standard single-turn CISPO training. While standard RL-trained models ben- efit from the LOrE harness, orchestra",
+    "bbox": [
+      329.23,
+      79.47,
+      555.64,
+      258.27
+    ],
+    "bbox_norm": [
+      0.538,
+      0.1003,
+      0.9079,
+      0.3261
+    ],
+    "dpi": 300,
+    "area_frac": 0.084,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p14.png"
+  },
+  {
+    "id": "tab05",
+    "label": "Table 5",
+    "kind": "table",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/tab05.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/tab05.png",
+    "page": 16,
+    "caption": "Table 5: Benchmark performance of baseline RL methods. All models start from Qwen3.5-9B. Direct LOrE applies LOrE RL without midtraining. PARL uses spawning-based multi-agent RL for training and the same harness for inference. Trained RC uses compaction-based training and inference. All tested RL ba",
+    "bbox": [
+      56.0,
+      155.0,
+      305.0,
+      258.0
+    ],
+    "bbox_norm": [
+      0.0915,
+      0.1957,
+      0.4984,
+      0.3258
+    ],
+    "dpi": 300,
+    "area_frac": 0.053,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p16.png"
+  },
+  {
+    "id": "tab06",
+    "label": "Table 6",
+    "kind": "table",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/tab06.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/tab06.png",
+    "page": 16,
+    "caption": "Table 6: TCSBench performance under orchestrator and executor model swaps. We evaluate larger models as orches- trators or executors within the LOrE harness. Δ CoT denotes improvement over direct CoT inference with the larger model. The LOrE -RL-27B orchestrator achieves the highest perfor- mance wh",
+    "bbox": [
+      314.06,
+      166.15,
+      548.89,
+      271.6
+    ],
+    "bbox_norm": [
+      0.5132,
+      0.2098,
+      0.8969,
+      0.3429
+    ],
+    "dpi": 300,
+    "area_frac": 0.051,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p16.png"
+  },
+  {
+    "id": "tab07",
+    "label": "Table 7",
+    "kind": "table",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/tab07.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/tab07.png",
+    "page": 17,
+    "caption": "Table 7: Benchmark performance of 9B LOrE -RL models under different RL ablations. Removing the exploration bonus or retaining it throughout training reduces perfor- mance. Context reuse enables training at greater depths while maintaining comparable downstream performance.",
+    "bbox": [
+      321.93,
+      84.26,
+      555.64,
+      208.96
+    ],
+    "bbox_norm": [
+      0.526,
+      0.1064,
+      0.9079,
+      0.2638
+    ],
+    "dpi": 300,
+    "area_frac": 0.06,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p17.png"
+  },
+  {
+    "id": "tab08",
+    "label": "Table 8",
+    "kind": "table",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/tab08.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/tab08.png",
+    "page": 19,
+    "caption": "Table 8: Benchmark performance of LOrE -RL-9B under reduced exploration-direction diversity. We replace dis- tinct directions proposed by the orchestrator with dupli- cates. Exploring a greater diversity of directions consis- tently improves performance.",
+    "bbox": [
+      339.0,
+      404.0,
+      539.0,
+      481.0
+    ],
+    "bbox_norm": [
+      0.5539,
+      0.5101,
+      0.8807,
+      0.6073
+    ],
+    "dpi": 300,
+    "area_frac": 0.032,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p19.png"
+  },
+  {
+    "id": "tab09",
+    "label": "Table 9",
+    "kind": "table",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/tab09.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/tab09.png",
+    "page": 49,
+    "caption": "Table 9: Median (mean) realized generated tokens per ArxivMath trajectory for the base-model comparisons in Table 1 . RC, RSA and LOrE all use up to eight exploration turns. For RSA, we use ( 𝑁, 𝐾, 𝑇 ) = (4 , 2 , 8) . Token counts include RC reasoning and summary completions, and RSA population and ",
+    "bbox": [
+      56.0,
+      133.0,
+      556.0,
+      216.0
+    ],
+    "bbox_norm": [
+      0.0915,
+      0.1679,
+      0.9085,
+      0.2727
+    ],
+    "dpi": 300,
+    "area_frac": 0.086,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p49.png"
+  },
+  {
+    "id": "tab10",
+    "label": "Table 10",
+    "kind": "table",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/tab10.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/tab10.png",
+    "page": 61,
+    "caption": "Table 10: Judge calibration on the same 180 IMO ProofBench answers. Mean scores are normalized to [0 , 1] . The final column reports the Pearson correlation with GPT-5.6-Sol at high reasoning effort.",
+    "bbox": [
+      143.01,
+      111.35,
+      466.22,
+      206.36
+    ],
+    "bbox_norm": [
+      0.2337,
+      0.1406,
+      0.7618,
+      0.2606
+    ],
+    "dpi": 300,
+    "area_frac": 0.063,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p61.png"
+  },
+  {
+    "id": "tab11",
+    "label": "Table 11",
+    "kind": "table",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/tab11.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/tab11.png",
+    "page": 61,
+    "caption": "Table 11: TCSBench scores under different judges. Mean normalized rubric scores (%) for Qwen3.5-9B (Base), LOrE -MidT-9B and LOrE -RL-9B, all evaluated with the LOrE harness. LOrE -RL-9B was trained with GPT-5.6-Luna (high) as the reward judge. Model rankings and the gains from each training stage a",
+    "bbox": [
+      202.0,
+      250.0,
+      407.0,
+      322.0
+    ],
+    "bbox_norm": [
+      0.3301,
+      0.3157,
+      0.665,
+      0.4066
+    ],
+    "dpi": 300,
+    "area_frac": 0.03,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p61.png"
+  },
+  {
+    "id": "tab12",
+    "label": "Table 12",
+    "kind": "table",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/tab12.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/tab12.png",
+    "page": 63,
+    "caption": "Table 12: PARL versus LOrE at comparable realized inference compute. Cells report score (%) / mean generated tokens per problem. TCSBench and IMO-ProofBench use normalized rubric scores; ArxivMath uses accuracy. PARL width is the number of independent trajectories whose outputs are aggregated, with ",
+    "bbox": [
+      165.6,
+      278.73,
+      446.4,
+      373.23
+    ],
+    "bbox_norm": [
+      0.2706,
+      0.3519,
+      0.7294,
+      0.4712
+    ],
+    "dpi": 300,
+    "area_frac": 0.055,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p63.png"
+  },
+  {
+    "id": "tab13",
+    "label": "Table 13",
+    "kind": "table",
+    "file": "assets/wu-2026-training-language-models-to-orchestrate/tab13.png",
+    "raw": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/tab13.png",
+    "page": 63,
+    "caption": "Table 13: Evaluation configuration across benchmarks. Custom judge prompts extract the model’s final answer and compare it against the reference.",
+    "bbox": [
+      112.0,
+      576.0,
+      498.0,
+      662.0
+    ],
+    "bbox_norm": [
+      0.183,
+      0.7273,
+      0.8137,
+      0.8359
+    ],
+    "dpi": 300,
+    "area_frac": 0.068,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/wu-2026-training-language-models-to-orchestrate-figures/_overlay/p63.png"
+  }
+]
