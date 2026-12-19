@@ -87,6 +87,7 @@ Vector DB, RAG 인프라, embedding store (pgvector, Qdrant, Weaviate 등).
 
 VLA, world model, robot learning, sim2real 등 물리 세계와 상호작용하는 방법.
 
+- [[physical-ai/xie-2026-agentic-robotics|Agentic Robotics (UC Berkeley AUTOLab, NVIDIA)]]: 시연 영상으로 Newton 환경을 만들고 GaP에서 제어 코드를 고쳐 ROS 2로 실행하는 과정과 실패 영상의 두 경로를 설명한다. (2026, article)
 - [[physical-ai/li-2026-harness2-building-robotic-harnesses-with|Harness²]]: 코딩 에이전트가 정밀 조작 단계별 제어 스킬과 위치 추정기를 학습한다. RoboDojo 여덟 과제 평균 69.0%, 실제 충전기와 열쇠 삽입에서 각각 9/10을 기록했다. (2026, paper)
 
 - [[physical-ai/open-x-embodiment-2023-robotic-learning-datasets-and-rt-x|Open X-Embodiment / RT-X 프로젝트 페이지]]: 로봇 데이터셋 60종을 한 형식으로 합친 데이터셋과 그 위에서 다시 학습한 RT-1-X, RT-2-X를 소개하는 공식 사이트 (2023, article)
