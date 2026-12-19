@@ -8,6 +8,8 @@ raw_filename: "lu-2026-aspire-agentic-skills-discovery-for.pdf"
 source_collection: external
 authors: "Runyu Lu, Yubo Wu, Ethan Kou (공동 1저자) 외. NVIDIA, UMich, UIUC, UC Berkeley, CMU. 프로젝트 리드 Runyu Lu, Yuke Zhu, Linxi 'Jim' Fan, Guanzhi Wang"
 url: "https://research.nvidia.com/labs/gear/aspire/"
+revision: "2026-06-30"
+related_sources: [lu-2026-aspire-agentic-skills-discovery-for-v2.md, nvidia-2026-aspire-agentic-skills-discovery-for.md, nvlabs-aspire.md]
 tags: [physical-ai, robot-learning, manipulation, sim2real]
 figures:
   - id: fig01
@@ -15,7 +17,7 @@ figures:
     kind: figure
     file: assets/lu-2026-aspire-agentic-skills-discovery-for/fig01.png
     raw: raw/papers/lu-2026-aspire-agentic-skills-discovery-for-figures/fig01.png
-    caption: "ASPIRE 시스템 전체 구조. robot execution engine이 multimodal trace를 내보내고, coordinator가 과제마다 actor agent를 배정해 iterative debugging과 evolutionary search를 실행한다. 검증된 수정은 skill library에 쌓여 다음 actor에게 in-context guidance로 제공되고, 시뮬레이션에서 발견한 skill은 실제 로봇으로도 전이된다"
+    caption: "ASPIRE 시스템 전체 구조. robot execution engine이 multimodal trace를 내보내고, coordinator가 과제마다 actor agent를 배정해 iterative debugging과 evolutionary search를 실행한다. 검증된 수정은 skill library에 쌓여 다음 actor에게 in-context guidance로 제공되고, 시뮬레이션에서 발견한 스킬은 실제 로봇으로도 전이된다"
     page: 2
     bbox_norm: [0.0947, 0.0939, 0.9094, 0.4493]
     strategy: caption-region
@@ -25,7 +27,7 @@ figures:
     kind: figure
     file: assets/lu-2026-aspire-agentic-skills-discovery-for/fig02.png
     raw: raw/papers/lu-2026-aspire-agentic-skills-discovery-for-figures/fig02.png
-    caption: "trace 기반 디버깅 사례. BEHAVIOR-1K 라디오 집기 과제에서 (a) ego-view 키프레임, (b) primitive trace가 반복된 PLANNING_ERROR를 지목하고, (c) 에이전트가 접근 각도를 바꾸는 코드를 작성해 성공한 뒤 그 수정이 Multi-Angle Approach skill로 승격된다"
+    caption: "trace 기반 디버깅 사례. BEHAVIOR-1K 라디오 집기 과제에서 (a) ego-view 키프레임, (b) primitive trace가 반복된 PLANNING_ERROR를 지목하고, (c) 에이전트가 접근 각도를 바꾸는 코드를 작성해 성공한 뒤 그 수정이 Multi-Angle Approach 스킬로 승격된다"
     page: 4
     bbox_norm: [0.0947, 0.0939, 0.9053, 0.4109]
     strategy: caption-region
@@ -35,7 +37,7 @@ figures:
     kind: figure
     file: assets/lu-2026-aspire-agentic-skills-discovery-for/fig03.png
     raw: raw/papers/lu-2026-aspire-agentic-skills-discovery-for-figures/fig03.png
-    caption: "skill library 구성. 위쪽은 localization, motion primitive, navigation 대표 항목의 문제와 적용 조건과 코드 스케치, 가운데는 6개 범주로 확장된 라이브러리 전경, 아래는 시뮬레이션에서 발견해 실제 로봇으로 옮긴 4개 skill"
+    caption: "skill library 구성. 위쪽은 localization, motion primitive, navigation 대표 항목의 문제와 적용 조건과 코드 스케치, 가운데는 6개 범주로 확장된 라이브러리 전경, 아래는 시뮬레이션에서 발견해 실제 로봇으로 옮긴 4개 스킬"
     page: 5
     bbox_norm: [0.0559, 0.1578, 0.917, 0.7074]
     strategy: caption-region
@@ -55,7 +57,7 @@ figures:
     kind: figure
     file: assets/lu-2026-aspire-agentic-skills-discovery-for/fig05.png
     raw: raw/papers/lu-2026-aspire-agentic-skills-discovery-for-figures/fig05.png
-    caption: "LIBERO-Pro Long zero-shot 전이. (a) N=90 라이브러리와 베이스라인 비교, (b) 라이브러리 크기 N이 커질수록 Pos와 Task 성공률이 함께 상승한다"
+    caption: "LIBERO-Pro Long zero-shot 전이. (a) N=90 라이브러리와 baseline 비교, (b) 라이브러리 크기 N이 커질수록 Pos와 Task 성공률이 함께 상승한다"
     page: 9
     bbox_norm: [0.0947, 0.0939, 0.9053, 0.3343]
     strategy: caption-region
@@ -75,7 +77,7 @@ figures:
     kind: figure
     file: assets/lu-2026-aspire-agentic-skills-discovery-for/fig07.png
     raw: raw/papers/lu-2026-aspire-agentic-skills-discovery-for-figures/fig07.png
-    caption: "디버깅 범주 skill 예시. 한 번의 실패는 잡음이고 두 번 이상 반복되면 라이브러리 항목 후보라는 Failure Pattern 항목"
+    caption: "디버깅 범주 스킬 예시. 한 번의 실패는 잡음이고 두 번 이상 반복되면 라이브러리 항목 후보라는 Failure Pattern 항목"
     page: 17
     bbox_norm: [0.1144, 0.2039, 0.8856, 0.3938]
     strategy: caption-region
@@ -85,7 +87,7 @@ figures:
     kind: figure
     file: assets/lu-2026-aspire-agentic-skills-discovery-for/fig08.png
     raw: raw/papers/lu-2026-aspire-agentic-skills-discovery-for-figures/fig08.png
-    caption: "localization 범주 skill 예시. SAM3가 'front bowl' 같은 공간 수식어를 이해하지 못하는 문제를 축 정렬 후 인덱싱으로 해결하는 Multi-Object Disambiguation 항목"
+    caption: "localization 범주 스킬 예시. SAM3가 'front bowl' 같은 공간 수식어를 이해하지 못하는 문제를 축 정렬 후 인덱싱으로 해결하는 Multi-Object Disambiguation 항목"
     page: 17
     bbox_norm: [0.1144, 0.4532, 0.8856, 0.6425]
     strategy: caption-region
@@ -95,7 +97,7 @@ figures:
     kind: figure
     file: assets/lu-2026-aspire-agentic-skills-discovery-for/fig09.png
     raw: raw/papers/lu-2026-aspire-agentic-skills-discovery-for-figures/fig09.png
-    caption: "navigation 범주 skill 예시. 직선 접근이 PLANNING_ERROR를 낼 때 접근 벡터를 5개 각도로 회전시키는 Multi-Angle Approach 항목의 문제와 조건과 코드"
+    caption: "navigation 범주 스킬 예시. 직선 접근이 PLANNING_ERROR를 낼 때 접근 벡터를 5개 각도로 회전시키는 Multi-Angle Approach 항목의 문제와 조건과 코드"
     page: 18
     bbox_norm: [0.1144, 0.0939, 0.8856, 0.3186]
     strategy: caption-region
@@ -105,7 +107,7 @@ figures:
     kind: figure
     file: assets/lu-2026-aspire-agentic-skills-discovery-for/fig10.png
     raw: raw/papers/lu-2026-aspire-agentic-skills-discovery-for-figures/fig10.png
-    caption: "grasping 범주 skill 예시. 와인병이 grasping 중 넘어지는 문제를 OBB 장축 정렬과 2단 폐합으로 해결하는 Bottle 항목"
+    caption: "grasping 범주 스킬 예시. 와인병이 grasping 중 넘어지는 문제를 OBB 장축 정렬과 2단 폐합으로 해결하는 Bottle 항목"
     page: 18
     bbox_norm: [0.1144, 0.378, 0.8856, 0.5849]
     strategy: caption-region
@@ -115,7 +117,7 @@ figures:
     kind: figure
     file: assets/lu-2026-aspire-agentic-skills-discovery-for/fig11.png
     raw: raw/papers/lu-2026-aspire-agentic-skills-discovery-for-figures/fig11.png
-    caption: "motion primitive 범주 skill 예시. 2cm 미만 납작한 물체는 집는 대신 바닥면을 따라 미는 Linear Push 항목"
+    caption: "motion primitive 범주 스킬 예시. 2cm 미만 납작한 물체는 집는 대신 바닥면을 따라 미는 Linear Push 항목"
     page: 18
     bbox_norm: [0.1144, 0.6444, 0.8856, 0.8344]
     strategy: caption-region
@@ -125,7 +127,7 @@ figures:
     kind: figure
     file: assets/lu-2026-aspire-agentic-skills-discovery-for/fig12.png
     raw: raw/papers/lu-2026-aspire-agentic-skills-discovery-for-figures/fig12.png
-    caption: "scene reasoning 범주 skill 예시. 길쭉한 물체는 OBB 장축과 단축 중 어느 쪽에 그리퍼를 맞출지가 성패를 가른다는 OBB Axis Semantics 항목"
+    caption: "scene reasoning 범주 스킬 예시. 길쭉한 물체는 OBB 장축과 단축 중 어느 쪽에 그리퍼를 맞출지가 성패를 가른다는 OBB Axis Semantics 항목"
     page: 19
     bbox_norm: [0.1144, 0.0939, 0.8856, 0.2838]
     strategy: caption-region
@@ -135,7 +137,7 @@ figures:
     kind: table
     file: assets/lu-2026-aspire-agentic-skills-discovery-for/tab01.png
     raw: raw/papers/lu-2026-aspire-agentic-skills-discovery-for-figures/tab01.png
-    caption: "실제 로봇 cross-embodiment skill 전이. 3개 과제에서 skill 검색 유무에 따른 토큰 소모와 성공률 비교"
+    caption: "실제 로봇 cross-embodiment 스킬 전이. 3개 과제에서 스킬 검색 유무에 따른 토큰 소모와 성공률 비교"
     page: 10
     bbox_norm: [0.0799, 0.1829, 0.9221, 0.3021]
     strategy: manual
@@ -175,7 +177,7 @@ figures:
     kind: table
     file: assets/lu-2026-aspire-agentic-skills-discovery-for/tab05.png
     raw: raw/papers/lu-2026-aspire-agentic-skills-discovery-for-figures/tab05.png
-    caption: "LIBERO-Pro Long zero-shot 전이 정량 수치. 라이브러리 크기 N=0, 25, 50, 90과 베이스라인 비교"
+    caption: "LIBERO-Pro Long zero-shot 전이 정량 수치. 라이브러리 크기 N=0, 25, 50, 90과 baseline 비교"
     page: 21
     bbox_norm: [0.2547, 0.2537, 0.7452, 0.4065]
     strategy: table-region
@@ -223,7 +225,7 @@ figures:
 ---
 ## 한 줄 요약 (One-line Summary)
 
-ASPIRE는 코딩 에이전트가 로봇 제어 프로그램을 직접 쓰고 고치면서 검증된 수정을 skill library에 쌓아 다음 과제로 넘기는 지속학습 시스템이다. 세 구성 요소는 primitive 단위 multimodal trace를 내보내는 실행 엔진, 재사용 가능한 수정만 등재하는 skill library, 한 회차에 여러 후보 프로그램을 실행하는 evolutionary search다. LIBERO-Pro에서 종합 0.72로 이전 코딩 에이전트(0.18)와 VLA(0.13 이하)를 크게 앞선다. LIBERO-90에서 모은 라이브러리만으로 미학습 long-horizon 과제에 31% zero-shot 성공한다.
+ASPIRE는 코딩 에이전트가 로봇 제어 프로그램을 고치고 검증한 수정법을 다음 과제에서 재사용하는 시스템이다. 이 문서는 6월 기술 보고서를 다룬다. 10월 [arXiv 개정판](https://arxiv.org/pdf/2607.00272)의 독립 검증 절차와 모델 비교, 실제 큐브 실험은 [[physical-ai/lu-2026-aspire-agentic-skills-discovery-for|ASPIRE 통합 위키]]에서 함께 설명한다.
 
 ## 1. 자료 정보 (Document Information)
 
@@ -231,7 +233,7 @@ ASPIRE는 코딩 에이전트가 로봇 제어 프로그램을 직접 쓰고 고
 - **저자**: Runyu Lu, Yubo Wu, Ethan Kou (공동 1저자), Letian Fu, Wenli Xiao, Ajay Mandlekar, Yinzhen Xu, Guanya Shi, Ken Goldberg, Ang Chen, Mosharaf Chowdhury, Yuke Zhu, Linxi "Jim" Fan, Guanzhi Wang. NVIDIA(GEAR), UMich, UIUC, UC Berkeley, CMU
 - **발표**: 2026-06-30 (NVIDIA 기술 보고서). arXiv 번호는 본문에 없다
 - **프로젝트**: https://research.nvidia.com/labs/gear/aspire/
-- **한 줄 성격**: code-as-policy 계보에 소프트웨어 엔지니어링 에이전트의 write-execute-debug 루프를 붙이고, 거기서 나온 수정 경험을 과제 사이로 옮기는 skill library를 얹었다. 로봇 policy를 end-to-end로 학습시키는 VLA 노선과 정반대 지점에 있다.
+- **연구 범위**는 로봇이 다음 동작을 정하는 규칙인 policy를 코드로 구현하고 실행 기록을 토대로 개선하는 방법이다.
 
 ## 2. 주요 기여 (Key Contributions)
 
@@ -241,9 +243,9 @@ ASPIRE는 코딩 에이전트가 로봇 제어 프로그램을 직접 쓰고 고
 
 경험도 쌓이지 않는다. 과제를 하나 끝내면 그 과정에서 찾아낸 수정과 복구 전략이 버려진다. 논문 표현으로는 백 번째 과제를 푸는 에이전트가 첫 번째를 푸는 에이전트보다 조금도 더 유능하지 않다. 사람 로봇 엔지니어는 반대로 디버깅 경험이 grasping 복구 요령이나 navigation 전략 같은 이전 가능한 지식으로 굳는다.
 
-그래서 세 구성 요소를 추가했다. 실행 엔진은 perception, planning, grasping, control 호출마다 입출력과 시각 증거를 기록해 에이전트가 실패 지점을 좁혀 들어가게 한다. skill library는 검증을 통과한 수정만 in-context guidance 형태로 보관해 이후 과제가 물려받게 한다. evolutionary search는 한 가지 수리 루프에 갇히는 것을 막으려고 회차마다 서로 다른 가설을 담은 후보 프로그램 여러 개를 동시에 실행한다.
+ASPIRE는 세 가지 방법을 결합한다. 실행 엔진은 함수 호출별 입출력과 시각 증거로 실패 지점을 좁힌다. skill library는 검증한 수정법을 다른 과제에 전달하고, evolutionary search는 서로 다른 가설을 반영한 프로그램 여러 개를 비교한다.
 
-성능은 세 벤치마크 모두에서 이전 최고를 크게 넘는다. LIBERO-Pro 교란 suite에서 최대 77%p, Robosuite 양팔 handover에서 72%p, BEHAVIOR-1K long-horizon 가사 과제에서 최대 32%p를 올린다. 라이브러리를 쌓아두면 미학습 과제에도 그대로 통한다. 시뮬레이션에서 찾은 skill은 embodiment가 다른 실제 로봇의 프로그래밍 비용까지 줄인다. 둘 다 추가 학습 없이 되는 일이다.
+성능은 세 벤치마크 모두에서 주요 비교 방법을 앞선다. LIBERO-Pro 교란 suite에서 최대 77%p, Robosuite 양팔 handover에서 72%p, BEHAVIOR-1K long-horizon 가사 과제에서 최대 32%p를 올린다. 라이브러리를 쌓아두면 미학습 과제에도 활용할 수 있다. 시뮬레이션에서 찾은 스킬은 embodiment가 다른 실제 로봇의 프로그래밍 비용까지 줄인다. 실제 로봇에서는 새 장비에 맞춘 추가 디버깅이 필요하다.
 
 ## 3. 방법론 및 아키텍처 (Methodology and Architecture)
 
@@ -257,7 +259,7 @@ ASPIRE는 코딩 에이전트가 로봇 제어 프로그램을 직접 쓰고 고
 
 ASPIRE는 이 채널을 열린 디버깅 환경으로 바꾼다. primitive 호출마다 어떤 API를 불렀는지, 입력과 출력이 무엇이었는지, 반환 상태가 어땠는지, RGB 키프레임과 오버레이와 grasping 후보와 물체 pose와 motion planning 결과 같은 시각 증거를 기록한다. 전체 프레임을 주지는 않는다. 호출 직전과 직후 프레임에 대응 오버레이와 반환값을 묶어 보관한다. 에이전트는 문제 되는 호출 주변만 들여다보면 된다.
 
-Figure 2의 라디오 집기 사례가 이 구조의 쓰임새다. ego-view를 보면 로봇이 라디오를 찾은 뒤 접근을 반복해서 실패하다가 방향을 바꾸고 나서야 성공한다. trace는 원인을 정확히 짚는다. perception은 성공해 pose를 돌려주는데 `navigate_to_pose` 호출이 계속 `PLANNING_ERROR`를 낸다. 반환값과 로그를 뒤진 에이전트는 목표 지점이 테이블 경계에서 20cm 안쪽이라 충돌 회피가 걸린다는 것을 찾아낸다. perception도 grasping도 아니고 목표 pose 자체가 충돌 제약 아래서 실현 불가능했다. 수정은 진단에서 곧바로 따라 나온다. 라디오 주변으로 대안 navigation 목표를 뿌려 충돌 버퍼를 벗어나는 접근 방향을 고르는 루틴을 넣는다.
+Figure 2의 라디오 집기 사례가 이 구조의 쓰임새다. ego-view를 보면 로봇이 라디오를 찾은 뒤 접근을 반복해서 실패하다가 방향을 바꾸고 나서야 성공한다. trace는 원인을 정확히 짚는다. perception은 성공해 pose를 돌려주는데 `navigate_to_pose` 호출이 계속 `PLANNING_ERROR`를 낸다. 반환값과 로그를 뒤진 에이전트는 목표 지점이 테이블 경계에서 약 20cm 이내라 충돌 회피가 걸린다는 것을 찾아낸다. perception도 grasping도 아니고 목표 pose 자체가 충돌 제약 아래서 실현 불가능했다. 수정은 진단에서 곧바로 따라 나온다. 라디오 주변으로 여러 접근 지점을 정하고 충돌을 피할 수 있는 방향을 고른다.
 
 ### skill library
 
@@ -279,49 +281,49 @@ trace 기반 디버깅만으로는 국소 수리 루프에 빠질 수 있다. �
 
 ### 에이전트 스캐폴딩
 
-부록 E는 ASPIRE가 사용한 에이전트 설정을 거의 그대로 공개한다. Claude Code 기반이고 `CLAUDE.md`를 프로젝트 헌법으로, `.claude/memory/MEMORY.md`를 세션 시작 시 읽는 메모리로, `.claude/skills/<name>/SKILL.md`를 자동 발견되는 스킬로 둔다. 가장 두드러진 규약은 금지 API 목록이다. 시뮬레이터 내부 상태(`env.handle.env.sim`, `sim.data.body_xpos`)와 자산 파일(`.bddl`, `.xml`, `.urdf`) 접근을 전면 금지한다. 판단 기준은 단순하다. 카메라 달린 실제 로봇이 할 수 있으면 허용, 물리 엔진 내부 상태를 읽으면 금지다. 이 규약을 어기면 벤치마크 결과 자체가 무효라고 명시한다.
+부록 E는 ASPIRE가 사용한 에이전트 설정을 거의 그대로 공개한다. Claude Code 기반이고 `CLAUDE.md`를 프로젝트 헌법으로, `.claude/memory/MEMORY.md`를 세션 시작 시 읽는 메모리로, `.claude/skills/<name>/SKILL.md`를 자동 발견되는 스킬로 둔다. 가장 두드러진 규약은 금지 API 목록이다. 시뮬레이터 내부 상태(`env.handle.env.sim`, `sim.data.body_xpos`)와 자산 파일(`.bddl`, `.xml`, `.urdf`) 접근을 전면 금지한다. 허용 여부는 정보의 출처로 구분한다. 카메라 달린 실제 로봇이 할 수 있으면 허용, 물리 엔진 내부 상태를 읽으면 금지다. 이 규약을 어기면 벤치마크 결과 자체가 무효라고 명시한다.
 
-평가 seed 격리도 같은 성격이다. Stage 1 디버깅은 디버그 seed만 재생하고 held-out 검증 seed는 `fix_code.py`가 확정된 뒤 Stage 2에서 정확히 한 번만 돈다. seed당 재생 시도는 3회로 제한하고 초과하면 `BLOCKED.md`를 쓰고 넘어간다.
+평가 seed 격리도 같은 성격이다. Stage 1 디버깅은 디버그 seed만 재생하고 held-out 검증 seed는 `fix_code.py`가 확정된 뒤 Stage 2에서 정확히 한 번만 실행한다. seed당 재생 시도는 3회로 제한하고 초과하면 `BLOCKED.md`를 쓰고 넘어간다.
 
 ## 4. 주요 결과와 벤치마크 (Key Results and Benchmarks)
 
 ### 실험 설정
 
-시뮬레이션 벤치마크 전부에서 코딩 에이전트는 Claude Code에 Claude Opus 4.6과 1M 토큰 context window를 결합한 구성이다. context window는 모델이 한 번에 받아들일 수 있는 토큰 길이 한도를 뜻한다. 에이전트가 쓰는 프로그램은 CaP-X 위에서 실행되는 Python 코드다. CaP-X는 MuJoCo Playground를 토대로 한 오픈소스 code-as-policy 프레임워크다. perception, 기하, motion planning API가 여기 딸려 있다. 에이전트와 환경과 API 집합은 전 실험에서 고정했다.
+시뮬레이션 벤치마크 전부에서 코딩 에이전트는 Claude Code에 Claude Opus 4.6과 100만 토큰 context window를 결합한 구성이다. context window는 모델이 한 번에 받아들일 수 있는 토큰 길이 한도를 뜻한다. 에이전트가 쓰는 프로그램은 CaP-X 위에서 실행되는 Python 코드다. CaP-X는 MuJoCo Playground를 토대로 한 오픈소스 code-as-policy 프레임워크다. perception, 기하, motion planning API가 여기 딸려 있다. 에이전트와 환경과 API 집합은 전 실험에서 고정했다.
 
-실제 로봇 전이 실험만 구성이 다르다. OpenAI Codex GPT-5.5를 reasoning-xhigh 모드로 쓰고 양팔 YAM 조작 스테이션에서 실행한다. Franka 기반 시뮬레이션에서 ASPIRE가 뽑아낸 3개 skill(캔 집기, 그릇 접시에 놓기, 서랍 밀고 당기기)을 in-context guidance로 제공한다.
+실제 로봇 전이 실험은 구성이 다르다. OpenAI Codex GPT-5.5를 reasoning-xhigh 모드로 쓰고 양팔 YAM 조작 스테이션에서 실행한다. Franka 기반 시뮬레이션에서 ASPIRE가 뽑아낸 3개 스킬(캔 집기, 그릇 접시에 놓기, 서랍 밀고 당기기)을 in-context guidance로 제공한다.
 
-LIBERO-Pro는 물체와 목표와 공간 교란에 대한 단기 강건성, Robosuite는 접촉이 많은 단팔과 양팔 manipulation, BEHAVIOR-1K는 절차적으로 생성한 배치에서 long-horizon 가사 이동 manipulation을 잰다. 주 베이스라인은 CaP-Agent0이고 end-to-end VLA로는 OpenVLA와 π₀와 π₀.₅를 함께 비교한다.
+LIBERO-Pro는 물체와 목표와 공간 교란에 대한 단기 강건성, Robosuite는 접촉이 많은 단팔과 양팔 manipulation, BEHAVIOR-1K는 절차적으로 생성한 배치에서 long-horizon 가사 이동 manipulation을 잰다. 주 baseline은 CaP-Agent0이고 end-to-end VLA로는 OpenVLA와 π₀와 π₀.₅를 함께 비교한다.
 
-평가 규약에서 한 가지 짚어둘 게 있다. ASPIRE는 과제당 프로그램 하나를 생성해 held-out seed 전체에 그대로 돌리는 반면, CaP-Agent0는 seed마다 프로그램을 새로 만들고 실행 시점 추론과 재시도까지 쓴다. ASPIRE 쪽이 더 불리한 조건이다.
+LIBERO-Pro와 Robosuite에서 ASPIRE는 과제마다 프로그램 하나를 생성해 평가용 seed 전체에 적용한다. 반면 CaP-Agent0는 seed마다 프로그램을 새로 만들고 실행 중 추론과 재시도를 허용한다. BEHAVIOR-1K에서는 ASPIRE도 현재 실행 결과를 토대로 다음 코드 블록을 생성한다(표 4).
 
 ### 세 벤치마크 성능
 
-LIBERO-Pro 종합은 Pos 0.77, Task 0.67, 전체 0.72다. CaP-Agent0가 0.20/0.16/0.18, π₀.₅가 0.25/0.01/0.13이고 OpenVLA와 π₀는 전 항목 0.00이다. suite별로 보면 Pos와 Task 두 항목 평균에서 Object 77%p, Goal 41.5%p, Spatial 42.5%p를 각 suite 최강 베이스라인 위로 올린다. π₀.₅는 일부 위치 교란에서 OpenVLA와 π₀보다 낫지만 지시문을 바꿔 쓰면 사실상 0에 가깝게 하락한다.
+LIBERO-Pro 종합은 Pos 0.77, Task 0.67, 전체 0.72다. CaP-Agent0가 0.20/0.16/0.18, π₀.₅가 0.25/0.01/0.13이고 OpenVLA와 π₀는 전 항목 0.00이다. suite별로 보면 Pos와 Task 두 항목 평균에서 Object 77%p, Goal 41.5%p, Spatial 42.5%p를 각 suite 최강 baseline 위로 올린다. π₀.₅는 일부 위치 교란에서 OpenVLA와 π₀보다 낫지만 지시문을 바꿔 쓰면 사실상 0에 가깝게 하락한다.
 
-Robosuite는 평균 0.68에서 0.81로 오른다. 개선폭이 가장 큰 항목은 양팔 handover 하나로 0.20에서 0.92로 뛴다. 나머지는 이미 포화 상태라 유지에 가깝다. nut_assembly는 0.00에서 0.09로 올라도 여전히 낮다. two_arm_lift는 0.74에서 0.71로, spill_wipe는 1.00에서 0.99로 미세하게 내려간다.
+Robosuite는 평균 0.68에서 0.81로 오른다. 개선폭이 가장 큰 항목은 양팔 handover 하나로 0.20에서 0.92로 뛴다. 일부 과제는 이미 성공률이 높아 변화가 작다. nut_assembly는 0.00에서 0.09로 올라도 여전히 낮다. two_arm_lift는 0.74에서 0.71로, spill_wipe는 1.00에서 0.99로 미세하게 내려간다.
 
 BEHAVIOR-1K에서는 사람이 짠 프로그램과 CaP-Agent0를 navigation과 과제 성공 양쪽에서 모두 넘는다. 가장 큰 개선은 라디오 집기 과제의 과제 성공률로, CaP-Agent0의 0.56에서 0.88로 오른다. navigation은 1.00이다. 참고로 이 과제의 사람 성적은 0.36으로, 세 방식 중 가장 낮다.
 
 ### 미학습 과제 zero-shot 전이
 
-LIBERO-90에서 모은 수정 skill이 held-out LIBERO-Pro Long 과제에 그대로 통하는지를 본다. 라이브러리 스냅샷을 N ∈ {0, 25, 50, 90}으로 만들고 각 held-out 과제에 프로그램을 하나 생성해 추가 디버깅과 재시도와 과제별 라이브러리 갱신 없이 평가한다.
+LIBERO-90에서 모은 수정 스킬이 held-out LIBERO-Pro Long 과제에 그대로 통하는지를 본다. 라이브러리 스냅샷을 N ∈ {0, 25, 50, 90}으로 만들고 각 held-out 과제에 프로그램을 하나 생성해 추가 디버깅과 재시도와 과제별 라이브러리 갱신 없이 평가한다.
 
 N=90에서 Pos 0.226, Task 0.383, 종합 0.305다. CaP-Agent0(0.038)와 π₀.₅(0.05)를 두 항목 모두에서 앞선다. 라이브러리가 비어 있는 N=0은 0.047이다. 25와 50과 90으로 키우면 0.137 → 0.215 → 0.305로 꾸준히 오른다. 단기 과제에서 검증된 수정이 long-horizon 조합 과제에도 재사용 가능한 지식이 된다는 근거다.
 
-다만 과제별로 뜯어보면(Table 6) 단조 증가가 아니다. "Stove + moka pot"의 Task 축은 N=50에서 0.68이었다가 N=90에서 0.26으로 떨어진다. "Mug on two plates"의 Task 축은 N=25의 0.28에서 N=90의 0.00으로 사라진다. 논문도 이 현상을 라이브러리 관리 문제로 인정한다.
+다만 과제별로 뜯어보면(Table 6) 단조 증가가 아니다. "Stove + moka pot"의 Task 조건은 N=50에서 0.68이었다가 N=90에서 0.26으로 떨어진다. "Mug on two plates"의 Task 조건은 N=25의 0.28에서 N=90의 0.00으로 사라진다. 논문도 이 현상을 라이브러리 관리 문제로 인정한다.
 
 ### 실제 로봇 cross-embodiment 전이
 
-여기서 재는 것은 policy를 그대로 옮겨 싣는 배포가 아니다. 실제 로봇은 자기 perception과 캘리브레이션과 제어 스택을 쓴다. 코딩 에이전트는 실세계 실행 피드백으로 프로그램을 다시 맞춰야 한다. 이 실험이 측정하는 값은 시뮬레이션에서 발견한 skill을 제공했을 때 줄어드는 실세계 디버깅 분량이다.
+여기서 재는 것은 policy를 그대로 옮겨 싣는 배포가 아니다. 실제 로봇은 자기 perception과 캘리브레이션과 제어 스택을 쓴다. 코딩 에이전트는 실세계 실행 피드백으로 프로그램을 다시 맞춰야 한다. 이 실험이 측정하는 값은 시뮬레이션에서 발견한 스킬을 제공했을 때 줄어드는 실세계 디버깅 분량이다.
 
-세 과제 모두 디버깅 비용이 줄었고 최종 성공률 개선은 과제에 따라 갈렸다(Table 1). 그릇 놓기는 skill 유무와 무관하게 20/20인데 토큰만 8.65M에서 5.11M으로 준다. 캔 들기는 13/20에서 19/20으로 오르면서 총 토큰이 61.94M에서 6.58M으로 거의 한 자릿수 줄어든다. 서랍 조작은 대비가 가장 크다. skill을 준 쪽은 11/20을 내는데 안 준 쪽은 334.9M 토큰을 쓰고도 성공하는 평가 프로그램을 끝내 못 만든다.
+세 과제 모두 디버깅 비용이 줄었고 최종 성공률 개선은 과제에 따라 갈렸다(Table 1). 그릇 놓기는 스킬 유무와 무관하게 20/20인데 토큰만 8.65M에서 5.11M으로 준다. 캔 들기는 13/20에서 19/20으로 오르면서 총 토큰이 61.94M에서 6.58M으로 약 89% 줄어든다. 서랍 조작은 대비가 가장 크다. 스킬을 준 쪽은 11/20을 내는데 안 준 쪽은 334.9M 토큰을 쓰고도 성공하는 평가 프로그램을 끝내 못 만든다.
 
 ### ablation
 
-execution engine과 evolutionary search를 각각 떼어본다. 둘 다 없는 기본 시스템(15개 예시 프로그램만 준 zero-shot Claude Opus 4.6)은 매크로 평균 14%다. execution engine을 넣으면 62%로 뛰고 evolutionary search를 더하면 72%가 된다. 기여의 대부분은 실행 엔진 쪽이다. evolutionary search는 남은 어려운 과제에서 추가분을 낸다.
+실행 엔진과 후보 탐색을 순서대로 추가한다. 둘 다 없는 기본 시스템(15개 예시 프로그램만 준 zero-shot Claude Opus 4.6)은 매크로 평균 14%다. 실행 엔진과 라이브러리를 적용하면 62%로 오르고 evolutionary search를 더하면 72%가 된다. 기여의 대부분은 실행 엔진 쪽이다. evolutionary search는 남은 어려운 과제에서 추가분을 낸다.
 
-evolutionary search 회차별로 보면 초반 몇 회차에서 빠르게 오르다가 이후 완만해진다. 여러 수정 가설을 동시에 뿌리면 단일 회차 디버깅이 놓친 대안을 금방 건진다. 뒤로 갈수록은 수익이 체감한다. 과제별 진행(Table 9)은 단조롭지 않다. "Bowl → plate"는 0.62 → 0.60 → 0.60 → 0.18로 내려갔다가 0.86으로 끝난다.
+evolutionary search 회차별로 보면 초반 몇 회차에서 빠르게 오르다가 이후 완만해진다. 여러 수정 가설을 동시에 시험하면 한 번의 디버깅에서 놓친 대안을 찾을 수 있다. 뒤로 갈수록은 수익이 체감한다. 과제별 진행(Table 9)은 단조롭지 않다. "Bowl → plate"는 0.62 → 0.60 → 0.60 → 0.18로 내려갔다가 0.86으로 끝난다.
 
 ## 5. 한계와 향후 과제 (Limitations and Future Work)
 
@@ -329,7 +331,7 @@ evolutionary search 회차별로 보면 초반 몇 회차에서 빠르게 오르
 
 완전 자율 실세계 평생학습은 아직 아니다. 시뮬레이션에서는 성공 판정과 장면 리셋이 싸고 프로그램으로 처리된다. 실세계로 나가려면 견고한 성공 감지와 안전한 리셋, 안전 모니터링, 캘리브레이션 유지까지 갖춰야 한다.
 
-동결된 프론티어 LLM에 기댄다. Claude Opus 4.6에 1M 토큰 context window라는 구성이 multimodal trace를 해석하고 수정을 짜고 탐색 후보를 내는 일을 감당한다. 더 작거나 약한 모델이 같은 루프를 버틸 수 있는지는 검증하지 않았다.
+동결된 프론티어 LLM에 기댄다. Claude Opus 4.6에 100만 토큰 context window라는 구성이 multimodal trace를 해석하고 수정을 짜고 탐색 후보를 내는 일을 감당한다. 더 작거나 약한 모델이 같은 루프를 유지할 수 있는지는 6월 보고서에서 검증하지 않았다.
 
 미리 정의된 API가 표현 가능한 행동의 상한을 정한다. 이 제약은 디버깅을 다루기 쉽고 안전하게 만든다. 다만 노출된 primitive 바깥의 감지와 제어와 상호작용이 필요한 과제에서는 에이전트가 비효율적으로 근사하거나 사람이 API를 늘려줄 때까지 막힌다. 에이전트가 새 primitive를 안전하게 제안하고 검증하고 편입하는 방법이 후속 과제다.
 
@@ -358,7 +360,7 @@ evolutionary search 회차별로 보면 초반 몇 회차에서 빠르게 오르
 | evolutionary search | 회차마다 서로 다른 가설을 담은 후보 프로그램 K개를 만들어 실행하고, 성적 좋은 것과 남은 실패 trace로 다음 회차를 조건짓는 탐색 절차 |
 | embodiment | 로봇의 물리적 형상과 그에 딸린 제어 API 구성. cross-embodiment 전이란 형상과 API가 다른 기기로 지식을 옮기는 것 |
 | CaP-X | Fu 외 2026의 오픈소스 code-as-policy 프레임워크. MuJoCo Playground 위에서 돌며 이 논문의 실행 기반이다 |
-| CaP-Agent0 | CaP-X에 딸린 기존 코딩 에이전트 베이스라인. 시각 차분과 미리 정한 skill library, episode별 실행 시점 재시도를 쓴다 |
+| CaP-Agent0 | CaP-X에 딸린 기존 코딩 에이전트 baseline. 시각 차분과 미리 정한 skill library, episode별 실행 시점 재시도를 쓴다 |
 | LIBERO-Pro | LIBERO를 물체, 목표, 공간, 지시문 교란으로 확장해 암기가 아닌 강건성을 재는 벤치마크. Pos는 초기 위치 교란, Task는 지시문 교란 조건 |
 | BEHAVIOR-1K | 1,000개 일상 활동을 담은 체화 AI 벤치마크. 이 논문은 라디오와 캔 집기 두 long-horizon 이동 manipulation 과제를 쓴다 |
 | Stage 1 / Stage 2 | 디버그 seed에서 수정 프로그램을 만드는 단계와, 확정된 프로그램을 held-out seed에서 정확히 한 번만 검증하는 단계 |
@@ -373,13 +375,13 @@ evolutionary search 회차별로 보면 초반 몇 회차에서 빠르게 오르
 | fig04 | 8 | 세 벤치마크 성능 비교 | caption-region | ★ wiki 권장 (result) |
 | fig05 | 9 | LIBERO-Pro Long zero-shot 전이 | caption-region | ★ wiki 권장 (result) |
 | fig06 | 11 | execution engine과 evolutionary search ablation | caption-region | ★ wiki 권장 (result) |
-| tab01 | 10 | 실제 로봇 cross-embodiment skill 전이 | manual | ★ wiki 권장 (result) |
-| fig07 | 17 | 디버깅 범주 skill 예시 | caption-region | (부록, 필요 시) |
-| fig08 | 17 | localization 범주 skill 예시 | caption-region | (부록, 필요 시) |
-| fig09 | 18 | navigation 범주 skill 예시 | caption-region | (부록, 필요 시) |
-| fig10 | 18 | grasping 범주 skill 예시 | caption-region | (부록, 필요 시) |
-| fig11 | 18 | motion primitive 범주 skill 예시 | caption-region | (부록, 필요 시) |
-| fig12 | 19 | scene reasoning 범주 skill 예시 | caption-region | (부록, 필요 시) |
+| tab01 | 10 | 실제 로봇 cross-embodiment 스킬 전이 | manual | ★ wiki 권장 (result) |
+| fig07 | 17 | 디버깅 범주 스킬 예시 | caption-region | (부록, 필요 시) |
+| fig08 | 17 | localization 범주 스킬 예시 | caption-region | (부록, 필요 시) |
+| fig09 | 18 | navigation 범주 스킬 예시 | caption-region | (부록, 필요 시) |
+| fig10 | 18 | grasping 범주 스킬 예시 | caption-region | (부록, 필요 시) |
+| fig11 | 18 | motion primitive 범주 스킬 예시 | caption-region | (부록, 필요 시) |
+| fig12 | 19 | scene reasoning 범주 스킬 예시 | caption-region | (부록, 필요 시) |
 | tab02 | 20 | LIBERO-Pro 정량 수치 | table-region | (fig04와 중복) |
 | tab03 | 20 | Robosuite 과제별 성공률 | manual | (fig04와 중복) |
 | tab04 | 20 | BEHAVIOR-1K 성공률 | manual | (fig04와 중복) |

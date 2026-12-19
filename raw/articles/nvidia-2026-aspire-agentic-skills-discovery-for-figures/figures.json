@@ -1,0 +1,338 @@
+[
+  {
+    "id": "fig01",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/fig01.jpg",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/fig01.jpg",
+    "caption": "Runyu Lu",
+    "source_url": "https://research.nvidia.com/labs/gear/aspire/assets/team/runyu-lu.jpg?v=1",
+    "bytes": 31196,
+    "width": 400,
+    "height": 400,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig02",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/fig02.jpg",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/fig02.jpg",
+    "caption": "Yubo Wu",
+    "source_url": "https://research.nvidia.com/labs/gear/aspire/assets/team/yubo-wu.jpg?v=1",
+    "bytes": 21564,
+    "width": 400,
+    "height": 400,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig03",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/fig03.jpg",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/fig03.jpg",
+    "caption": "Ethan Kou",
+    "source_url": "https://research.nvidia.com/labs/gear/aspire/assets/team/ethan-kou.jpg?v=1",
+    "bytes": 49154,
+    "width": 400,
+    "height": 400,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig04",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/fig04.jpg",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/fig04.jpg",
+    "caption": "Haotian Lin",
+    "source_url": "https://research.nvidia.com/labs/gear/aspire/assets/team/haotian-lin.jpg?v=1",
+    "bytes": 22599,
+    "width": 400,
+    "height": 400,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig05",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/fig05.jpg",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/fig05.jpg",
+    "caption": "Max Fu",
+    "source_url": "https://research.nvidia.com/labs/gear/aspire/assets/team/max-fu.jpg?v=1",
+    "bytes": 32491,
+    "width": 400,
+    "height": 400,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig06",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/fig06.jpg",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/fig06.jpg",
+    "caption": "Wenli Xiao",
+    "source_url": "https://research.nvidia.com/labs/gear/aspire/assets/team/wenli-xiao.jpg?v=1",
+    "bytes": 15535,
+    "width": 400,
+    "height": 400,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig07",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/fig07.jpg",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/fig07.jpg",
+    "caption": "Ajay Mandlekar",
+    "source_url": "https://research.nvidia.com/labs/gear/aspire/assets/team/ajay-mandlekar.jpg?v=1",
+    "bytes": 14078,
+    "width": 400,
+    "height": 400,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig08",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/fig08.jpg",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/fig08.jpg",
+    "caption": "Yinzhen Xu",
+    "source_url": "https://research.nvidia.com/labs/gear/aspire/assets/team/yinzhen-xu.jpg?v=1",
+    "bytes": 10052,
+    "width": 400,
+    "height": 400,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig09",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/fig09.jpg",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/fig09.jpg",
+    "caption": "Guanya Shi",
+    "source_url": "https://research.nvidia.com/labs/gear/aspire/assets/team/guanya-shi.jpg?v=1",
+    "bytes": 24491,
+    "width": 400,
+    "height": 400,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig10",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/fig10.jpg",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/fig10.jpg",
+    "caption": "Ken Goldberg",
+    "source_url": "https://research.nvidia.com/labs/gear/aspire/assets/team/ken-goldberg.jpg?v=1",
+    "bytes": 20936,
+    "width": 400,
+    "height": 400,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig11",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/fig11.jpg",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/fig11.jpg",
+    "caption": "Ang Chen",
+    "source_url": "https://research.nvidia.com/labs/gear/aspire/assets/team/ang-chen.jpg?v=1",
+    "bytes": 48931,
+    "width": 400,
+    "height": 400,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig12",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/fig12.jpg",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/fig12.jpg",
+    "caption": "Mosharaf Chowdhury",
+    "source_url": "https://research.nvidia.com/labs/gear/aspire/assets/team/mosharaf-chowdhury.jpg?v=1",
+    "bytes": 22419,
+    "width": 400,
+    "height": 400,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig13",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/fig13.jpg",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/fig13.jpg",
+    "caption": "Jan Kautz",
+    "source_url": "https://research.nvidia.com/labs/gear/aspire/assets/team/jan-kautz.jpg?v=1",
+    "bytes": 23248,
+    "width": 400,
+    "height": 400,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig14",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/fig14.jpg",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/fig14.jpg",
+    "caption": "Yuke Zhu",
+    "source_url": "https://research.nvidia.com/labs/gear/aspire/assets/team/yuke-zhu.jpg?v=1",
+    "bytes": 18001,
+    "width": 400,
+    "height": 400,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig15",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/fig15.jpg",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/fig15.jpg",
+    "caption": "Linxi Fan",
+    "source_url": "https://research.nvidia.com/labs/gear/aspire/assets/team/linxi-fan.jpg?v=1",
+    "bytes": 21421,
+    "width": 400,
+    "height": 400,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig16",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/fig16.jpg",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/fig16.jpg",
+    "caption": "Guanzhi Wang",
+    "source_url": "https://research.nvidia.com/labs/gear/aspire/assets/team/guanzhi-wang.jpg?v=1",
+    "bytes": 27165,
+    "width": 400,
+    "height": 400,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig17",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/page-full.png",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/page-full.png",
+    "caption": "전체 페이지 스크린샷",
+    "strategy": "screenshot",
+    "curated": false
+  },
+  {
+    "id": "fig18",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/crop01.png",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/crop01.png",
+    "caption": "도식 영역 크롭",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig19",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/crop02.png",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/crop02.png",
+    "caption": "도식 영역 크롭",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig20",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/crop03.png",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/crop03.png",
+    "caption": "도식 영역 크롭",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig21",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/crop04.png",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/crop04.png",
+    "caption": "도식 영역 크롭",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig22",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/crop05.png",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/crop05.png",
+    "caption": "도식 영역 크롭",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig23",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/crop06.png",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/crop06.png",
+    "caption": "도식 영역 크롭",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig24",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/crop07.png",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/crop07.png",
+    "caption": "도식 영역 크롭",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig25",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/crop08.png",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/crop08.png",
+    "caption": "도식 영역 크롭",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig26",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/crop09.png",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/crop09.png",
+    "caption": "도식 영역 크롭",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig27",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/crop10.png",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/crop10.png",
+    "caption": "도식 영역 크롭",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig28",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/crop11.png",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/crop11.png",
+    "caption": "도식 영역 크롭",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig29",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/crop12.png",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/crop12.png",
+    "caption": "도식 영역 크롭",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig30",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/crop13.png",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/crop13.png",
+    "caption": "도식 영역 크롭",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig31",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/crop14.png",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/crop14.png",
+    "caption": "도식 영역 크롭",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig32",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/crop15.png",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/crop15.png",
+    "caption": "도식 영역 크롭",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig33",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/crop16.png",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/crop16.png",
+    "caption": "도식 영역 크롭",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig34",
+    "file": "assets/nvidia-2026-aspire-agentic-skills-discovery-for/crop17.png",
+    "raw": "raw/articles/nvidia-2026-aspire-agentic-skills-discovery-for-figures/crop17.png",
+    "caption": "도식 영역 크롭",
+    "strategy": "crop",
+    "curated": false
+  }
+]
