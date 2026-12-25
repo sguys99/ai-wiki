@@ -1,0 +1,14 @@
+[
+  {
+    "id": "fig01",
+    "file": "assets/nvlabs-2026-supersonic-scaling-and-unifying-perceptive/fig01.jpg",
+    "raw": "raw/articles/nvlabs-2026-supersonic-scaling-and-unifying-perceptive-figures/fig01.jpg",
+    "caption": "Image 1: SuperSONIC robot descending a staircase",
+    "source_url": "https://nvlabs.github.io/SuperSONIC/media/hw-reference.jpg",
+    "bytes": 166910,
+    "width": 840,
+    "height": 1224,
+    "strategy": "fetched",
+    "curated": false
+  }
+]

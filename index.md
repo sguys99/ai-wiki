@@ -101,6 +101,7 @@ VLA, world model, robot learning, sim2real 등 물리 세계와 상호작용하�
 - [[physical-ai/li-2025-a-comprehensive-survey-on-world|A Comprehensive Survey on World Models for Embodied AI]]: 로보틱스, 자율주행, 범용 비디오 세 분야의 world model을 공통 분류 기준으로 정리한 17페이지 서베이 (2025, paper)
 - [[physical-ai/jena-2026-do-world-models-make-better|Do World Models Make Better Robots? (Survey)]]: 로봇 평가 벤치마크 160개를 모아 world model과 VLA를 맞대결시키는 벤치마크가 11개뿐임을 보인 평가 서베이 (2026, paper)
 - [[physical-ai/luo-2025-sonic-supersizing-motion-tracking|SONIC (NVIDIA GEAR)]]: motion tracking을 humanoid 제어의 기본 과제로 놓고 파라미터 42M, 모션 1억 프레임으로 키운 whole-body control foundation model (2025, paper)
+- [[physical-ai/luo-2026-supersonic-scaling-and-unifying-perceptive|SuperSONIC (NVIDIA GEAR)]]: 몸 동작과 손발의 목표를 두 토큰으로 표현해 G1의 이동, 계단 통과, 물체 조작을 연결한다. 프로젝트 시연과 논문의 반복 시험을 함께 해설한다 (2026, paper)
 - [[physical-ai/nvlabs-gr00t-wholebodycontrol|GR00T-WholeBodyControl (repo)]]: SONIC의 공식 구현. Isaac Lab 학습 코드, Jetson Orin용 C++/TensorRT 배포 스택, Unitree G1 체크포인트 2종이 한 저장소에 있다 (2026, repo)
 - [[physical-ai/nvlabs-2026-gear-sonic-project-page|GEAR-SONIC 프로젝트 페이지]]: SONIC 공식 데모 사이트. 텍스트는 abstract뿐이고 실질 내용은 영상이라, 수치로는 판단하기 어려운 동작 품질을 육안으로 확인하는 용도다 (2026, article)
 - [[physical-ai/nvidia-2025-gr00t-n1-an-open-foundation|GR00T N1 (NVIDIA)]]: humanoid dual-system VLA foundation model. VLM이 10Hz로 해석하고 DiT가 120Hz로 action을 내며, 데이터를 data pyramid로 쌓는다 (2025, paper)

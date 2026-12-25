@@ -1,0 +1,3192 @@
+[
+  {
+    "id": "fig01",
+    "label": "Figure 1",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig01.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig01.png",
+    "page": 4,
+    "caption": "Figure 1: SuperSONIC on the Unitree G1. A medley of autonomous capabilities: The humanoid steps onto a ledge, opens doors and drawers, picks up various objects, and carries them up and down a flight of stairs.",
+    "bbox": [
+      0.0,
+      64.81,
+      586.35,
+      454.79
+    ],
+    "bbox_norm": [
+      0.0,
+      0.077,
+      0.985,
+      0.5402
+    ],
+    "dpi": 210,
+    "area_frac": 0.456,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p04.png"
+  },
+  {
+    "id": "fig02",
+    "label": "Figure 2",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig02.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig02.png",
+    "page": 5,
+    "caption": "Figure 2: Specifying goals in SuperSONIC . The same policy follows language instructions with or without a visual target. Crosshairs mark the object to grasp or the placement location (first row) and the handle of the room door to open or the cabinet door to close (second row). For stair ascent and ",
+    "bbox": [
+      56.36,
+      49.75,
+      540.75,
+      443.95
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0591,
+      0.9084,
+      0.5273
+    ],
+    "dpi": 210,
+    "area_frac": 0.381,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p05.png"
+  },
+  {
+    "id": "fig03",
+    "label": "Figure 3",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig03.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig03.png",
+    "page": 6,
+    "caption": "Figure 3: Dataset sizes and training shares. Arcs show sampling weights. Scene interaction includes chairs, drawers, doors, and refrigerators.",
+    "bbox": [
+      20.48,
+      490.16,
+      554.54,
+      708.73
+    ],
+    "bbox_norm": [
+      0.0344,
+      0.5822,
+      0.9316,
+      0.8418
+    ],
+    "dpi": 210,
+    "area_frac": 0.233,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p06.png"
+  },
+  {
+    "id": "fig04",
+    "label": "Figure 4",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig04.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig04.png",
+    "page": 7,
+    "caption": "Figure 4: Whole-body pick and place. (A) Pickup at different heights. (B) Transport and placement. (C) Objects and support surfaces alongside the G1. (D) Handheld objects. The scale bars denote 1 m in (C) and 10 cm in (D).",
+    "bbox": [
+      56.76,
+      346.79,
+      538.51,
+      688.79
+    ],
+    "bbox_norm": [
+      0.0954,
+      0.4119,
+      0.9046,
+      0.8181
+    ],
+    "dpi": 210,
+    "area_frac": 0.329,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p07.png"
+  },
+  {
+    "id": "fig05",
+    "label": "Figure 5",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig05.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig05.png",
+    "page": 8,
+    "caption": "Figure 5: Opening and closing articulated objects. (A) Drawers at different heights and a hinged cabinet. (B) Refrigerator and office doors, including lever actuation, pushing, and pulling. (C) Fixtures with different",
+    "bbox": [
+      56.76,
+      340.7,
+      538.51,
+      704.6
+    ],
+    "bbox_norm": [
+      0.0954,
+      0.4047,
+      0.9046,
+      0.8369
+    ],
+    "dpi": 210,
+    "area_frac": 0.35,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p08.png"
+  },
+  {
+    "id": "fig06",
+    "label": "Figure 6",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig06.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig06.png",
+    "page": 9,
+    "caption": "Figure 6: Terrain traversal. (A) Traversals over a curb, a ramp, a rocky slope, a raised platform, and stairs in both directions. (B) Terrain geometries shown at the same scale as the G1. The scale bar denotes 1 m.",
+    "bbox": [
+      48.28,
+      214.13,
+      546.99,
+      486.18
+    ],
+    "bbox_norm": [
+      0.0811,
+      0.2543,
+      0.9189,
+      0.5775
+    ],
+    "dpi": 210,
+    "area_frac": 0.271,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p09.png"
+  },
+  {
+    "id": "fig07",
+    "label": "Figure 7",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig07.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig07.png",
+    "page": 10,
+    "caption": "Figure 7: Data flow during whole-body teleoperation. The SMPL [ 7 ] model illustrates a reach, and the G1 sequence shows the recorded robot motion. The head and wrist images come from the same real-world pickup, with all three views at right synchronized to one frame.",
+    "bbox": [
+      50.16,
+      161.63,
+      537.86,
+      382.31
+    ],
+    "bbox_norm": [
+      0.0843,
+      0.192,
+      0.9035,
+      0.4541
+    ],
+    "dpi": 210,
+    "area_frac": 0.215,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p10.png"
+  },
+  {
+    "id": "fig08",
+    "label": "Figure 8",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig08.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig08.png",
+    "page": 10,
+    "caption": "Figure 8: From a whole-body demonstration to atomic episodes. Hatched intervals are enlarged for visibility.",
+    "bbox": [
+      49.19,
+      518.61,
+      551.5,
+      737.84
+    ],
+    "bbox_norm": [
+      0.0826,
+      0.616,
+      0.9265,
+      0.8764
+    ],
+    "dpi": 210,
+    "area_frac": 0.22,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p10.png"
+  },
+  {
+    "id": "fig09",
+    "label": "Figure 9",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig09.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig09.png",
+    "page": 11,
+    "caption": "Figure 9: Visual goals in real-world demonstrations. A VLM marks the target on a keyframe, and a point tracker follows it as the robot moves.",
+    "bbox": [
+      55.9,
+      81.03,
+      570.8,
+      409.08
+    ],
+    "bbox_norm": [
+      0.0939,
+      0.0963,
+      0.9589,
+      0.4859
+    ],
+    "dpi": 210,
+    "area_frac": 0.337,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p11.png"
+  },
+  {
+    "id": "fig10",
+    "label": "Figure 10",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig10.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig10.png",
+    "page": 12,
+    "caption": "Figure 10: Synthetic data generation. (A–B) We use the task inputs to plan a route or fit the scene to a motion. (C) Each row overlays poses from a single SuperSONIC rollout. (D) We check the final position for navigation,",
+    "bbox": [
+      48.49,
+      64.04,
+      539.24,
+      327.95
+    ],
+    "bbox_norm": [
+      0.0815,
+      0.0761,
+      0.9059,
+      0.3895
+    ],
+    "dpi": 210,
+    "area_frac": 0.258,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p12.png"
+  },
+  {
+    "id": "fig11",
+    "label": "Figure 11",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig11.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig11.png",
+    "page": 12,
+    "caption": "Figure 11: Grasp fitting and validation. At a fixed gripper pose, adjusting the radio’s pose and lowering the table from 74.0 to 69.9 cm clears the lower fingertip (A–B). The fingers grasp opposite sides of the radio (C), lift it (D), and hold it under an external force of magnitude 𝑚𝑔 (E).",
+    "bbox": [
+      35.05,
+      427.71,
+      539.74,
+      531.53
+    ],
+    "bbox_norm": [
+      0.0589,
+      0.508,
+      0.9067,
+      0.6314
+    ],
+    "dpi": 210,
+    "area_frac": 0.105,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p12.png"
+  },
+  {
+    "id": "fig12",
+    "label": "Figure 12",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig12.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig12.png",
+    "page": 13,
+    "caption": "Figure 12: Wrist rotation during successful pickups. We re-render five grasps from the robot’s head camera and crop each view around the wrist. Bend is the angle between the forearm and gripper axes. Roll is the signed joint angle about the forearm axis.",
+    "bbox": [
+      56.36,
+      269.12,
+      538.91,
+      375.11
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.3197,
+      0.9053,
+      0.4456
+    ],
+    "dpi": 210,
+    "area_frac": 0.102,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p13.png"
+  },
+  {
+    "id": "fig13",
+    "label": "Figure 13",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig13.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig13.png",
+    "page": 14,
+    "caption": "Figure 13: Visual replay and grasp diversity. (A) All five head-camera views show the same instant in one pickup. The radio and gripper keep their relative pose as the surroundings change. (B) Each view shows a different pickup. Rows show Gaussian splatting reconstructions (GS), scenes with randomiz",
+    "bbox": [
+      56.36,
+      91.21,
+      538.91,
+      409.14
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.1083,
+      0.9053,
+      0.486
+    ],
+    "dpi": 210,
+    "area_frac": 0.306,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p14.png"
+  },
+  {
+    "id": "fig14",
+    "label": "Figure 14",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig14.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig14.png",
+    "page": 15,
+    "caption": "Figure 14: Generating and executing a stair ascent. We track the reference (A–B) and adjust the tread edge to turn an 8.6 cm heel overhang into a 5.0 cm margin at the same pose (C). We track the mirrored motion separately (D). The five poses in E show one continuous ascent.",
+    "bbox": [
+      54.03,
+      79.04,
+      538.91,
+      432.78
+    ],
+    "bbox_norm": [
+      0.0908,
+      0.0939,
+      0.9053,
+      0.5141
+    ],
+    "dpi": 210,
+    "area_frac": 0.342,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p15.png"
+  },
+  {
+    "id": "fig15",
+    "label": "Figure 15",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig15.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig15.png",
+    "page": 16,
+    "caption": "Figure 15: Gait sequences across terrains. Each view shows five poses from one rollout. The line traces the pelvis trajectory. Later poses are more opaque.",
+    "bbox": [
+      56.36,
+      79.04,
+      538.91,
+      289.93
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0939,
+      0.9053,
+      0.3444
+    ],
+    "dpi": 210,
+    "area_frac": 0.203,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p16.png"
+  },
+  {
+    "id": "fig16",
+    "label": "Figure 16",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig16.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig16.png",
+    "page": 17,
+    "caption": "Figure 16: Scene diversity for navigation. Seven example views of each scene type, with the number of scenes in the dataset and their total walkable area in parentheses: (A) scanned and reconstructed scenes, (B) 3D Gaussian splatting reconstructions of real scenes, (C) human-authored scenes, of whic",
+    "bbox": [
+      56.36,
+      79.04,
+      538.92,
+      361.8
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0939,
+      0.9053,
+      0.4297
+    ],
+    "dpi": 210,
+    "area_frac": 0.272,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p17.png"
+  },
+  {
+    "id": "fig17",
+    "label": "Figure 17",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig17.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig17.png",
+    "page": 18,
+    "caption": "Figure 17: Navigation scenarios in the synthetic data. Each panel shows the robot at several moments of one episode from different scenarios; the earlier poses are more transparent. Green lines and arrows show the tracked path or the direction of travel. Orange lines show the paths of pedestrians, a",
+    "bbox": [
+      56.36,
+      79.04,
+      538.93,
+      613.59
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0939,
+      0.9054,
+      0.7288
+    ],
+    "dpi": 210,
+    "area_frac": 0.515,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p18.png"
+  },
+  {
+    "id": "fig18",
+    "label": "Figure 18",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig18.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig18.png",
+    "page": 19,
+    "caption": "Figure 18: Coverage of the keyboard commands. (A) Plain walking in the selected locomotion clips. (B) Walking with an object in the right hand in the same clips: 8 of the 12 commands have at most 7 clips, and 5 have none. (C) The same commands with the generated clips; the bar shows this count, divi",
+    "bbox": [
+      56.36,
+      192.51,
+      538.92,
+      395.91
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.2287,
+      0.9053,
+      0.4703
+    ],
+    "dpi": 210,
+    "area_frac": 0.196,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p19.png"
+  },
+  {
+    "id": "fig19",
+    "label": "Figure 19",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig19.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig19.png",
+    "page": 20,
+    "caption": "Figure 19: Augmenting locomotion with carrying poses. The keys give the commands before tracking. Green lines trace the root trajectory. (A) Kimodo generates a left turn in place and a leftward arc with the right arm in a carrying pose. The poses of the turn are separated for display. (B) Transferri",
+    "bbox": [
+      56.36,
+      79.04,
+      538.92,
+      313.25
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0939,
+      0.9053,
+      0.3721
+    ],
+    "dpi": 210,
+    "area_frac": 0.226,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p20.png"
+  },
+  {
+    "id": "fig20",
+    "label": "Figure 20",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig20.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig20.png",
+    "page": 21,
+    "caption": "Figure 20: The whole-body controller of SuperSONIC . The control decoder combines motion and intention tokens with proprioception to produce target positions for the robot’s 29 body joints. During training, the motion encoders process robot or human motion, and the intention encoder processes grippe",
+    "bbox": [
+      56.93,
+      79.32,
+      538.41,
+      279.83
+    ],
+    "bbox_norm": [
+      0.0956,
+      0.0942,
+      0.9045,
+      0.3324
+    ],
+    "dpi": 210,
+    "area_frac": 0.193,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p21.png"
+  },
+  {
+    "id": "fig21",
+    "label": "Figure 21",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig21.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig21.png",
+    "page": 24,
+    "caption": "Figure 21: Whole-body control in simulation. Each row shows five frames from one Isaac Lab rollout. The robot (A) follows a reference motion into a deep forward bend, (B) grasps and lifts a cup, and (C) descends a staircase. (D) shows two examples of scene interaction. The robot sits on a chair (top",
+    "bbox": [
+      56.36,
+      201.38,
+      538.93,
+      581.09
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.2392,
+      0.9054,
+      0.6902
+    ],
+    "dpi": 210,
+    "area_frac": 0.366,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p24.png"
+  },
+  {
+    "id": "fig22",
+    "label": "Figure 22",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig22.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig22.png",
+    "page": 26,
+    "caption": "Figure 22: Flow-matching policy. Given camera images, a language instruction, and proprioception, the transformer predicts flow velocities that jointly refine a noisy action chunk and future video latents. A crosshair in the head-camera image marks the visual target when one is specified. The SuperS",
+    "bbox": [
+      57.76,
+      81.14,
+      537.55,
+      313.43
+    ],
+    "bbox_norm": [
+      0.097,
+      0.0964,
+      0.903,
+      0.3723
+    ],
+    "dpi": 210,
+    "area_frac": 0.222,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p26.png"
+  },
+  {
+    "id": "fig23",
+    "label": "Figure 23",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig23.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig23.png",
+    "page": 27,
+    "caption": "Figure 23: Autoregressive policy. Given context and multimodal inputs, a shared head predicts one text token (purple) or a group of action tokens (green) in parallel. Each prediction is appended to the input context for",
+    "bbox": [
+      0.0,
+      507.23,
+      537.2,
+      640.56
+    ],
+    "bbox_norm": [
+      0.0,
+      0.6025,
+      0.9024,
+      0.7609
+    ],
+    "dpi": 210,
+    "area_frac": 0.143,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p27.png"
+  },
+  {
+    "id": "fig24",
+    "label": "Figure 24",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig24.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig24.png",
+    "page": 29,
+    "caption": "Figure 24: Following language instructions. Each sequence progresses from faint to opaque. The instructions specify the order of movements, the direction of travel, or the posture to maintain while walking. We adjust the spacing between simulated poses for clarity.",
+    "bbox": [
+      56.36,
+      79.04,
+      538.9,
+      285.88
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0939,
+      0.9053,
+      0.3396
+    ],
+    "dpi": 210,
+    "area_frac": 0.199,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p29.png"
+  },
+  {
+    "id": "fig25",
+    "label": "Figure 25",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig25.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig25.png",
+    "page": 29,
+    "caption": "Figure 25: Language and joystick control. Each label pairs a steering command (green) with a language instruction (white), both abbreviated. Arrows trace the smoothed horizontal path of the pelvis in each simulation. Orange dots mark changes in the language instruction.",
+    "bbox": [
+      56.36,
+      323.7,
+      538.9,
+      530.89
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.3845,
+      0.9053,
+      0.6306
+    ],
+    "dpi": 210,
+    "area_frac": 0.199,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p29.png"
+  },
+  {
+    "id": "fig26",
+    "label": "Figure 26",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig26.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig26.png",
+    "page": 30,
+    "caption": "Figure 26: Joystick interactive control. (A) The robot walks backward, sidesteps to the left, and turns while walking forward. The green line traces its path. (B) The green insets show the requested keyframes for carrying, raising an arm, and crouching. The three poses below each inset show the tran",
+    "bbox": [
+      56.36,
+      79.04,
+      538.92,
+      284.31
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0939,
+      0.9053,
+      0.3377
+    ],
+    "dpi": 210,
+    "area_frac": 0.198,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p30.png"
+  },
+  {
+    "id": "fig27",
+    "label": "Figure 27",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig27.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig27.png",
+    "page": 31,
+    "caption": "Figure 27: Visual targets in real-world head-camera views. The crosshair tracks the object to grasp or the placement location (top), the drawer handle (middle), and a navigation goal on the floor in front of the glass doors (bottom right). Each marked target appears at two points in time. For terrai",
+    "bbox": [
+      56.36,
+      79.04,
+      538.91,
+      355.72
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0939,
+      0.9053,
+      0.4225
+    ],
+    "dpi": 210,
+    "area_frac": 0.266,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p31.png"
+  },
+  {
+    "id": "fig28",
+    "label": "Figure 28",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig28.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig28.png",
+    "page": 32,
+    "caption": "Figure 28: Motion retokenization. (A) We fit the target motion tokens to match the source controller’s torque commands and responses to disturbances. (B) In a simulated replay, the curves trace the pelvis until the command to close the gripper. After fitting, the two poses nearly coincide.",
+    "bbox": [
+      56.36,
+      371.03,
+      538.93,
+      567.91
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.4407,
+      0.9053,
+      0.6746
+    ],
+    "dpi": 210,
+    "area_frac": 0.19,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p32.png"
+  },
+  {
+    "id": "fig29",
+    "label": "Figure 29",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig29.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig29.png",
+    "page": 33,
+    "caption": "Figure 29: RL post-training. We update the policy by comparing terminal rewards across rollouts with the same initial state and goal.",
+    "bbox": [
+      0.0,
+      513.72,
+      595.28,
+      640.27
+    ],
+    "bbox_norm": [
+      0.0,
+      0.6102,
+      1.0,
+      0.7605
+    ],
+    "dpi": 210,
+    "area_frac": 0.15,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p33.png"
+  },
+  {
+    "id": "fig30",
+    "label": "Figure 30",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig30.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig30.png",
+    "page": 34,
+    "caption": "Figure 30: Examples of task environments. Each panel illustrates a group of rollouts from the same initial state. The solid robot shows one way to complete the task, and blue silhouettes show alternative steps, paths, or reaches. We randomize terrain geometry, lighting, materials, and object layouts",
+    "bbox": [
+      56.36,
+      218.11,
+      538.93,
+      476.07
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.2591,
+      0.9054,
+      0.5655
+    ],
+    "dpi": 210,
+    "area_frac": 0.248,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p34.png"
+  },
+  {
+    "id": "fig31",
+    "label": "Figure 31",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig31.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig31.png",
+    "page": 35,
+    "caption": "Figure 31: Training success conditions. The Isaac Lab views show (A) completion of a stair ascent or descent, (B) arrival with mean planar speed at most 0.05 m/s, (C) a sustained lift of at least 5 cm, and (D) a stable",
+    "bbox": [
+      56.36,
+      79.01,
+      538.98,
+      203.35
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0938,
+      0.9054,
+      0.2415
+    ],
+    "dpi": 210,
+    "area_frac": 0.12,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p35.png"
+  },
+  {
+    "id": "fig32",
+    "label": "Figure 32",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig32.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig32.png",
+    "page": 37,
+    "caption": "Figure 32: Closed-loop skill orchestration. System 2 integrates the task instruction, spatial memory, task history, and current observations to select the next skill and ground its target. Sensor feedback from physical execution updates the observations and task history, informing subsequent decisio",
+    "bbox": [
+      29.52,
+      76.91,
+      546.92,
+      285.52
+    ],
+    "bbox_norm": [
+      0.0496,
+      0.0914,
+      0.9188,
+      0.3391
+    ],
+    "dpi": 210,
+    "area_frac": 0.215,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p37.png"
+  },
+  {
+    "id": "fig33",
+    "label": "Figure 33",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig33.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig33.png",
+    "page": 38,
+    "caption": "Figure 33: Success rates before and after GRPO. The stair rows show completion rates. Table 5 reports the stricter stair evaluation. For each policy, we schedule approximately 8k rollouts for Stair, 12k for Special stairs, and 2k each for Navigation, Pick, and Place.",
+    "bbox": [
+      56.36,
+      540.83,
+      538.91,
+      677.2
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.6424,
+      0.9053,
+      0.8044
+    ],
+    "dpi": 210,
+    "area_frac": 0.131,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p38.png"
+  },
+  {
+    "id": "fig34",
+    "label": "Figure 34",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig34.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig34.png",
+    "page": 40,
+    "caption": "Figure 34: Before and after GRPO. Each pair compares the pretrained policy with an intermediate policy from the same GRPO run. In (A), (B), and (D), orange circles mark contact points and green bars show clearance. The circles in (E) highlight the apple. The crosshairs in (F) mark the placement targ",
+    "bbox": [
+      56.36,
+      79.04,
+      538.93,
+      399.18
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0939,
+      0.9054,
+      0.4742
+    ],
+    "dpi": 210,
+    "area_frac": 0.308,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p40.png"
+  },
+  {
+    "id": "fig35",
+    "label": "Figure 35",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig35.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig35.png",
+    "page": 41,
+    "caption": "Figure 35: Real-world generalization of a single perceptive policy. SuperSONIC performs (A) object pickup, placement, and interaction with doors, cabinets, and drawers; (B) navigation among furniture and obstacles in indoor and outdoor spaces; and (C) traversal of stairs, steps, and raised platforms",
+    "bbox": [
+      56.36,
+      351.69,
+      538.92,
+      596.87
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.4177,
+      0.9053,
+      0.709
+    ],
+    "dpi": 210,
+    "area_frac": 0.236,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p41.png"
+  },
+  {
+    "id": "fig36",
+    "label": "Figure 36",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig36.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig36.png",
+    "page": 42,
+    "caption": "Figure 36: Real-world manipulation episodes. The robot picks up, carries, and places a bottle and a toy (top), and opens a drawer and a room door (bottom). Frames progress from left to right within each example,",
+    "bbox": [
+      56.36,
+      160.13,
+      538.92,
+      262.48
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.1902,
+      0.9053,
+      0.3118
+    ],
+    "dpi": 210,
+    "area_frac": 0.099,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p42.png"
+  },
+  {
+    "id": "fig37",
+    "label": "Figure 37",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig37.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig37.png",
+    "page": 43,
+    "caption": "Figure 37: Real-world terrain traversal episodes. The robot ascends and descends stairs (top left and bottom) and steps onto a raised platform (top right), spanning indoor and outdoor settings. Frames progress from left to right within each example.",
+    "bbox": [
+      56.36,
+      79.04,
+      538.92,
+      181.39
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0939,
+      0.9053,
+      0.2155
+    ],
+    "dpi": 210,
+    "area_frac": 0.099,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p43.png"
+  },
+  {
+    "id": "fig38",
+    "label": "Figure 38",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig38.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig38.png",
+    "page": 43,
+    "caption": "Figure 38: Real-world navigation episodes. The robot moves past a caution sign and a pole (top), and navigates among lounge chairs and around a woven pod (bottom). Frames progress from left to right within each example, showing navigation through varied obstacle layouts in indoor and outdoor spaces.",
+    "bbox": [
+      56.36,
+      564.23,
+      538.92,
+      666.58
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.6702,
+      0.9053,
+      0.7918
+    ],
+    "dpi": 210,
+    "area_frac": 0.099,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p43.png"
+  },
+  {
+    "id": "fig39",
+    "label": "Figure 39",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig39.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig39.png",
+    "page": 45,
+    "caption": "Figure 39: Long-Horizon Autonomy Illustration. (A) An API-based agent (GPT-6 Astra) plans with a scene map: at each numbered point on the robot’s route, it selects a skill and a target point in the head-camera view. (B) A GUI-based agent (Skydive) operates our interface: it (1) states its plan, (2) ",
+    "bbox": [
+      58.04,
+      79.44,
+      537.24,
+      511.09
+    ],
+    "bbox_norm": [
+      0.0975,
+      0.0944,
+      0.9025,
+      0.6071
+    ],
+    "dpi": 210,
+    "area_frac": 0.413,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p45.png"
+  },
+  {
+    "id": "fig40",
+    "label": "Figure 40",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig40.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig40.png",
+    "page": 57,
+    "caption": "Figure 40: QC rubric. The aspects checked in atomic episodes, grouped into grasping, visibility, and motion quality. Not all criteria apply to every task.",
+    "bbox": [
+      119.98,
+      235.34,
+      475.3,
+      590.86
+    ],
+    "bbox_norm": [
+      0.2016,
+      0.2795,
+      0.7985,
+      0.7018
+    ],
+    "dpi": 210,
+    "area_frac": 0.252,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p57.png"
+  },
+  {
+    "id": "fig41",
+    "label": "Figure 41",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig41.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig41.png",
+    "page": 58,
+    "caption": "Figure 41: Prompt template for quality control. Placeholders in square brackets are filled in per episode. The model returns a structured report, and the final score is computed from it by code.",
+    "bbox": [
+      56.76,
+      516.76,
+      538.51,
+      716.81
+    ],
+    "bbox_norm": [
+      0.0954,
+      0.6138,
+      0.9046,
+      0.8514
+    ],
+    "dpi": 210,
+    "area_frac": 0.192,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p58.png"
+  },
+  {
+    "id": "fig42",
+    "label": "Figure 42",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig42.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig42.png",
+    "page": 63,
+    "caption": "Figure 42: Hand pose before gripper closure. (A, B) We reconstruct the reach and the right gripper pose from a G1 recording. (C, D) We replay the same commands from the same measured state with nominal and fitted dynamics. The translucent gripper shows the measured pose. The solid gripper shows the ",
+    "bbox": [
+      48.92,
+      424.13,
+      537.13,
+      578.27
+    ],
+    "bbox_norm": [
+      0.0822,
+      0.5038,
+      0.9023,
+      0.6869
+    ],
+    "dpi": 210,
+    "area_frac": 0.15,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p63.png"
+  },
+  {
+    "id": "fig43",
+    "label": "Figure 43",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig43.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig43.png",
+    "page": 65,
+    "caption": "Figure 43: One hundred objects from the pickup dataset. This selection from the 821 training objects includes clocks, radios, sports equipment, bags, toy vehicles, stuffed animals and figurines. We group models by appearance and rescale each one independently to show the shape of its graspable surfa",
+    "bbox": [
+      56.36,
+      156.75,
+      538.93,
+      639.3
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.1862,
+      0.9053,
+      0.7594
+    ],
+    "dpi": 210,
+    "area_frac": 0.465,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p65.png"
+  },
+  {
+    "id": "fig44",
+    "label": "Figure 44",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig44.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig44.png",
+    "page": 67,
+    "caption": "Figure 44: Turning and reaching to the side for a floor pickup. (A) Poses reconstructed from the recorded joint angles. (B) Simulated poses after applying edit E5. We align each pair of poses at the midpoint between the ankles. (C) The translucent arm shows the recorded pose just before closure. The",
+    "bbox": [
+      59.92,
+      80.48,
+      537.36,
+      323.4
+    ],
+    "bbox_norm": [
+      0.1007,
+      0.0956,
+      0.9027,
+      0.3841
+    ],
+    "dpi": 210,
+    "area_frac": 0.231,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p67.png"
+  },
+  {
+    "id": "fig45",
+    "label": "Figure 45",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig45.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig45.png",
+    "page": 68,
+    "caption": "Figure 45: Searching for a tabletop placement with a fixed reach. Each row shows one search. We reconstruct the starting placement (A), the lowest-scoring proposal in the first generation (B), and the first feasible placement (C) from the logged offsets, holding the hand at the same pose before clos",
+    "bbox": [
+      56.36,
+      339.09,
+      538.92,
+      634.56
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.4028,
+      0.9053,
+      0.7537
+    ],
+    "dpi": 210,
+    "area_frac": 0.285,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p68.png"
+  },
+  {
+    "id": "fig46",
+    "label": "Figure 46",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig46.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig46.png",
+    "page": 72,
+    "caption": "Figure 46: Synchronized head and right wrist views. The robot picks up a ball from a chair, a box of crayons from a table, and a bag from a shelf. Each pair of views shows the same instant during the approach (A, B) or after lift-off (C, D).",
+    "bbox": [
+      56.36,
+      221.27,
+      538.87,
+      500.89
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.2628,
+      0.9052,
+      0.595
+    ],
+    "dpi": 210,
+    "area_frac": 0.269,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p72.png"
+  },
+  {
+    "id": "fig47",
+    "label": "Figure 47",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig47.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig47.png",
+    "page": 73,
+    "caption": "Figure 47: Egocentric views of simulated pickups. The left three columns show pickups from the floor and the right three show pickups from raised surfaces. From top to bottom, the four pairs of rows show Gaussian splatting reconstructions, randomized scenes, furnished SAGE rooms and offices. Each im",
+    "bbox": [
+      14.69,
+      193.11,
+      551.89,
+      707.93
+    ],
+    "bbox_norm": [
+      0.0247,
+      0.2294,
+      0.9271,
+      0.8409
+    ],
+    "dpi": 210,
+    "area_frac": 0.552,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p73.png"
+  },
+  {
+    "id": "fig48",
+    "label": "Figure 48",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig48.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig48.png",
+    "page": 76,
+    "caption": "Figure 48: Fitting the front edge of a high platform. (A, B) The edge must clear the advancing foot and shank. (C, D) At the same landing pose, the heel overhangs the original edge and rests on the extended platform. We",
+    "bbox": [
+      56.36,
+      92.05,
+      538.92,
+      218.69
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.1093,
+      0.9053,
+      0.2598
+    ],
+    "dpi": 210,
+    "area_frac": 0.122,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p76.png"
+  },
+  {
+    "id": "fig49",
+    "label": "Figure 49",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig49.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig49.png",
+    "page": 79,
+    "caption": "Figure 49: Recovery from a lateral push on a long flight of stairs. The robot ascends from left to right as a lateral force acts on its pelvis for 1.20 s (orange arrow). The three opaque poses mark force onset, maximum deviation and the final frame shown. The lateral displacement of the pelvis from ",
+    "bbox": [
+      56.36,
+      79.04,
+      538.91,
+      305.54
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0939,
+      0.9053,
+      0.3629
+    ],
+    "dpi": 210,
+    "area_frac": 0.218,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p79.png"
+  },
+  {
+    "id": "fig50",
+    "label": "Figure 50",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig50.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig50.png",
+    "page": 80,
+    "caption": "Figure 50: Replaying one descent on three staircases. Each column shows the same instant in the recorded motion. The narrow flight with a right railing (A), the open left side beside a wall (B), and the contrasting tread edges on a wider flight (C) give different views of the boundaries at the same phase of the stride.",
+    "bbox": [
+      55.91,
+      79.03,
+      538.77,
+      345.28
+    ],
+    "bbox_norm": [
+      0.0939,
+      0.0939,
+      0.9051,
+      0.4101
+    ],
+    "dpi": 210,
+    "area_frac": 0.257,
+    "strategy": "manual",
+    "low_confidence": false,
+    "curated": false,
+    "override": true,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p80.png",
+    "duplicate_pages": [
+      80
+    ]
+  },
+  {
+    "id": "fig51",
+    "label": "Figure 51",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig51.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig51.png",
+    "page": 81,
+    "caption": "Figure 51: Terrain boundaries in the head camera. Each row follows one traversal from left to right. The first treads come into view on a straight descent (A), and a tiled landing fills the view on curved stairs (B). The swinging leg briefly obscures the platform edge during ascent (C). On descent, ",
+    "bbox": [
+      56.36,
+      93.04,
+      538.91,
+      431.41
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.1105,
+      0.9053,
+      0.5124
+    ],
+    "dpi": 210,
+    "area_frac": 0.326,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p81.png"
+  },
+  {
+    "id": "fig52",
+    "label": "Figure 52",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig52.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig52.png",
+    "page": 82,
+    "caption": "Figure 52: Egocentric views of terrain traversal. The first six rows show ordinary traversal, push recovery and midway resets in successive pairs, with ascent above descent in each pair. The first three columns show straight, wide and curved flights. The last three show their extended counterparts. ",
+    "bbox": [
+      56.36,
+      158.63,
+      540.01,
+      614.61
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.1884,
+      0.9072,
+      0.73
+    ],
+    "dpi": 210,
+    "area_frac": 0.44,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p82.png"
+  },
+  {
+    "id": "fig53",
+    "label": "Figure 53",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig53.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig53.png",
+    "page": 83,
+    "caption": "Figure 53: The navigation data pipeline. The panels show the stages of navigation data generation. (1) Scene preparation, in three bands from one camera: the collision mesh (top), the navigation map of the scene before obstacle placement (middle; green: walkable cells, dark gray: obstacles) and the ",
+    "bbox": [
+      56.36,
+      69.01,
+      595.28,
+      456.1
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.082,
+      1.0,
+      0.5418
+    ],
+    "dpi": 210,
+    "area_frac": 0.416,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p83.png"
+  },
+  {
+    "id": "fig54",
+    "label": "Figure 54",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig54.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig54.png",
+    "page": 85,
+    "caption": "Figure 54: Visual diversity in navigation. These 36 views show scenes of all 11 scene families. Four views show rooms built for the short scenarios. The first four rows show mesh scenes rendered with Isaac Sim, and the last two rows show Gaussian splatting scenes.",
+    "bbox": [
+      56.36,
+      79.04,
+      538.92,
+      446.76
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0939,
+      0.9053,
+      0.5307
+    ],
+    "dpi": 210,
+    "area_frac": 0.354,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p85.png"
+  },
+  {
+    "id": "fig55",
+    "label": "Figure 55",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig55.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig55.png",
+    "page": 86,
+    "caption": "Figure 55: Scene families. Five of the scene families of Table 22 : (A) NVIDIA-NuRec, (B) SuperSONIC- Synthetic-Indoor, (C) SAGE, (D) Snowglobe City, and (E) SuperSONIC-Synthetic-Outdoor. Each row shows one scene three times from the same camera: the collision mesh, the navigation map drawn on the c",
+    "bbox": [
+      56.36,
+      79.04,
+      538.92,
+      541.06
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0939,
+      0.9053,
+      0.6427
+    ],
+    "dpi": 210,
+    "area_frac": 0.445,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p86.png"
+  },
+  {
+    "id": "fig56",
+    "label": "Figure 56",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig56.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig56.png",
+    "page": 87,
+    "caption": "Figure 56: Obstacles, handheld objects and pedestrians in the navigation data. (A) A sample of the obstacles, from floor clutter that the robot walks around to tall structures that it passes under, and a sample of the objects that the robot carries in its hand. The scale bars show 1 m for the obstac",
+    "bbox": [
+      56.36,
+      80.05,
+      538.92,
+      451.51
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0951,
+      0.9053,
+      0.5363
+    ],
+    "dpi": 210,
+    "area_frac": 0.358,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p87.png"
+  },
+  {
+    "id": "fig57",
+    "label": "Figure 57",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig57.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig57.png",
+    "page": 87,
+    "caption": "Figure 57: Appearances of the placed objects. Eight objects, each in its six appearances (rows): the original and five finishes.",
+    "bbox": [
+      56.36,
+      518.51,
+      538.91,
+      727.97
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.6159,
+      0.9053,
+      0.8647
+    ],
+    "dpi": 210,
+    "area_frac": 0.202,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p87.png"
+  },
+  {
+    "id": "fig58",
+    "label": "Figure 58",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig58.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig58.png",
+    "page": 88,
+    "caption": "Figure 58: Pedestrian encounters. Here we show different scenarios in which the robot navigates while keeping a safe distance from the pedestrians. Each row shows five frames in time order from left to right. The purple dashes are the routes planned without pedestrian avoidance. The green and orange",
+    "bbox": [
+      56.36,
+      112.12,
+      539.11,
+      672.17
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.1332,
+      0.9056,
+      0.7984
+    ],
+    "dpi": 210,
+    "area_frac": 0.539,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p88.png"
+  },
+  {
+    "id": "fig59",
+    "label": "Figure 59",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig59.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig59.png",
+    "page": 89,
+    "caption": "Figure 59: Short scenarios with a door, a ramp and a crouch. (A) Walks through doorways with openings of 0.81 m, 0.74 m and 0.90 m. In the first view the near wall is drawn transparent. (B) Walks on ramps: an ascent of 7.1 ∘ , a descent of 10.8 ∘ and an ascent of 15 ∘ . (C) Crouches under low obstac",
+    "bbox": [
+      48.78,
+      79.04,
+      538.92,
+      288.65
+    ],
+    "bbox_norm": [
+      0.082,
+      0.0939,
+      0.9053,
+      0.3429
+    ],
+    "dpi": 210,
+    "area_frac": 0.205,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p89.png"
+  },
+  {
+    "id": "fig60",
+    "label": "Figure 60",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig60.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig60.png",
+    "page": 90,
+    "caption": "Figure 60: The scene-aware whole-body navigation algorithm. The five steps in one simulated walk through a rehearsal room. (A) Initial A* route planning. (B) Scene-aware waypoint optimization. (C) Whole-body motion generation. Here we show the inputs of Kimodo and the applied diffusion guidance. (D)",
+    "bbox": [
+      56.36,
+      79.04,
+      538.92,
+      527.06
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0939,
+      0.9053,
+      0.626
+    ],
+    "dpi": 210,
+    "area_frac": 0.431,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p90.png"
+  },
+  {
+    "id": "fig61",
+    "label": "Figure 61",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig61.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig61.png",
+    "page": 93,
+    "caption": "Figure 61: Active neck control. In A to F, we show the difference in the head-camera image between the static neck (C, E) and the active neck (D, F) in two scenes (A, B). The rings mark the objects of interest (OOIs) of the neck motion: the path, the goal, obstacles and pedestrians. In G and H, we s",
+    "bbox": [
+      56.36,
+      79.04,
+      538.92,
+      576.54
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0939,
+      0.9053,
+      0.6848
+    ],
+    "dpi": 210,
+    "area_frac": 0.479,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p93.png"
+  },
+  {
+    "id": "fig62",
+    "label": "Figure 62",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig62.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig62.png",
+    "page": 96,
+    "caption": "Figure 62: Selection of the locomotion subsets. (A) Clips of the full BONES dataset, the navigation subset and the strict navigation subset, to scale, with the groups that each selection removes (grey). The navigation subset keeps the clips whose label is locomotion, a turn in place, idle or a crouc",
+    "bbox": [
+      56.36,
+      79.04,
+      538.92,
+      288.04
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0939,
+      0.9053,
+      0.3421
+    ],
+    "dpi": 210,
+    "area_frac": 0.201,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p96.png"
+  },
+  {
+    "id": "fig63",
+    "label": "Figure 63",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig63.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig63.png",
+    "page": 110,
+    "caption": "Figure 63: Training failures. Staged Isaac Lab scenes illustrate balance and time limits (A–C), locomotion failures (D–I), and placement errors (J,K). The last two views distinguish horizontal offset from a drop below the target height. The tabletop illustrations use a rescaled box from Crayons w/ b",
+    "bbox": [
+      56.36,
+      120.96,
+      539.11,
+      663.04
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.1437,
+      0.9056,
+      0.7876
+    ],
+    "dpi": 210,
+    "area_frac": 0.522,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p110.png"
+  },
+  {
+    "id": "fig64",
+    "label": "Figure 64",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig64.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig64.png",
+    "page": 111,
+    "caption": "Figure 64: Stair foot placement. The staged Isaac Lab views show support and slip (A–C), repeated stepping and ascent failures (D–F), and descent failures (G–K). Translucent blue shows an earlier pose. Read (H–K) from left to right. The dots in (H) identify the same two feet across frames. In (J), t",
+    "bbox": [
+      101.9,
+      100.43,
+      493.5,
+      683.59
+    ],
+    "bbox_norm": [
+      0.1712,
+      0.1193,
+      0.829,
+      0.812
+    ],
+    "dpi": 210,
+    "area_frac": 0.456,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p111.png"
+  },
+  {
+    "id": "fig65",
+    "label": "Figure 65",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig65.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig65.png",
+    "page": 113,
+    "caption": "Figure 65: Data flow during autonomous policy deployment.",
+    "bbox": [
+      23.25,
+      337.3,
+      539.1,
+      567.96
+    ],
+    "bbox_norm": [
+      0.039,
+      0.4006,
+      0.9056,
+      0.6746
+    ],
+    "dpi": 210,
+    "area_frac": 0.237,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p113.png"
+  },
+  {
+    "id": "fig66",
+    "label": "Figure 66",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig66.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig66.png",
+    "page": 114,
+    "caption": "Figure 66: WBC processes and communication. Input, motion, and control form an event-driven chain; other processes run on timers.",
+    "bbox": [
+      62.73,
+      252.85,
+      532.55,
+      515.63
+    ],
+    "bbox_norm": [
+      0.1054,
+      0.3003,
+      0.8946,
+      0.6125
+    ],
+    "dpi": 210,
+    "area_frac": 0.246,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p114.png"
+  },
+  {
+    "id": "fig67",
+    "label": "Figure 67",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig67.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig67.png",
+    "page": 115,
+    "caption": "Figure 67: The i2RT YAM Linear 4310 gripper with its blue 3D-printed fingers.",
+    "bbox": [
+      188.12,
+      361.76,
+      407.17,
+      649.83
+    ],
+    "bbox_norm": [
+      0.316,
+      0.4297,
+      0.684,
+      0.7719
+    ],
+    "dpi": 210,
+    "area_frac": 0.126,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p115.png"
+  },
+  {
+    "id": "fig68",
+    "label": "Figure 68",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig68.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig68.png",
+    "page": 116,
+    "caption": "Figure 68: The G1 neck assembly with the 3D-printed head removed (left) and installed (right).",
+    "bbox": [
+      79.61,
+      117.91,
+      515.63,
+      352.45
+    ],
+    "bbox_norm": [
+      0.1337,
+      0.14,
+      0.8662,
+      0.4186
+    ],
+    "dpi": 210,
+    "area_frac": 0.204,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p116.png"
+  },
+  {
+    "id": "fig69",
+    "label": "Figure 69",
+    "kind": "figure",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/fig69.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/fig69.png",
+    "page": 123,
+    "caption": "Figure 69: The two real-world evaluation rooms. (A) Nav-R1: a photograph and a top view with the seven targets, the start poses with their headings, the 80 cm passages, and the chair that is added in one test (dashed). (B) Nav-R2: the views from the three start poses, each with its six targets, and ",
+    "bbox": [
+      49.5,
+      332.05,
+      538.92,
+      681.72
+    ],
+    "bbox_norm": [
+      0.0831,
+      0.3944,
+      0.9053,
+      0.8097
+    ],
+    "dpi": 210,
+    "area_frac": 0.341,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p123.png"
+  },
+  {
+    "id": "tab01",
+    "label": "Table 1",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab01.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab01.png",
+    "page": 23,
+    "caption": "Table 1: Intention inputs and object tracking during controller training. At the start of each episode, we select which inputs to provide to the intention encoder. The reference still drives the grippers in all four manipulation tasks, even when we omit the gripper command from the encoder input.",
+    "bbox": [
+      56.06,
+      59.61,
+      539.16,
+      262.32
+    ],
+    "bbox_norm": [
+      0.0942,
+      0.0708,
+      0.9057,
+      0.3116
+    ],
+    "dpi": 210,
+    "area_frac": 0.195,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p23.png"
+  },
+  {
+    "id": "tab02",
+    "label": "Table 2",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab02.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab02.png",
+    "page": 37,
+    "caption": "Table 2: Motion tracking on held-out datasets. We average the root-relative mean per-joint position error (MPJPE-L) over all frames of successful rollouts in local mode.",
+    "bbox": [
+      125.3,
+      578.87,
+      469.98,
+      629.56
+    ],
+    "bbox_norm": [
+      0.2105,
+      0.6876,
+      0.7895,
+      0.7478
+    ],
+    "dpi": 210,
+    "area_frac": 0.035,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p37.png"
+  },
+  {
+    "id": "tab03",
+    "label": "Table 3",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab03.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab03.png",
+    "page": 38,
+    "caption": "Table 3: Success rates (%) on training clips with a single controller. Local mode omits the global link trajectory. The last column withholds end-effector (EEF) trajectories on the four manipulation tasks. We evaluate these tasks without observation noise and with reduced randomization of physical p",
+    "bbox": [
+      111.47,
+      79.44,
+      483.81,
+      177.45
+    ],
+    "bbox_norm": [
+      0.1873,
+      0.0944,
+      0.8127,
+      0.2108
+    ],
+    "dpi": 210,
+    "area_frac": 0.073,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p38.png"
+  },
+  {
+    "id": "tab04",
+    "label": "Table 4",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab04.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab04.png",
+    "page": 39,
+    "caption": "Table 4: Simulated navigation. The routes span 109 underlying scenes, 78 of which are also used for GRPO post-training. Major collisions count runs ending in a collision or fall. Minor collisions count individual contact events. A hesitation is a pause of at least 1 s outside the goal region.",
+    "bbox": [
+      122.77,
+      257.61,
+      472.51,
+      376.91
+    ],
+    "bbox_norm": [
+      0.2062,
+      0.306,
+      0.7938,
+      0.4477
+    ],
+    "dpi": 210,
+    "area_frac": 0.083,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p39.png"
+  },
+  {
+    "id": "tab05",
+    "label": "Table 5",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab05.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab05.png",
+    "page": 39,
+    "caption": "Table 5: Stair traversal under stricter criteria. We also count unstable landings on descent, sustained heading errors, and unintended contact with walls or handrails as failures.",
+    "bbox": [
+      56.36,
+      540.62,
+      538.91,
+      696.49
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.6422,
+      0.9053,
+      0.8273
+    ],
+    "dpi": 210,
+    "area_frac": 0.15,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p39.png"
+  },
+  {
+    "id": "tab06",
+    "label": "Table 6",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab06.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab06.png",
+    "page": 41,
+    "caption": "Table 6: Joystick interactive control in simulation. The self-collision rate is the share of side steps in which the lower legs or feet collide with each other. Get-up gives the number of successful trials from the same lying starts, with the median time to stand. The two times in Figure 26 each des",
+    "bbox": [
+      56.36,
+      59.61,
+      538.91,
+      210.01
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0708,
+      0.9053,
+      0.2495
+    ],
+    "dpi": 210,
+    "area_frac": 0.145,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p41.png"
+  },
+  {
+    "id": "tab07",
+    "label": "Table 7",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab07.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab07.png",
+    "page": 42,
+    "caption": "Table 7: Real-world manipulation. Each pickup and placement task is evaluated over 100 trials with 100 distinct objects. Opening is evaluated over 105 trials spanning five doors, five cabinets, and five drawers. Success denotes task completion on the initial attempt or within two autonomous retries,",
+    "bbox": [
+      56.36,
+      451.23,
+      538.92,
+      539.28
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.536,
+      0.9053,
+      0.6406
+    ],
+    "dpi": 210,
+    "area_frac": 0.085,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p42.png"
+  },
+  {
+    "id": "tab08",
+    "label": "Table 8",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab08.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab08.png",
+    "page": 43,
+    "caption": "Table 8: Controlled real-world stair traversal. Each of five stair-width configurations is evaluated with 10 ascents and 10 descents. Success requires completing the entire four-step traversal. No retries are included.",
+    "bbox": [
+      173.62,
+      227.0,
+      421.66,
+      298.14
+    ],
+    "bbox_norm": [
+      0.2917,
+      0.2696,
+      0.7083,
+      0.3541
+    ],
+    "dpi": 210,
+    "area_frac": 0.035,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p43.png"
+  },
+  {
+    "id": "tab09",
+    "label": "Table 9",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab09.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab09.png",
+    "page": 43,
+    "caption": "Table 9: Real-world stair traversal in the wild. Ascent and descent results across real-world staircases with varying flight lengths. Success requires completing the entire flight in a single attempt; rates are measured per traversal, not per step.",
+    "bbox": [
+      166.76,
+      403.58,
+      428.52,
+      474.71
+    ],
+    "bbox_norm": [
+      0.2801,
+      0.4794,
+      0.7199,
+      0.5639
+    ],
+    "dpi": 210,
+    "area_frac": 0.037,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p43.png"
+  },
+  {
+    "id": "tab10",
+    "label": "Table 10",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab10.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab10.png",
+    "page": 44,
+    "caption": "Table 10: Real-world navigation. A major collision disrupts balance, changes the robot’s path, damages a prop, or causes a fall. Minor collisions are light contacts that do not alter the path. A hesitation is a pause or back-and-forth motion without progress toward the target.",
+    "bbox": [
+      153.35,
+      117.29,
+      441.93,
+      193.71
+    ],
+    "bbox_norm": [
+      0.2576,
+      0.1393,
+      0.7424,
+      0.2301
+    ],
+    "dpi": 210,
+    "area_frac": 0.044,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p44.png"
+  },
+  {
+    "id": "tab11",
+    "label": "Table 11",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab11.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab11.png",
+    "page": 61,
+    "caption": "Table 11: Autonomous tabletop pickup on a reduced set of 30 objects. The perceptive policy learns from the target encoder’s tokens either directly or after retokenization.",
+    "bbox": [
+      187.2,
+      208.25,
+      408.08,
+      285.35
+    ],
+    "bbox_norm": [
+      0.3145,
+      0.2474,
+      0.6855,
+      0.3389
+    ],
+    "dpi": 210,
+    "area_frac": 0.034,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p61.png"
+  },
+  {
+    "id": "tab12",
+    "label": "Table 12",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab12.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab12.png",
+    "page": 61,
+    "caption": "Table 12: Synthetic training episodes by task.",
+    "bbox": [
+      56.36,
+      398.31,
+      538.91,
+      480.41
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.4731,
+      0.9053,
+      0.5706
+    ],
+    "dpi": 210,
+    "area_frac": 0.079,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p61.png"
+  },
+  {
+    "id": "tab13",
+    "label": "Table 13",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab13.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab13.png",
+    "page": 64,
+    "caption": "Table 13: Joint parameter randomization for pickup. The gain multipliers scale the nominal gains in the simulator. Friction loss is in N m and added damping in N m s / rad . Each interval represents a uniform draw shared by the left and right joints in the same group.",
+    "bbox": [
+      55.97,
+      59.61,
+      539.08,
+      367.14
+    ],
+    "bbox_norm": [
+      0.094,
+      0.0708,
+      0.9056,
+      0.4361
+    ],
+    "dpi": 210,
+    "area_frac": 0.296,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p64.png"
+  },
+  {
+    "id": "tab14",
+    "label": "Table 14",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab14.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab14.png",
+    "page": 66,
+    "caption": "Table 14: Candidate edits to the pickup motion. We sample edits in proportion to their weights. Lead times are measured backward from closure and converted to frames at 50 Hz. Directions are measured from the forward axis of the reference frame.",
+    "bbox": [
+      55.97,
+      59.61,
+      540.58,
+      427.76
+    ],
+    "bbox_norm": [
+      0.094,
+      0.0708,
+      0.9081,
+      0.5081
+    ],
+    "dpi": 210,
+    "area_frac": 0.356,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p66.png"
+  },
+  {
+    "id": "tab15",
+    "label": "Table 15",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab15.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab15.png",
+    "page": 69,
+    "caption": "Table 15: Selection criteria for simulated pickups. Here 𝑡 𝑐 denotes the frame of the closure command and 𝑛 the number of frames in the motion reference. Intervals ending in a right parenthesis exclude the upper endpoint. Durations count samples at 50 Hz unless a physics substep is specified.",
+    "bbox": [
+      56.01,
+      59.61,
+      540.58,
+      493.77
+    ],
+    "bbox_norm": [
+      0.0941,
+      0.0708,
+      0.9081,
+      0.5865
+    ],
+    "dpi": 210,
+    "area_frac": 0.42,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p69.png"
+  },
+  {
+    "id": "tab16",
+    "label": "Table 16",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab16.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab16.png",
+    "page": 71,
+    "caption": "Table 16: Lighting and material gains by renderer. 𝑈 denotes a uniform distribution and LogU a uniform distribution in log space. Light intensities use each renderer’s units. The sampled parameters remain fixed throughout the episode.",
+    "bbox": [
+      55.8,
+      59.61,
+      539.35,
+      491.55
+    ],
+    "bbox_norm": [
+      0.0937,
+      0.0708,
+      0.906,
+      0.5839
+    ],
+    "dpi": 210,
+    "area_frac": 0.417,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p71.png"
+  },
+  {
+    "id": "tab17",
+    "label": "Table 17",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab17.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab17.png",
+    "page": 73,
+    "caption": "Table 17: Pickup episodes by support surface and scene family across 2,608 datasets. All percentages use the total of 1,531,465 pickup episodes as the denominator. The indented rows break down the room total. Frame counts combine floor and tabletop pickups.",
+    "bbox": [
+      56.36,
+      59.61,
+      538.92,
+      174.49
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0708,
+      0.9053,
+      0.2073
+    ],
+    "dpi": 210,
+    "area_frac": 0.111,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p73.png"
+  },
+  {
+    "id": "tab18",
+    "label": "Table 18",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab18.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab18.png",
+    "page": 74,
+    "caption": "Table 18: Distribution of the four motion reference edits in the training episodes. Table 14 gives the sampling weights before selection.",
+    "bbox": [
+      56.36,
+      59.61,
+      539.34,
+      224.09
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0708,
+      0.906,
+      0.2662
+    ],
+    "dpi": 210,
+    "area_frac": 0.159,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p74.png"
+  },
+  {
+    "id": "tab19",
+    "label": "Table 19",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab19.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab19.png",
+    "page": 77,
+    "caption": "Table 19: Dynamics randomization for terrain traversal. We sample the first four quantities uniformly at initialization and draw proprioceptive noise uniformly at each control step.",
+    "bbox": [
+      56.06,
+      59.61,
+      539.08,
+      327.63
+    ],
+    "bbox_norm": [
+      0.0942,
+      0.0708,
+      0.9056,
+      0.3892
+    ],
+    "dpi": 210,
+    "area_frac": 0.258,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p77.png"
+  },
+  {
+    "id": "tab20",
+    "label": "Table 20",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab20.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab20.png",
+    "page": 78,
+    "caption": "Table 20: Trajectory selection criteria for ordinary stair traversal. The step sequence and stance foot rotation criteria do not apply while the robot walks across the top landing before descent.",
+    "bbox": [
+      56.36,
+      59.61,
+      539.07,
+      288.04
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0708,
+      0.9056,
+      0.3421
+    ],
+    "dpi": 210,
+    "area_frac": 0.22,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p78.png"
+  },
+  {
+    "id": "tab21",
+    "label": "Table 21",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab21.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab21.png",
+    "page": 81,
+    "caption": "Table 21: Accepted clips by terrain and motion. Each stair motion is distributed evenly across the six combinations of three layouts and two flight lengths.",
+    "bbox": [
+      56.36,
+      562.86,
+      538.92,
+      650.92
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.6686,
+      0.9053,
+      0.7732
+    ],
+    "dpi": 210,
+    "area_frac": 0.085,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p81.png"
+  },
+  {
+    "id": "tab22",
+    "label": "Table 22",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab22.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab22.png",
+    "page": 84,
+    "caption": "Table 22: Scene families of the navigation dataset. The first 11 rows are the general scenes (2,812 scenes), which hold the long scenarios. The short-scenario scenes are built for one feature each. SuperSONIC-Synthetic- Outdoor, Snowglobe City and 7 of the short-scenario scenes are outdoor; all othe",
+    "bbox": [
+      56.36,
+      59.61,
+      538.91,
+      265.17
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0708,
+      0.9053,
+      0.315
+    ],
+    "dpi": 210,
+    "area_frac": 0.198,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p84.png"
+  },
+  {
+    "id": "tab23",
+    "label": "Table 23",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab23.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab23.png",
+    "page": 92,
+    "caption": "Table 23: Outcomes for the 713,033 navigation routes that entered tracking. We count each unsuccessful route only at the first stage that excluded it.",
+    "bbox": [
+      185.19,
+      79.44,
+      410.09,
+      183.45
+    ],
+    "bbox_norm": [
+      0.3111,
+      0.0944,
+      0.6889,
+      0.2179
+    ],
+    "dpi": 210,
+    "area_frac": 0.047,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p92.png"
+  },
+  {
+    "id": "tab24",
+    "label": "Table 24",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab24.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab24.png",
+    "page": 94,
+    "caption": "Table 24: Composition of the navigation dataset by scenario (left) and by scene family (right).",
+    "bbox": [
+      56.36,
+      79.44,
+      538.91,
+      356.6
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0944,
+      0.9053,
+      0.4236
+    ],
+    "dpi": 210,
+    "area_frac": 0.267,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p94.png"
+  },
+  {
+    "id": "tab25",
+    "label": "Table 25",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab25.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab25.png",
+    "page": 96,
+    "caption": "Table 25: Datasets for joystick interactive control. For BONES and its two subsets, clips and hours are those of the source clips, before tracking; for the generated sets, they are the tracked episodes. * Used in the training of the SuperSONIC loco-manipulation policy: the strict navigation subset a",
+    "bbox": [
+      86.79,
+      444.64,
+      508.49,
+      532.69
+    ],
+    "bbox_norm": [
+      0.1458,
+      0.5281,
+      0.8542,
+      0.6327
+    ],
+    "dpi": 210,
+    "area_frac": 0.074,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p96.png"
+  },
+  {
+    "id": "tab26",
+    "label": "Table 26",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab26.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab26.png",
+    "page": 97,
+    "caption": "Table 26: Reference motions for whole-body controller training. We count augmented clips separately.",
+    "bbox": [
+      55.53,
+      59.61,
+      540.3,
+      740.01
+    ],
+    "bbox_norm": [
+      0.0933,
+      0.0708,
+      0.9076,
+      0.879
+    ],
+    "dpi": 210,
+    "area_frac": 0.658,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p97.png"
+  },
+  {
+    "id": "tab27",
+    "label": "Table 27",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab27.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab27.png",
+    "page": 99,
+    "caption": "Table 27: Whole-body controller architecture and hyperparameters.",
+    "bbox": [
+      56.36,
+      83.2,
+      538.91,
+      674.72
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0988,
+      0.9053,
+      0.8014
+    ],
+    "dpi": 210,
+    "area_frac": 0.57,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p99.png"
+  },
+  {
+    "id": "tab28",
+    "label": "Table 28",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab28.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab28.png",
+    "page": 100,
+    "caption": "Table 28: Training hyperparameters of the whole-body controller.",
+    "bbox": [
+      56.36,
+      59.61,
+      538.91,
+      475.46
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0708,
+      0.9053,
+      0.5648
+    ],
+    "dpi": 210,
+    "area_frac": 0.4,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p100.png"
+  },
+  {
+    "id": "tab29",
+    "label": "Table 29",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab29.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab29.png",
+    "page": 101,
+    "caption": "Table 29: Training tasks of the whole-body controller.",
+    "bbox": [
+      56.36,
+      375.82,
+      538.91,
+      487.56
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.4464,
+      0.9053,
+      0.5791
+    ],
+    "dpi": 210,
+    "area_frac": 0.108,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p101.png"
+  },
+  {
+    "id": "tab30",
+    "label": "Table 30",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab30.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab30.png",
+    "page": 101,
+    "caption": "Table 30: Termination conditions during training.",
+    "bbox": [
+      56.36,
+      379.59,
+      538.92,
+      541.36
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.4509,
+      0.9053,
+      0.643
+    ],
+    "dpi": 210,
+    "area_frac": 0.156,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p101.png"
+  },
+  {
+    "id": "tab31",
+    "label": "Table 31",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab31.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab31.png",
+    "page": 102,
+    "caption": "Table 31: Reward design.",
+    "bbox": [
+      56.36,
+      433.87,
+      538.92,
+      632.29
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.5154,
+      0.9053,
+      0.751
+    ],
+    "dpi": 210,
+    "area_frac": 0.191,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p102.png"
+  },
+  {
+    "id": "tab32",
+    "label": "Table 32",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab32.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab32.png",
+    "page": 103,
+    "caption": "Table 32: Domain randomization parameters applied during training.",
+    "bbox": [
+      56.36,
+      83.2,
+      538.92,
+      587.06
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0988,
+      0.9053,
+      0.6973
+    ],
+    "dpi": 210,
+    "area_frac": 0.485,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p103.png"
+  },
+  {
+    "id": "tab33",
+    "label": "Table 33",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab33.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab33.png",
+    "page": 105,
+    "caption": "Table 33: Gripper events by initial state and switch time. Each entry gives the local token ID and the decoded sequence. Each letter represents four steps with the gripper closed ( C ) or open ( O ).",
+    "bbox": [
+      56.06,
+      473.81,
+      539.1,
+      781.68
+    ],
+    "bbox_norm": [
+      0.0942,
+      0.5628,
+      0.9056,
+      0.9285
+    ],
+    "dpi": 210,
+    "area_frac": 0.297,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p105.png"
+  },
+  {
+    "id": "tab34",
+    "label": "Table 34",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab34.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab34.png",
+    "page": 106,
+    "caption": "Table 34: Qwen task mixture per optimizer update. Each visual QA dialogue counts as one example.",
+    "bbox": [
+      55.9,
+      457.49,
+      540.58,
+      781.68
+    ],
+    "bbox_norm": [
+      0.0939,
+      0.5434,
+      0.9081,
+      0.9285
+    ],
+    "dpi": 210,
+    "area_frac": 0.314,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p106.png"
+  },
+  {
+    "id": "tab35",
+    "label": "Table 35",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab35.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab35.png",
+    "page": 107,
+    "caption": "Table 35: Rollout allocation, advantage normalization, and temporal credit used in joint training.",
+    "bbox": [
+      117.82,
+      79.44,
+      477.45,
+      178.1
+    ],
+    "bbox_norm": [
+      0.1979,
+      0.0944,
+      0.8021,
+      0.2116
+    ],
+    "dpi": 210,
+    "area_frac": 0.071,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p107.png"
+  },
+  {
+    "id": "tab36",
+    "label": "Table 36",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab36.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab36.png",
+    "page": 107,
+    "caption": "Table 36: Visual and camera randomization. Camera offsets are relative to the nominal calibration. We project the target into the image using the same camera parameters that render the scene.",
+    "bbox": [
+      72.75,
+      379.72,
+      522.52,
+      675.99
+    ],
+    "bbox_norm": [
+      0.1222,
+      0.451,
+      0.8778,
+      0.8029
+    ],
+    "dpi": 210,
+    "area_frac": 0.266,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p107.png"
+  },
+  {
+    "id": "tab37",
+    "label": "Table 37",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab37.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab37.png",
+    "page": 108,
+    "caption": "Table 37: Physical parameters and initial states. We recompute inertia after scaling body masses and add sensor noise before clipping and scaling the controller inputs.",
+    "bbox": [
+      56.36,
+      59.61,
+      538.91,
+      342.83
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0708,
+      0.9053,
+      0.4072
+    ],
+    "dpi": 210,
+    "area_frac": 0.273,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p108.png"
+  },
+  {
+    "id": "tab38",
+    "label": "Table 38",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab38.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab38.png",
+    "page": 108,
+    "caption": "Table 38: Scene geometry and initial states. We generate terrain layouts before training.",
+    "bbox": [
+      72.75,
+      423.28,
+      522.52,
+      675.72
+    ],
+    "bbox_norm": [
+      0.1222,
+      0.5028,
+      0.8778,
+      0.8026
+    ],
+    "dpi": 210,
+    "area_frac": 0.227,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p108.png"
+  },
+  {
+    "id": "tab39",
+    "label": "Table 39",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab39.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab39.png",
+    "page": 109,
+    "caption": "Table 39: Terminal rewards by task. The stair rewards apply to both standard and special stairs.",
+    "bbox": [
+      56.06,
+      59.61,
+      540.3,
+      326.56
+    ],
+    "bbox_norm": [
+      0.0942,
+      0.0708,
+      0.9076,
+      0.3879
+    ],
+    "dpi": 210,
+    "area_frac": 0.258,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p109.png"
+  },
+  {
+    "id": "tab40",
+    "label": "Table 40",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab40.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab40.png",
+    "page": 112,
+    "caption": "Table 40: Task success criteria. All hold times are continuous. The same Pick and Place criteria apply on the table and the ground.",
+    "bbox": [
+      55.97,
+      59.61,
+      539.34,
+      598.28
+    ],
+    "bbox_norm": [
+      0.094,
+      0.0708,
+      0.906,
+      0.7106
+    ],
+    "dpi": 210,
+    "area_frac": 0.52,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p112.png"
+  },
+  {
+    "id": "tab41",
+    "label": "Table 41",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab41.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab41.png",
+    "page": 113,
+    "caption": "Table 41: Completion rates for special stairs and success rates for manipulation. Each subset receives equal weight within its category in Figure 33 .",
+    "bbox": [
+      140.52,
+      118.29,
+      454.76,
+      251.37
+    ],
+    "bbox_norm": [
+      0.2361,
+      0.1405,
+      0.7639,
+      0.2986
+    ],
+    "dpi": 210,
+    "area_frac": 0.083,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p113.png"
+  },
+  {
+    "id": "tab42",
+    "label": "Table 42",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab42.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab42.png",
+    "page": 117,
+    "caption": "Table 42: Evaluation settings of the motion tracking benchmarks.",
+    "bbox": [
+      56.36,
+      83.2,
+      538.92,
+      479.17
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0988,
+      0.9053,
+      0.5692
+    ],
+    "dpi": 210,
+    "area_frac": 0.381,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p117.png"
+  },
+  {
+    "id": "tab43",
+    "label": "Table 43",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab43.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab43.png",
+    "page": 118,
+    "caption": "Table 43: Motion tracking in local mode on data that overlap with training.",
+    "bbox": [
+      55.97,
+      59.61,
+      538.92,
+      226.49
+    ],
+    "bbox_norm": [
+      0.094,
+      0.0708,
+      0.9053,
+      0.269
+    ],
+    "dpi": 210,
+    "area_frac": 0.161,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p118.png"
+  },
+  {
+    "id": "tab44",
+    "label": "Table 44",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab44.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab44.png",
+    "page": 119,
+    "caption": "Table 44: Motion tracking results on the subsets of PHUMA.",
+    "bbox": [
+      56.36,
+      59.61,
+      538.91,
+      274.67
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0708,
+      0.9053,
+      0.3262
+    ],
+    "dpi": 210,
+    "area_frac": 0.207,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p119.png"
+  },
+  {
+    "id": "tab45",
+    "label": "Table 45",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab45.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab45.png",
+    "page": 119,
+    "caption": "Table 45: Motion tracking results on the 10 s segments of LAFAN1 by action theme.",
+    "bbox": [
+      56.36,
+      312.04,
+      538.91,
+      437.7
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.3706,
+      0.9053,
+      0.5199
+    ],
+    "dpi": 210,
+    "area_frac": 0.121,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p119.png"
+  },
+  {
+    "id": "tab46",
+    "label": "Table 46",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab46.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab46.png",
+    "page": 119,
+    "caption": "Table 46: Motion tracking results on the complete training set.",
+    "bbox": [
+      56.36,
+      478.83,
+      538.92,
+      599.18
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.5688,
+      0.9053,
+      0.7117
+    ],
+    "dpi": 210,
+    "area_frac": 0.116,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p119.png"
+  },
+  {
+    "id": "tab47",
+    "label": "Table 47",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab47.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab47.png",
+    "page": 121,
+    "caption": "Table 47: Evaluation sets and success rules of the multi-task benchmarks.",
+    "bbox": [
+      56.36,
+      83.2,
+      538.92,
+      413.87
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0988,
+      0.9053,
+      0.4916
+    ],
+    "dpi": 210,
+    "area_frac": 0.318,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p121.png"
+  },
+  {
+    "id": "tab48",
+    "label": "Table 48",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab48.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab48.png",
+    "page": 122,
+    "caption": "Table 48: Evaluation settings of the multi-task benchmarks.",
+    "bbox": [
+      56.36,
+      59.61,
+      538.92,
+      377.28
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.0708,
+      0.9053,
+      0.4481
+    ],
+    "dpi": 210,
+    "area_frac": 0.306,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p122.png"
+  },
+  {
+    "id": "tab49",
+    "label": "Table 49",
+    "kind": "table",
+    "file": "assets/luo-2026-supersonic-scaling-and-unifying-perceptive/tab49.png",
+    "raw": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/tab49.png",
+    "page": 122,
+    "caption": "Table 49: Success rates on terrain traversal and chair sitting per group of data sources.",
+    "bbox": [
+      56.36,
+      425.11,
+      538.92,
+      535.7
+    ],
+    "bbox_norm": [
+      0.0947,
+      0.5049,
+      0.9053,
+      0.6363
+    ],
+    "dpi": 210,
+    "area_frac": 0.106,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/luo-2026-supersonic-scaling-and-unifying-perceptive-figures/_overlay/p122.png"
+  }
+]
