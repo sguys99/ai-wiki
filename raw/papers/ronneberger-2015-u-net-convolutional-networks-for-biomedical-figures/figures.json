@@ -1,0 +1,164 @@
+[
+  {
+    "id": "fig01",
+    "label": "Figure 1",
+    "kind": "figure",
+    "file": "assets/ronneberger-2015-u-net-convolutional-networks-for-biomedical/fig01.png",
+    "raw": "raw/papers/ronneberger-2015-u-net-convolutional-networks-for-biomedical-figures/fig01.png",
+    "page": 2,
+    "caption": "Fig. 1. U-net architecture (example for 32x32 pixels in the lowest resolution). Each blue box corresponds to a multi-channel feature map. The number of channels is denoted on top of the box. The x-y-size is provided at the lower left edge of the box. White boxes represent copied feature maps. The ar",
+    "bbox": [
+      128.76,
+      109.84,
+      486.74,
+      343.95
+    ],
+    "bbox_norm": [
+      0.2104,
+      0.1387,
+      0.7953,
+      0.4343
+    ],
+    "dpi": 300,
+    "area_frac": 0.173,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ronneberger-2015-u-net-convolutional-networks-for-biomedical-figures/_overlay/p02.png"
+  },
+  {
+    "id": "fig02",
+    "label": "Figure 2",
+    "kind": "figure",
+    "file": "assets/ronneberger-2015-u-net-convolutional-networks-for-biomedical/fig02.png",
+    "raw": "raw/papers/ronneberger-2015-u-net-convolutional-networks-for-biomedical-figures/fig02.png",
+    "page": 3,
+    "caption": "Fig. 2. Overlap-tile strategy for seamless segmentation of arbitrary large images (here segmentation of neuronal structures in EM stacks). Prediction of the segmentation in the yellow area, requires image data within the blue area as input. Missing input data is extrapolated by mirroring",
+    "bbox": [
+      180.64,
+      98.16,
+      434.72,
+      235.01
+    ],
+    "bbox_norm": [
+      0.2952,
+      0.1239,
+      0.7103,
+      0.2967
+    ],
+    "dpi": 300,
+    "area_frac": 0.072,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ronneberger-2015-u-net-convolutional-networks-for-biomedical-figures/_overlay/p03.png"
+  },
+  {
+    "id": "fig03",
+    "label": "Figure 3",
+    "kind": "figure",
+    "file": "assets/ronneberger-2015-u-net-convolutional-networks-for-biomedical/fig03.png",
+    "raw": "raw/papers/ronneberger-2015-u-net-convolutional-networks-for-biomedical-figures/fig03.png",
+    "page": 5,
+    "caption": "Fig. 3. HeLa cells on glass recorded with DIC (diﬀerential interference contrast) mi- croscopy. ( a ) raw image. ( b ) overlay with ground truth segmentation. Diﬀerent colors indicate diﬀerent instances of the HeLa cells. ( c ) generated segmentation mask (white: foreground, black: background). ( d ",
+    "bbox": [
+      136.27,
+      109.05,
+      479.09,
+      193.26
+    ],
+    "bbox_norm": [
+      0.2227,
+      0.1377,
+      0.7828,
+      0.244
+    ],
+    "dpi": 300,
+    "area_frac": 0.06,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ronneberger-2015-u-net-convolutional-networks-for-biomedical-figures/_overlay/p05.png"
+  },
+  {
+    "id": "fig04",
+    "label": "Figure 4",
+    "kind": "figure",
+    "file": "assets/ronneberger-2015-u-net-convolutional-networks-for-biomedical/fig04.png",
+    "raw": "raw/papers/ronneberger-2015-u-net-convolutional-networks-for-biomedical-figures/fig04.png",
+    "page": 7,
+    "caption": "Fig. 4. Result on the ISBI cell tracking challenge. ( a ) part of an input image of the “PhC-U373” data set. ( b ) Segmentation result (cyan mask) with manual ground truth (yellow border) ( c ) input image of the “DIC-HeLa” data set. ( d ) Segmentation result (random colored masks) with manual groun",
+    "bbox": [
+      130.52,
+      109.05,
+      484.84,
+      193.26
+    ],
+    "bbox_norm": [
+      0.2133,
+      0.1377,
+      0.7922,
+      0.244
+    ],
+    "dpi": 300,
+    "area_frac": 0.062,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ronneberger-2015-u-net-convolutional-networks-for-biomedical-figures/_overlay/p07.png"
+  },
+  {
+    "id": "tab01",
+    "label": "Table 1",
+    "kind": "table",
+    "file": "assets/ronneberger-2015-u-net-convolutional-networks-for-biomedical/tab01.png",
+    "raw": "raw/papers/ronneberger-2015-u-net-convolutional-networks-for-biomedical-figures/tab01.png",
+    "page": 6,
+    "caption": "Table 1. Ranking on the EM segmentation challenge [ 14 ] (march 6th, 2015), sorted by warping error.",
+    "bbox": [
+      154.63,
+      551.3,
+      457.66,
+      668.52
+    ],
+    "bbox_norm": [
+      0.2527,
+      0.6961,
+      0.7478,
+      0.8441
+    ],
+    "dpi": 300,
+    "area_frac": 0.073,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ronneberger-2015-u-net-convolutional-networks-for-biomedical-figures/_overlay/p06.png"
+  },
+  {
+    "id": "tab02",
+    "label": "Table 2",
+    "kind": "table",
+    "file": "assets/ronneberger-2015-u-net-convolutional-networks-for-biomedical/tab02.png",
+    "raw": "raw/papers/ronneberger-2015-u-net-convolutional-networks-for-biomedical-figures/tab02.png",
+    "page": 7,
+    "caption": "Table 2. Segmentation results (IOU) on the ISBI cell tracking challenge 2015.",
+    "bbox": [
+      212.93,
+      268.76,
+      399.35,
+      356.81
+    ],
+    "bbox_norm": [
+      0.3479,
+      0.3393,
+      0.6525,
+      0.4505
+    ],
+    "dpi": 300,
+    "area_frac": 0.034,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/ronneberger-2015-u-net-convolutional-networks-for-biomedical-figures/_overlay/p07.png"
+  }
+]

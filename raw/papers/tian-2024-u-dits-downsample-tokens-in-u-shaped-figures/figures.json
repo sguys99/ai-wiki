@@ -1,0 +1,299 @@
+[
+  {
+    "id": "fig01",
+    "label": "Figure 1",
+    "kind": "figure",
+    "file": "assets/tian-2024-u-dits-downsample-tokens-in-u-shaped/fig01.png",
+    "raw": "raw/papers/tian-2024-u-dits-downsample-tokens-in-u-shaped-figures/fig01.png",
+    "page": 2,
+    "caption": "Figure 1: Comparing U-DiTs with DiTs and their improvements. We plot FID-50K versus denoiser GFLOPs (in log scale) after 400K training steps. U-DiTs could achieve better performance than its counterparts.",
+    "bbox": [
+      116.29,
+      66.05,
+      297.58,
+      198.18
+    ],
+    "bbox_norm": [
+      0.19,
+      0.0834,
+      0.4862,
+      0.2502
+    ],
+    "dpi": 300,
+    "area_frac": 0.049,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/tian-2024-u-dits-downsample-tokens-in-u-shaped-figures/_overlay/p02.png"
+  },
+  {
+    "id": "fig02",
+    "label": "Figure 2",
+    "kind": "figure",
+    "file": "assets/tian-2024-u-dits-downsample-tokens-in-u-shaped/fig02.png",
+    "raw": "raw/papers/tian-2024-u-dits-downsample-tokens-in-u-shaped-figures/fig02.png",
+    "page": 2,
+    "caption": "Figure 2: The performance of U-DiTs and DiTs of various size. U-DiTs perform con- sistently better than DiTs with the increase of training steps. The marker size represents the computation cost of the model qualitatively.",
+    "bbox": [
+      314.42,
+      66.0,
+      495.71,
+      198.18
+    ],
+    "bbox_norm": [
+      0.5138,
+      0.0833,
+      0.81,
+      0.2502
+    ],
+    "dpi": 300,
+    "area_frac": 0.049,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/tian-2024-u-dits-downsample-tokens-in-u-shaped-figures/_overlay/p02.png"
+  },
+  {
+    "id": "fig03",
+    "label": "Figure 3",
+    "kind": "figure",
+    "file": "assets/tian-2024-u-dits-downsample-tokens-in-u-shaped/fig03.png",
+    "raw": "raw/papers/tian-2024-u-dits-downsample-tokens-in-u-shaped-figures/fig03.png",
+    "page": 3,
+    "caption": "Figure 3: The evolution from the DiT to the proposed U-DiT. Left (a): the original DiT, which uses an isotropic architecture. Middle (b): DiT-UNet, which is a plain U-Net-style DiT. We try this as a simple combination of DiT and U-Net in the toy experiment. Right (c): the proposed U-DiT. We propose ",
+    "bbox": [
+      102.0,
+      66.0,
+      509.99,
+      247.62
+    ],
+    "bbox_norm": [
+      0.1667,
+      0.0833,
+      0.8333,
+      0.3126
+    ],
+    "dpi": 300,
+    "area_frac": 0.153,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/tian-2024-u-dits-downsample-tokens-in-u-shaped-figures/_overlay/p03.png"
+  },
+  {
+    "id": "fig04",
+    "label": "Figure 4",
+    "kind": "figure",
+    "file": "assets/tian-2024-u-dits-downsample-tokens-in-u-shaped/fig04.png",
+    "raw": "raw/papers/tian-2024-u-dits-downsample-tokens-in-u-shaped-figures/fig04.png",
+    "page": 6,
+    "caption": "Figure 4: Quality improvements of generated samples as training continues. We sample from U-DiT models trained for different numbers of iterations on ImageNet 256 × 256. More training does improve generation quality. Best viewed on screen.",
+    "bbox": [
+      102.0,
+      422.6,
+      509.99,
+      604.13
+    ],
+    "bbox_norm": [
+      0.1667,
+      0.5336,
+      0.8333,
+      0.7628
+    ],
+    "dpi": 300,
+    "area_frac": 0.153,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/tian-2024-u-dits-downsample-tokens-in-u-shaped-figures/_overlay/p06.png"
+  },
+  {
+    "id": "fig05",
+    "label": "Figure 5",
+    "kind": "figure",
+    "file": "assets/tian-2024-u-dits-downsample-tokens-in-u-shaped/fig05.png",
+    "raw": "raw/papers/tian-2024-u-dits-downsample-tokens-in-u-shaped-figures/fig05.png",
+    "page": 8,
+    "caption": "Figure 5: Generated samples by U-DiT-L at 1M iterations. It is astonishing that U-DiT could achieve authentic visual quality at merely 1 Million training steps. Best viewed on screen.",
+    "bbox": [
+      102.0,
+      66.0,
+      510.0,
+      343.78
+    ],
+    "bbox_norm": [
+      0.1667,
+      0.0833,
+      0.8333,
+      0.4341
+    ],
+    "dpi": 300,
+    "area_frac": 0.234,
+    "strategy": "caption-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/tian-2024-u-dits-downsample-tokens-in-u-shaped-figures/_overlay/p08.png"
+  },
+  {
+    "id": "tab01",
+    "label": "Table 1",
+    "kind": "table",
+    "file": "assets/tian-2024-u-dits-downsample-tokens-in-u-shaped/tab01.png",
+    "raw": "raw/papers/tian-2024-u-dits-downsample-tokens-in-u-shaped-figures/tab01.png",
+    "page": 4,
+    "caption": "Table 1: Toy experiments on U-Net-style DiTs. The naive DiT-UNet performs slightly better than the isotropic DiT-S/4; but interestingly, when we apply token downsampling for self-attention, the DiT-UNet performs better with fewer costs.",
+    "bbox": [
+      133.8,
+      155.59,
+      475.96,
+      231.82
+    ],
+    "bbox_norm": [
+      0.2186,
+      0.1964,
+      0.7777,
+      0.2927
+    ],
+    "dpi": 300,
+    "area_frac": 0.054,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/tian-2024-u-dits-downsample-tokens-in-u-shaped-figures/_overlay/p04.png"
+  },
+  {
+    "id": "tab02",
+    "label": "Table 2",
+    "kind": "table",
+    "file": "assets/tian-2024-u-dits-downsample-tokens-in-u-shaped/tab02.png",
+    "raw": "raw/papers/tian-2024-u-dits-downsample-tokens-in-u-shaped-figures/tab02.png",
+    "page": 5,
+    "caption": "Table 2: Comparing U-DiTs against DiTs on ImageNet 256 × 256 generation. Experiments with a supermark ∗ are replicated according to the official code of DiT. We compare models trained for 400K iterations with the standard training hyperparameters of DiT. The performance of U-DiTs is outstanding: U-D",
+    "bbox": [
+      141.58,
+      406.48,
+      468.18,
+      592.75
+    ],
+    "bbox_norm": [
+      0.2313,
+      0.5132,
+      0.765,
+      0.7484
+    ],
+    "dpi": 300,
+    "area_frac": 0.126,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/tian-2024-u-dits-downsample-tokens-in-u-shaped-figures/_overlay/p05.png"
+  },
+  {
+    "id": "tab03",
+    "label": "Table 3",
+    "kind": "table",
+    "file": "assets/tian-2024-u-dits-downsample-tokens-in-u-shaped/tab03.png",
+    "raw": "raw/papers/tian-2024-u-dits-downsample-tokens-in-u-shaped-figures/tab03.png",
+    "page": 6,
+    "caption": "Table 3: Generation performance with classifier-free guidance. We measure the performance of U-DiTs and DiTs at 400K training steps with cfg = 1 . 5 . Experiments with a supermark ∗ are replicated according to the official code of DiT. U-DiTs are also performant on conditional generation.",
+    "bbox": [
+      127.9,
+      214.94,
+      481.86,
+      301.13
+    ],
+    "bbox_norm": [
+      0.209,
+      0.2714,
+      0.7873,
+      0.3802
+    ],
+    "dpi": 300,
+    "area_frac": 0.063,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/tian-2024-u-dits-downsample-tokens-in-u-shaped-figures/_overlay/p06.png"
+  },
+  {
+    "id": "tab04",
+    "label": "Table 4",
+    "kind": "table",
+    "file": "assets/tian-2024-u-dits-downsample-tokens-in-u-shaped/tab04.png",
+    "raw": "raw/papers/tian-2024-u-dits-downsample-tokens-in-u-shaped-figures/tab04.png",
+    "page": 7,
+    "caption": "Table 4: The performance of U-DiT-B and U-DiT-L models with respect to training iterations. The unconditional generation performance of both models on ImageNet 256 × 256 consistently improves as training goes on, where U-DiT-L at 600K steps strikingly beats DiT-XL/2 at 7M steps.",
+    "bbox": [
+      146.21,
+      66.4,
+      463.54,
+      232.74
+    ],
+    "bbox_norm": [
+      0.2389,
+      0.0838,
+      0.7574,
+      0.2939
+    ],
+    "dpi": 300,
+    "area_frac": 0.109,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/tian-2024-u-dits-downsample-tokens-in-u-shaped-figures/_overlay/p07.png"
+  },
+  {
+    "id": "tab05",
+    "label": "Table 5",
+    "kind": "table",
+    "file": "assets/tian-2024-u-dits-downsample-tokens-in-u-shaped/tab05.png",
+    "raw": "raw/papers/tian-2024-u-dits-downsample-tokens-in-u-shaped-figures/tab05.png",
+    "page": 7,
+    "caption": "Table 5: Ablations on the choice of downsampler. We have tried several downsampler designs, and it turns out that the parallel connection of a shortcut and a depthwise convolution is the best fit. We avoid using ordinary convolution ( i.e. Conv.+PS) because channel-mixing is costly: conventional con",
+    "bbox": [
+      121.79,
+      273.74,
+      487.97,
+      349.97
+    ],
+    "bbox_norm": [
+      0.199,
+      0.3456,
+      0.7973,
+      0.4419
+    ],
+    "dpi": 300,
+    "area_frac": 0.058,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/tian-2024-u-dits-downsample-tokens-in-u-shaped-figures/_overlay/p07.png"
+  },
+  {
+    "id": "tab06",
+    "label": "Table 6",
+    "kind": "table",
+    "file": "assets/tian-2024-u-dits-downsample-tokens-in-u-shaped/tab06.png",
+    "raw": "raw/papers/tian-2024-u-dits-downsample-tokens-in-u-shaped-figures/tab06.png",
+    "page": 8,
+    "caption": "Table 6: Ablations on U-DiT components. Apart from the toy example in Sec. 3, we further validate the effectiveness of downsampled by comparing the U-DiT with a slimmed version of DiT-UNet at equal FLOPs. Results reveal that downsampling could bring ∼ 18 FIDs on DiT-UNet. Further modifications on to",
+    "bbox": [
+      103.47,
+      446.53,
+      506.29,
+      567.82
+    ],
+    "bbox_norm": [
+      0.1691,
+      0.5638,
+      0.8273,
+      0.7169
+    ],
+    "dpi": 300,
+    "area_frac": 0.101,
+    "strategy": "table-region",
+    "low_confidence": false,
+    "curated": false,
+    "overlay": "raw/papers/tian-2024-u-dits-downsample-tokens-in-u-shaped-figures/_overlay/p08.png"
+  }
+]
