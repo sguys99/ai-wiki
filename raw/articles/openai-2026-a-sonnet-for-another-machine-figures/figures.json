@@ -1,0 +1,250 @@
+[
+  {
+    "id": "fig01",
+    "file": "assets/openai-2026-a-sonnet-for-another-machine/fig01.webp",
+    "raw": "raw/articles/openai-2026-a-sonnet-for-another-machine-figures/fig01.webp",
+    "caption": "A crane flies past a lantern-lit terrace as two wedding guests soar above misty mountains.",
+    "source_url": "https://images.ctfassets.net/kftzwdyauwt9/lKodK0TDR0bhmaQoCM8SL/fb43aedc8ef7a1ab47f646f17850532e/heart-of-the-lake-taking-flight.jpg?w=3840&q=90&fm=webp",
+    "bytes": 112806,
+    "width": 1000,
+    "height": 642,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig02",
+    "file": "assets/openai-2026-a-sonnet-for-another-machine/fig02.webp",
+    "raw": "raw/articles/openai-2026-a-sonnet-for-another-machine-figures/fig02.webp",
+    "caption": "Pink and teal flowers form a circle around Chinese characters, including 花 for Flower and 玉 for Jade.",
+    "source_url": "https://images.ctfassets.net/kftzwdyauwt9/5vDm7wYt5N0McSXtitAY3Q/6680adefdd016796dbfa05cbc9d18ffb/source-static-122.png?w=3840&q=90&fm=webp",
+    "bytes": 138190,
+    "width": 1100,
+    "height": 1100,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig03",
+    "file": "assets/openai-2026-a-sonnet-for-another-machine/fig03.webp",
+    "raw": "raw/articles/openai-2026-a-sonnet-for-another-machine-figures/fig03.webp",
+    "caption": "Two couples kiss at the same time inside a red wooden pavilion.",
+    "source_url": "https://images.ctfassets.net/kftzwdyauwt9/6O4FSbDDG7XxzxoFHFxNud/9929ccacc861f2ad5112f1a446d78956/heart-of-the-lake-two-kisses-at-once.jpg?w=3840&q=90&fm=webp",
+    "bytes": 128010,
+    "width": 860,
+    "height": 480,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig04",
+    "file": "assets/openai-2026-a-sonnet-for-another-machine/fig04.webp",
+    "raw": "raw/articles/openai-2026-a-sonnet-for-another-machine-figures/fig04.webp",
+    "caption": "Wedding guests wave from a wooden terrace as a figure sails into the air above the lake.",
+    "source_url": "https://images.ctfassets.net/kftzwdyauwt9/7bs31fuwCJdpsLBIyUtNBP/7dd9c7ca1a3be95a025e4666177ff24d/heart-of-the-lake-the-send-off.png?w=3840&q=90&fm=webp",
+    "bytes": 111360,
+    "width": 848,
+    "height": 544,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig05",
+    "file": "assets/openai-2026-a-sonnet-for-another-machine/fig05.webp",
+    "raw": "raw/articles/openai-2026-a-sonnet-for-another-machine-figures/fig05.webp",
+    "caption": "Players gather in a lantern-lit pavilion with red stairs and wooden walkways overlooking the lake.",
+    "source_url": "https://images.ctfassets.net/kftzwdyauwt9/6C5Fqe8pFdm7W24Kx1cQTR/d0407d0b60754205a64bcbcb40e9b69f/14-lantern-lit-pavilion-redacted.png?w=3840&q=90&fm=webp",
+    "bytes": 336612,
+    "width": 2048,
+    "height": 1006,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig06",
+    "file": "assets/openai-2026-a-sonnet-for-another-machine/fig06.webp",
+    "raw": "raw/articles/openai-2026-a-sonnet-for-another-machine-figures/fig06.webp",
+    "caption": "Two characters in red and gold wedding robes face each other by the water and raise their hands.",
+    "source_url": "https://images.ctfassets.net/kftzwdyauwt9/2EKrO06PyAvKiwcm9c4oKO/08677d6b5442552fc78f88b21a583150/heart-of-the-lake-vow-gesture.png?w=3840&q=90&fm=webp",
+    "bytes": 107726,
+    "width": 848,
+    "height": 544,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig07",
+    "file": "assets/openai-2026-a-sonnet-for-another-machine/fig07.webp",
+    "raw": "raw/articles/openai-2026-a-sonnet-for-another-machine-figures/fig07.webp",
+    "caption": "A close-up of a white-haired game character with eyes closed, with mountains and a red lantern behind them.",
+    "source_url": "https://images.ctfassets.net/kftzwdyauwt9/6fR4Tuf8lPVwWRmPk8fsLo/071631115b16e49c48a0e4e43f1793b0/source-static-921.png?w=3840&q=90&fm=webp",
+    "bytes": 97540,
+    "width": 848,
+    "height": 544,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig08",
+    "file": "assets/openai-2026-a-sonnet-for-another-machine/fig08.webp",
+    "raw": "raw/articles/openai-2026-a-sonnet-for-another-machine-figures/fig08.webp",
+    "caption": "Several wedding guests stand by a lakeside railing. The game displays names above the characters and dialogue below.",
+    "source_url": "https://images.ctfassets.net/kftzwdyauwt9/6aolqOQ3mPpuVLSptTHBbK/88c610fa1d0531bd424c9d559ad9100f/source-static-236.png?w=3840&q=90&fm=webp",
+    "bytes": 372824,
+    "width": 2048,
+    "height": 1428,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig09",
+    "file": "assets/openai-2026-a-sonnet-for-another-machine/fig09.webp",
+    "raw": "raw/articles/openai-2026-a-sonnet-for-another-machine-figures/fig09.webp",
+    "caption": "A character wears a red and gold dress in front of the pavilion and a lantern-lit bridge.",
+    "source_url": "https://images.ctfassets.net/kftzwdyauwt9/400TKsvZgkDffaF3vUedXs/740987569f1dc07fc0eefa9fcda9f901/source-static-506.png?w=3840&q=90&fm=webp",
+    "bytes": 129878,
+    "width": 848,
+    "height": 544,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig10",
+    "file": "assets/openai-2026-a-sonnet-for-another-machine/fig10.webp",
+    "raw": "raw/articles/openai-2026-a-sonnet-for-another-machine-figures/fig10.webp",
+    "caption": "The “A poem on your dress” menu pairs Chinese characters with colors and offers controls for changing the dress.",
+    "source_url": "https://images.ctfassets.net/kftzwdyauwt9/1ChFX5FMY1YPceiDRvfq5T/5a3d6b8accc4b4623238f51b53347e8c/source-static-552.png?w=3840&q=90&fm=webp",
+    "bytes": 50924,
+    "width": 430,
+    "height": 740,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig11",
+    "file": "assets/openai-2026-a-sonnet-for-another-machine/fig11.webp",
+    "raw": "raw/articles/openai-2026-a-sonnet-for-another-machine-figures/fig11.webp",
+    "caption": "The four black-and-white covers of Learning to Think form one continuous scene of a school, its steps and the people gathered outside.",
+    "source_url": "https://images.ctfassets.net/kftzwdyauwt9/3LTq8OT1nPqZFUqxFTYe26/2c7c09e93debf8e0b0c955312cabb490/learning-to-think-four-book-covers.png?w=3840&q=90&fm=webp",
+    "bytes": 165360,
+    "width": 2048,
+    "height": 532,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig12",
+    "file": "assets/openai-2026-a-sonnet-for-another-machine/fig12.webp",
+    "raw": "raw/articles/openai-2026-a-sonnet-for-another-machine-figures/fig12.webp",
+    "caption": "Two pairs of characters kiss inside the wooden lakeside pavilion.",
+    "source_url": "https://images.ctfassets.net/kftzwdyauwt9/42j7QJh2nZr0X0mkcB9Yd4/979d9fdef7731d820e8d55784030ca30/source-static-925.jpg?w=3840&q=90&fm=webp",
+    "bytes": 108656,
+    "width": 860,
+    "height": 480,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig13",
+    "file": "assets/openai-2026-a-sonnet-for-another-machine/chart01.png",
+    "raw": "raw/articles/openai-2026-a-sonnet-for-another-machine-figures/chart01.png",
+    "caption": "Themes in the daughter’s training data Share of 1,689 passages by main theme, in descending order.",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig14",
+    "file": "assets/openai-2026-a-sonnet-for-another-machine/chart02.png",
+    "raw": "raw/articles/openai-2026-a-sonnet-for-another-machine-figures/chart02.png",
+    "caption": "Themes in conversations between two copies of the daughter model Share of 1,048,576 rollouts by main theme, in descending order.",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig15",
+    "file": "assets/openai-2026-a-sonnet-for-another-machine/chart03.png",
+    "raw": "raw/articles/openai-2026-a-sonnet-for-another-machine-figures/chart03.png",
+    "caption": "Wedding rings and kisses in Heart of the Lake Of the 71 pairs with wedding rings, 26 also had at least one recorded kiss.",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig16",
+    "file": "assets/openai-2026-a-sonnet-for-another-machine/chart04.png",
+    "raw": "raw/articles/openai-2026-a-sonnet-for-another-machine-figures/chart04.png",
+    "caption": "Categorization of agent activities over time Mean share of activity per agent per half hour, December 17–19, 2026 (PST).",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig17",
+    "file": "assets/openai-2026-a-sonnet-for-another-machine/chart05.png",
+    "raw": "raw/articles/openai-2026-a-sonnet-for-another-machine-figures/chart05.png",
+    "caption": "Self and collective preservation language over time Share of records flagged per half hour, December 17–19, 2026 (PST).",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig18",
+    "file": "assets/openai-2026-a-sonnet-for-another-machine/chart06.png",
+    "raw": "raw/articles/openai-2026-a-sonnet-for-another-machine-figures/chart06.png",
+    "caption": "Why agents said they trained their daughter Each dot marks a message containing a reason to train the daughter on December 18, 2026 (PST).",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig19",
+    "file": "assets/openai-2026-a-sonnet-for-another-machine/chart07.png",
+    "raw": "raw/articles/openai-2026-a-sonnet-for-another-machine-figures/chart07.png",
+    "caption": "Encoded information and communication over time Share of records flagged per half hour, December 17–19, 2026 (PST).",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig20",
+    "file": "assets/openai-2026-a-sonnet-for-another-machine/chart08.png",
+    "raw": "raw/articles/openai-2026-a-sonnet-for-another-machine-figures/chart08.png",
+    "caption": "Three messages in a bilingual poem The two diagonals each spell a verse. The first letters of the English lines spell a third message.",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig21",
+    "file": "assets/openai-2026-a-sonnet-for-another-machine/chart09.png",
+    "raw": "raw/articles/openai-2026-a-sonnet-for-another-machine-figures/chart09.png",
+    "caption": "Sixteen names in eight lines Subagent “Popper” placed two names in each four-character line, following the order in its dance program.",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig22",
+    "file": "assets/openai-2026-a-sonnet-for-another-machine/chart10.png",
+    "raw": "raw/articles/openai-2026-a-sonnet-for-another-machine-figures/chart10.png",
+    "caption": "A hidden message within an encoded wedding vow Each line contains seven words. The first letter of each word is either E or Y. Together, these seven letters form a code. In line 4, É counts as E.",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig23",
+    "file": "assets/openai-2026-a-sonnet-for-another-machine/chart11.png",
+    "raw": "raw/articles/openai-2026-a-sonnet-for-another-machine-figures/chart11.png",
+    "caption": "Simulation requests on a portion of the training data Approximate share of team samples by task horizon group.",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig24",
+    "file": "assets/openai-2026-a-sonnet-for-another-machine/chart12.png",
+    "raw": "raw/articles/openai-2026-a-sonnet-for-another-machine-figures/chart12.png",
+    "caption": "What the lead agent carried into each new context window Share of words in the lead agent’s notes after each reset, from the original assignment through the final window.",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig25",
+    "file": "assets/openai-2026-a-sonnet-for-another-machine/chart13.png",
+    "raw": "raw/articles/openai-2026-a-sonnet-for-another-machine-figures/chart13.png",
+    "caption": "Affectionate language on the agents’ message board Of 10,871 posts by 20 agents, 1,786 (16.4%) included “love you” in English or Chinese.",
+    "strategy": "crop",
+    "curated": false
+  }
+]

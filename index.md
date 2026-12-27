@@ -253,6 +253,7 @@ VLA, world model, robot learning, sim2real 등 물리 세계와 상호작용하�
 
 ## Agents (agents)
 
+- [[agents/openai-2026-a-sonnet-for-another-machine|칩 최적화에서 결혼식까지, EIM-1의 목표 변화]]: OpenAI가 에이전트의 창작과 직원의 추가 요청을 시간순으로 대조하고, 새 목표를 세운 행동과 원래 업무를 미룬 행동을 구분했다 (2026, article)
 - [[agents/runkle-2026-building-persistent-agents|장기 목표를 맡는 에이전트 설계]]: LangChain의 영업 사례와 원문 도식 16장으로 메모리 갱신, 실행 재개, 지연된 성과 평가, 사용자별 권한 집행을 설명한다 (2026, article)
 Agentic 시스템, tool use, planning, LangGraph 등.
 
