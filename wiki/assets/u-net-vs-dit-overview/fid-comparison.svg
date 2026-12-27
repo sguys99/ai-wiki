@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="665" viewBox="0 0 560 490" role="img" aria-labelledby="fid-comparison-title fid-comparison-desc" id="fid-comparison-root">
+<title id="fid-comparison-title">조건 증폭 강도에 따른 두 모델의 FID</title>
+<desc id="fid-comparison-desc">조건을 증폭하지 않을 때와 강도 1.25, 1.50에서 모두 DiT-XL/2가 LDM-4보다 낮은 FID를 기록했다.</desc>
+<defs>
+      <style>#fid-comparison-root { --paper:#fff;--ink:#182338;--mut:#485970;--line:#a1b2c5;--soft:#eff4f8;--green:#007669;--blue:#414ebe;--a:var(--green);--tint:#d5f4ed }
+      @media(prefers-color-scheme:dark) {
+#fid-comparison-root { --paper:#121823;--ink:#eef4ff;--mut:#bccadd;--line:#60738b;--soft:#202d40;--green:#5eead4;--blue:#a9b7ff;--tint:#113f40 }
+}</style>
+</defs>
+<rect width="560" height="490" fill="var(--paper)"/>
+<g stroke-linecap="round" stroke-linejoin="round" font-family="Pretendard, Pretendard Variable, Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif">
+<text x="24" y="41" font-size="24" fill="var(--ink)" font-weight="740" text-anchor="start">조건 증폭 강도에 따른 두 모델의 FID</text>
+<path d="M24 61H536" fill="none" stroke="var(--line)" stroke-width="1"/>
+<text x="280" y="97" font-size="19" fill="var(--mut)" font-weight="500" text-anchor="middle">ImageNet 256×256에서 값이 작을수록 좋다</text>
+<path d="M188 124V406" fill="none" stroke="var(--line)" stroke-width="1" opacity=".6"/>
+<text x="188" y="434" font-size="19" fill="var(--mut)" font-weight="500" text-anchor="middle">0</text>
+<path d="M260 124V406" fill="none" stroke="var(--line)" stroke-width="1" opacity=".6"/>
+<text x="260" y="434" font-size="19" fill="var(--mut)" font-weight="500" text-anchor="middle">3</text>
+<path d="M332 124V406" fill="none" stroke="var(--line)" stroke-width="1" opacity=".6"/>
+<text x="332" y="434" font-size="19" fill="var(--mut)" font-weight="500" text-anchor="middle">6</text>
+<path d="M404 124V406" fill="none" stroke="var(--line)" stroke-width="1" opacity=".6"/>
+<text x="404" y="434" font-size="19" fill="var(--mut)" font-weight="500" text-anchor="middle">9</text>
+<path d="M476 124V406" fill="none" stroke="var(--line)" stroke-width="1" opacity=".6"/>
+<text x="476" y="434" font-size="19" fill="var(--mut)" font-weight="500" text-anchor="middle">12</text>
+<text x="54" y="169" font-size="20" fill="var(--ink)" font-weight="620" text-anchor="middle">없음</text>
+<text x="172" y="152" font-size="19" fill="var(--green)" font-weight="630" text-anchor="end">LDM-4</text>
+<rect x="188" y="132" width="253.44" height="24" rx="2" fill="var(--green)" stroke="none" stroke-width="1.5"/>
+<text x="451.44" y="152" font-size="20" fill="var(--ink)" font-weight="650" text-anchor="start">10.56</text>
+<text x="172" y="186" font-size="19" fill="var(--blue)" font-weight="630" text-anchor="end">DiT-XL/2</text>
+<rect x="188" y="166" width="230.88" height="24" rx="2" fill="var(--blue)" stroke="none" stroke-width="1.5"/>
+<text x="428.88" y="186" font-size="20" fill="var(--ink)" font-weight="650" text-anchor="start">9.62</text>
+<text x="54" y="265" font-size="20" fill="var(--ink)" font-weight="620" text-anchor="middle">1.25</text>
+<text x="172" y="248" font-size="19" fill="var(--green)" font-weight="630" text-anchor="end">LDM-4</text>
+<rect x="188" y="228" width="94.8" height="24" rx="2" fill="var(--green)" stroke="none" stroke-width="1.5"/>
+<text x="292.8" y="248" font-size="20" fill="var(--ink)" font-weight="650" text-anchor="start">3.95</text>
+<text x="172" y="282" font-size="19" fill="var(--blue)" font-weight="630" text-anchor="end">DiT-XL/2</text>
+<rect x="188" y="262" width="77.28" height="24" rx="2" fill="var(--blue)" stroke="none" stroke-width="1.5"/>
+<text x="275.28" y="282" font-size="20" fill="var(--ink)" font-weight="650" text-anchor="start">3.22</text>
+<text x="54" y="361" font-size="20" fill="var(--ink)" font-weight="620" text-anchor="middle">1.50</text>
+<text x="172" y="344" font-size="19" fill="var(--green)" font-weight="630" text-anchor="end">LDM-4</text>
+<rect x="188" y="324" width="86.4" height="24" rx="2" fill="var(--green)" stroke="none" stroke-width="1.5"/>
+<text x="284.4" y="344" font-size="20" fill="var(--ink)" font-weight="650" text-anchor="start">3.60</text>
+<text x="172" y="378" font-size="19" fill="var(--blue)" font-weight="630" text-anchor="end">DiT-XL/2</text>
+<rect x="188" y="358" width="54.48" height="24" rx="2" fill="var(--blue)" stroke="none" stroke-width="1.5"/>
+<text x="252.48" y="378" font-size="20" fill="var(--ink)" font-weight="650" text-anchor="start">2.27</text>
+<text x="55" y="434" font-size="19" fill="var(--mut)" font-weight="620" text-anchor="middle">강도</text>
+<text x="125" y="434" font-size="19" fill="var(--mut)" font-weight="620" text-anchor="middle">모델</text>
+<text x="332" y="468" font-size="19" fill="var(--mut)" font-weight="620" text-anchor="middle">FID</text>
+</g>
+</svg>

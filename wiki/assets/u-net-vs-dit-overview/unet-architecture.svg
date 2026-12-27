@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="668" viewBox="0 0 560 492" role="img" aria-labelledby="unet-architecture-title unet-architecture-desc" id="unet-architecture-root">
+<title id="unet-architecture-title">U-Net은 같은 단계의 두 경로를 잇는다</title>
+<desc id="unet-architecture-desc">인코더에서 해상도를 낮추기 전의 특징을 디코더로 전달해 넓은 문맥과 세부 위치를 결합한다.</desc>
+<defs>
+      <style>#unet-architecture-root { --paper:#fff;--ink:#182338;--mut:#485970;--line:#a1b2c5;--soft:#eff4f8;--green:#007669;--blue:#414ebe;--a:var(--green);--tint:#d5f4ed }
+      @media(prefers-color-scheme:dark) {
+#unet-architecture-root { --paper:#121823;--ink:#eef4ff;--mut:#bccadd;--line:#60738b;--soft:#202d40;--green:#5eead4;--blue:#a9b7ff;--tint:#113f40 }
+}</style>
+<marker id="unet-architecture-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+<path fill="var(--mut)" d="M0 0L10 5L0 10Z"/>
+</marker>
+<marker id="unet-architecture-focus" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+<path fill="var(--a)" d="M0 0L10 5L0 10Z"/>
+</marker>
+</defs>
+<rect width="560" height="492" fill="var(--paper)"/>
+<g stroke-linecap="round" stroke-linejoin="round" font-family="Pretendard, Pretendard Variable, Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif">
+<text x="24" y="41" font-size="24" fill="var(--ink)" font-weight="740" text-anchor="start">U-Net은 같은 단계의 두 경로를 잇는다</text>
+<path d="M24 61H536" fill="none" stroke="var(--line)" stroke-width="1"/>
+<text x="84" y="97" font-size="20" fill="var(--ink)" font-weight="620" text-anchor="middle">입력과 인코더</text>
+<text x="476" y="97" font-size="20" fill="var(--ink)" font-weight="620" text-anchor="middle">디코더와 출력</text>
+<text x="280" y="97" font-size="20" fill="var(--a)" font-weight="620" text-anchor="middle">skip connection</text>
+<path d="M136 164H424" fill="none" stroke="var(--a)" stroke-width="2.6" marker-end="url(#unet-architecture-focus)" stroke-dasharray="5 6"/>
+<rect x="36" y="120" width="88" height="88" rx="2" fill="var(--soft)" stroke="var(--mut)" stroke-width="1.2"/>
+<path d="M47 120v88M58 120v88M69 120v88M80 120v88M91 120v88M102 120v88M113 120v88M36 131h88M36 142h88M36 153h88M36 164h88M36 175h88M36 186h88M36 197h88" fill="none" stroke="var(--mut)" stroke-width="1"/>
+<rect x="436" y="120" width="88" height="88" rx="2" fill="var(--tint)" stroke="var(--a)" stroke-width="1.2"/>
+<path d="M447 120v88M458 120v88M469 120v88M480 120v88M491 120v88M502 120v88M513 120v88M436 131h88M436 142h88M436 153h88M436 164h88M436 175h88M436 186h88M436 197h88" fill="none" stroke="var(--a)" stroke-width="1"/>
+<path d="M180 300H380" fill="none" stroke="var(--a)" stroke-width="2.6" marker-end="url(#unet-architecture-focus)" stroke-dasharray="5 6"/>
+<rect x="104" y="268" width="64" height="64" rx="2" fill="var(--soft)" stroke="var(--mut)" stroke-width="1.2"/>
+<path d="M120 268v64M136 268v64M152 268v64M104 284h64M104 300h64M104 316h64" fill="none" stroke="var(--mut)" stroke-width="1"/>
+<rect x="392" y="268" width="64" height="64" rx="2" fill="var(--tint)" stroke="var(--a)" stroke-width="1.2"/>
+<path d="M408 268v64M424 268v64M440 268v64M392 284h64M392 300h64M392 316h64" fill="none" stroke="var(--a)" stroke-width="1"/>
+<rect x="182" y="388" width="44" height="44" rx="2" fill="var(--soft)" stroke="var(--mut)" stroke-width="1.2"/>
+<path d="M204 388v44M182 410h44" fill="none" stroke="var(--mut)" stroke-width="1"/>
+<rect x="334" y="388" width="44" height="44" rx="2" fill="var(--tint)" stroke="var(--a)" stroke-width="1.2"/>
+<path d="M356 388v44M334 410h44" fill="none" stroke="var(--a)" stroke-width="1"/>
+<path d="M80 220V292Q80 300 88 300H95" fill="none" stroke="var(--mut)" stroke-width="2" marker-end="url(#unet-architecture-arrow)"/>
+<path d="M136 344V402Q136 410 144 410H174" fill="none" stroke="var(--mut)" stroke-width="2" marker-end="url(#unet-architecture-arrow)"/>
+<path d="M236 410H324" fill="none" stroke="var(--mut)" stroke-width="2" marker-end="url(#unet-architecture-arrow)"/>
+<path d="M386 410H416Q424 410 424 402V343" fill="none" stroke="var(--mut)" stroke-width="2" marker-end="url(#unet-architecture-arrow)"/>
+<path d="M465 300H472Q480 300 480 292V220" fill="none" stroke="var(--mut)" stroke-width="2" marker-end="url(#unet-architecture-arrow)"/>
+<text x="280" y="150" font-size="20" fill="var(--a)" font-weight="620" text-anchor="middle">세부 위치 전달</text>
+<text x="146" y="238" font-size="19" fill="var(--mut)" font-weight="620" text-anchor="middle">축소 ↓</text>
+<text x="414" y="238" font-size="19" fill="var(--mut)" font-weight="620" text-anchor="middle">확대 ↑</text>
+<text x="280" y="286" font-size="20" fill="var(--a)" font-weight="620" text-anchor="middle">중간 특징 전달</text>
+<text x="280" y="377" font-size="20" fill="var(--ink)" font-weight="620" text-anchor="middle">넓은 문맥</text>
+<text x="280" y="466" font-size="19" fill="var(--mut)" font-weight="500" text-anchor="middle">가장 작은 격자에서 넓은 범위를 함께 본다</text>
+</g>
+</svg>

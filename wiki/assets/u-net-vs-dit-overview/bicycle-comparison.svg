@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="396" viewBox="0 0 560 292" role="img" aria-labelledby="bicycle-comparison-title bicycle-comparison-desc" id="bicycle-comparison-root">
+<title id="bicycle-comparison-title">자전거의 두 바퀴에서 보는 U-Net과 DiT의 참조 범위</title>
+<desc id="bicycle-comparison-desc">한 번의 합성곱은 앞바퀴의 이웃을 읽고, DiT의 토큰은 멀리 있는 뒷바퀴 토큰도 참조할 수 있다.</desc>
+<defs>
+      <style>#bicycle-comparison-root { --paper:#fff;--ink:#182338;--mut:#485970;--line:#a1b2c5;--soft:#eff4f8;--green:#007669;--blue:#414ebe;--a:var(--green);--tint:#d5f4ed }
+      @media(prefers-color-scheme:dark) {
+#bicycle-comparison-root { --paper:#121823;--ink:#eef4ff;--mut:#bccadd;--line:#60738b;--soft:#202d40;--green:#5eead4;--blue:#a9b7ff;--tint:#113f40 }
+}</style>
+<g id="bicycle-comparison-bike" stroke-width="5" fill="none" stroke="var(--ink)">
+<circle cx="50" cy="90" r="35"/>
+<circle cx="190" cy="90" r="35"/>
+<path stroke-width="1.3" opacity=".52" d="M15 90h70M50 55v70M25 65l50 50m0-50-50 50M155 90h70M190 55v70M165 65l50 50m0-50-50 50"/>
+<path stroke="currentColor" stroke-width="7" d="M50 90L90 33L111 90ZM90 33L168 29L111 90M190 90L158 10"/>
+<path d="M90 33l-6-16m-13 0h27M149 10h25q14 0 5 12m-68 68 10 14h8"/>
+<circle cx="111" cy="90" r="8" fill="var(--paper)"/>
+</g>
+</defs>
+<rect width="560" height="292" fill="var(--paper)"/>
+<g stroke-linecap="round" stroke-linejoin="round" font-family="Pretendard, Pretendard Variable, Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif">
+<path d="M280 24V272" fill="none" stroke="var(--line)" stroke-width="1"/>
+<text x="140" y="38" font-size="26" fill="var(--green)" font-weight="760" text-anchor="middle">U-Net</text>
+<text x="140" y="68" font-size="19" fill="var(--mut)" font-weight="500" text-anchor="middle">한 층의 3×3 합성곱</text>
+<rect x="20" y="88" width="240" height="140" rx="2" fill="var(--soft)" stroke="var(--line)" stroke-width="1.2"/>
+<path d="M40 88v140M60 88v140M80 88v140M100 88v140M120 88v140M140 88v140M160 88v140M180 88v140M200 88v140M220 88v140M240 88v140M20 108h240M20 128h240M20 148h240M20 168h240M20 188h240M20 208h240" fill="none" stroke="var(--line)" stroke-width="1"/>
+<use href="#bicycle-comparison-bike" transform="translate(20 91) scale(1)" color="var(--green)"/>
+<rect x="180" y="148" width="60" height="60" rx="3" fill="none" stroke="var(--green)" stroke-width="3"/>
+<rect x="200" y="168" width="20" height="20" rx="0" fill="var(--green)" stroke="none" stroke-width="1.5"/>
+<circle cx="210" cy="178" r="4" fill="var(--paper)"/>
+<text x="140" y="264" font-size="21" fill="var(--green)" font-weight="620" text-anchor="middle">주변 아홉 칸을 읽음</text>
+<text x="420" y="38" font-size="26" fill="var(--blue)" font-weight="760" text-anchor="middle">DiT</text>
+<text x="420" y="68" font-size="19" fill="var(--mut)" font-weight="500" text-anchor="middle">패치 간 self-attention</text>
+<rect x="300" y="88" width="240" height="140" rx="2" fill="var(--soft)" stroke="var(--line)" stroke-width="1.2"/>
+<path d="M320 88v140M340 88v140M360 88v140M380 88v140M400 88v140M420 88v140M440 88v140M460 88v140M480 88v140M500 88v140M520 88v140M300 108h240M300 128h240M300 148h240M300 168h240M300 188h240M300 208h240" fill="none" stroke="var(--line)" stroke-width="1"/>
+<use href="#bicycle-comparison-bike" transform="translate(300 91) scale(1)" color="var(--blue)"/>
+<path d="M350 165V90Q350 82 358 82h124q8 0 8 8v75" fill="none" stroke="var(--blue)" stroke-width="3"/>
+<rect x="340" y="168" width="20" height="20" rx="0" fill="var(--blue)" stroke="none" stroke-width="1.5"/>
+<circle cx="350" cy="178" r="4" fill="var(--paper)"/>
+<rect x="480" y="168" width="20" height="20" rx="0" fill="var(--blue)" stroke="none" stroke-width="1.5"/>
+<circle cx="490" cy="178" r="4" fill="var(--paper)"/>
+<text x="420" y="264" font-size="21" fill="var(--blue)" font-weight="620" text-anchor="middle">먼 바퀴까지 직접 참조</text>
+</g>
+</svg>

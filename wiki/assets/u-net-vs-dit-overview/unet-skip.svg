@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="475" viewBox="0 0 560 350" role="img" aria-labelledby="unet-skip-title unet-skip-desc" id="unet-skip-root">
+<title id="unet-skip-title">U-Net은 같은 위치의 채널을 이어 붙인다</title>
+<desc id="unet-skip-desc">128×128 격자에서 확대 직후의 16채널 뒤에 인코더의 16채널을 붙여 32채널을 만든다.</desc>
+<defs>
+      <style>#unet-skip-root { --paper:#fff;--ink:#182338;--mut:#485970;--line:#a1b2c5;--soft:#eff4f8;--green:#007669;--blue:#414ebe;--a:var(--green);--tint:#d5f4ed }
+      @media(prefers-color-scheme:dark) {
+#unet-skip-root { --paper:#121823;--ink:#eef4ff;--mut:#bccadd;--line:#60738b;--soft:#202d40;--green:#5eead4;--blue:#a9b7ff;--tint:#113f40 }
+}</style>
+<marker id="unet-skip-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+<path fill="var(--mut)" d="M0 0L10 5L0 10Z"/>
+</marker>
+</defs>
+<rect width="560" height="350" fill="var(--paper)"/>
+<g stroke-linecap="round" stroke-linejoin="round" font-family="Pretendard, Pretendard Variable, Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif">
+<text x="24" y="41" font-size="24" fill="var(--ink)" font-weight="740" text-anchor="start">U-Net은 같은 위치의 채널을 이어 붙인다</text>
+<path d="M24 61H536" fill="none" stroke="var(--line)" stroke-width="1"/>
+<text x="84" y="104" font-size="21" fill="var(--ink)" font-weight="620" text-anchor="middle">인코더</text>
+<text x="258" y="104" font-size="21" fill="var(--ink)" font-weight="620" text-anchor="middle">확대 직후</text>
+<text x="452" y="104" font-size="21" fill="var(--ink)" font-weight="620" text-anchor="middle">결합 직후</text>
+<rect x="42" y="128" width="14" height="96" rx="3" fill="var(--a)" stroke="none" stroke-width="1.5"/>
+<rect x="66" y="128" width="14" height="96" rx="3" fill="var(--a)" stroke="none" stroke-width="1.5"/>
+<rect x="90" y="128" width="14" height="96" rx="3" fill="var(--a)" stroke="none" stroke-width="1.5"/>
+<rect x="114" y="128" width="14" height="96" rx="3" fill="var(--a)" stroke="none" stroke-width="1.5"/>
+<text x="84" y="258" font-size="22" fill="var(--a)" font-weight="620" text-anchor="middle">16채널</text>
+<rect x="216" y="128" width="14" height="96" rx="3" fill="var(--mut)" stroke="none" stroke-width="1.5"/>
+<rect x="240" y="128" width="14" height="96" rx="3" fill="var(--mut)" stroke="none" stroke-width="1.5"/>
+<rect x="264" y="128" width="14" height="96" rx="3" fill="var(--mut)" stroke="none" stroke-width="1.5"/>
+<rect x="288" y="128" width="14" height="96" rx="3" fill="var(--mut)" stroke="none" stroke-width="1.5"/>
+<text x="258" y="258" font-size="22" fill="var(--mut)" font-weight="620" text-anchor="middle">16채널</text>
+<rect x="374" y="128" width="14" height="96" rx="3" fill="var(--mut)" stroke="none" stroke-width="1.5"/>
+<rect x="398" y="128" width="14" height="96" rx="3" fill="var(--mut)" stroke="none" stroke-width="1.5"/>
+<rect x="422" y="128" width="14" height="96" rx="3" fill="var(--mut)" stroke="none" stroke-width="1.5"/>
+<rect x="446" y="128" width="14" height="96" rx="3" fill="var(--mut)" stroke="none" stroke-width="1.5"/>
+<rect x="446" y="128" width="14" height="96" rx="3" fill="var(--a)" stroke="none" stroke-width="1.5"/>
+<rect x="470" y="128" width="14" height="96" rx="3" fill="var(--a)" stroke="none" stroke-width="1.5"/>
+<rect x="494" y="128" width="14" height="96" rx="3" fill="var(--a)" stroke="none" stroke-width="1.5"/>
+<rect x="518" y="128" width="14" height="96" rx="3" fill="var(--a)" stroke="none" stroke-width="1.5"/>
+<text x="452" y="258" font-size="22" fill="var(--a)" font-weight="620" text-anchor="middle">32채널</text>
+<text x="170" y="186" font-size="19" fill="var(--mut)" font-weight="620" text-anchor="middle">와</text>
+<path d="M318 176H354" fill="none" stroke="var(--mut)" stroke-width="2" marker-end="url(#unet-skip-arrow)"/>
+<path d="M24 282H536" fill="none" stroke="var(--line)" stroke-width="1"/>
+<text x="280" y="320" font-size="22" fill="var(--ink)" font-weight="620" text-anchor="middle">세 배열의 공간 크기는 모두 128×128</text>
+</g>
+</svg>

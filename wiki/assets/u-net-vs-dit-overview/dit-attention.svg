@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="494" viewBox="0 0 560 364" role="img" aria-labelledby="dit-attention-title dit-attention-desc" id="dit-attention-root">
+<title id="dit-attention-title">DiT의 한 토큰이 참조하는 범위</title>
+<desc id="dit-attention-desc">앞바퀴 토큰은 첫 블록부터 모든 패치와 점수를 계산해 필요한 정보를 모은다.</desc>
+<defs>
+      <style>#dit-attention-root { --paper:#fff;--ink:#182338;--mut:#485970;--line:#a1b2c5;--soft:#eff4f8;--green:#007669;--blue:#414ebe;--a:var(--blue);--tint:#e7eaff }
+      @media(prefers-color-scheme:dark) {
+#dit-attention-root { --paper:#121823;--ink:#eef4ff;--mut:#bccadd;--line:#60738b;--soft:#202d40;--green:#5eead4;--blue:#a9b7ff;--tint:#282f58 }
+}</style>
+<marker id="dit-attention-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+<path fill="var(--mut)" d="M0 0L10 5L0 10Z"/>
+</marker>
+<g id="dit-attention-bike" stroke-width="5" fill="none" stroke="var(--ink)">
+<circle cx="50" cy="90" r="35"/>
+<circle cx="190" cy="90" r="35"/>
+<path stroke-width="1.3" opacity=".52" d="M15 90h70M50 55v70M25 65l50 50m0-50-50 50M155 90h70M190 55v70M165 65l50 50m0-50-50 50"/>
+<path stroke="currentColor" stroke-width="7" d="M50 90L90 33L111 90ZM90 33L168 29L111 90M190 90L158 10"/>
+<path d="M90 33l-6-16m-13 0h27M149 10h25q14 0 5 12m-68 68 10 14h8"/>
+<circle cx="111" cy="90" r="8" fill="var(--paper)"/>
+</g>
+</defs>
+<rect width="560" height="364" fill="var(--paper)"/>
+<g stroke-linecap="round" stroke-linejoin="round" font-family="Pretendard, Pretendard Variable, Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif">
+<text x="24" y="41" font-size="24" fill="var(--ink)" font-weight="740" text-anchor="start">DiT의 한 토큰이 참조하는 범위</text>
+<path d="M24 61H536" fill="none" stroke="var(--line)" stroke-width="1"/>
+<text x="128" y="102" font-size="21" fill="var(--ink)" font-weight="620" text-anchor="middle">앞바퀴의 패치</text>
+<text x="432" y="102" font-size="21" fill="var(--ink)" font-weight="620" text-anchor="middle">참조할 수 있는 패치</text>
+<rect x="24" y="124" width="208" height="130" rx="2" fill="var(--soft)" stroke="var(--line)" stroke-width="1.2"/>
+<path d="M50 124v130M76 124v130M102 124v130M128 124v130M154 124v130M180 124v130M206 124v130M24 150h208M24 176h208M24 202h208M24 228h208" fill="none" stroke="var(--line)" stroke-width="1"/>
+<use href="#dit-attention-bike" transform="translate(25 132) scale(0.86)" color="var(--a)"/>
+<rect x="180" y="202" width="26" height="26" rx="0" fill="var(--a)" stroke="none" stroke-width="1.5"/>
+<circle cx="193" cy="215" r="4" fill="var(--paper)"/>
+<path d="M246 189H312" fill="none" stroke="var(--mut)" stroke-width="2" marker-end="url(#dit-attention-arrow)"/>
+<rect x="328" y="124" width="208" height="130" rx="2" fill="var(--tint)" stroke="var(--a)" stroke-width="1.2"/>
+<path d="M354 124v130M380 124v130M406 124v130M432 124v130M458 124v130M484 124v130M510 124v130M328 150h208M328 176h208M328 202h208M328 228h208" fill="none" stroke="var(--a)" stroke-width="1"/>
+<use href="#dit-attention-bike" transform="translate(329 132) scale(0.86)" color="var(--a)"/>
+<circle cx="341" cy="137" r="3" fill="var(--a)"/>
+<circle cx="367" cy="137" r="3" fill="var(--a)"/>
+<circle cx="393" cy="137" r="3" fill="var(--a)"/>
+<circle cx="419" cy="137" r="3" fill="var(--a)"/>
+<circle cx="445" cy="137" r="3" fill="var(--a)"/>
+<circle cx="471" cy="137" r="3" fill="var(--a)"/>
+<circle cx="497" cy="137" r="3" fill="var(--a)"/>
+<circle cx="523" cy="137" r="3" fill="var(--a)"/>
+<circle cx="341" cy="163" r="3" fill="var(--a)"/>
+<circle cx="367" cy="163" r="3" fill="var(--a)"/>
+<circle cx="393" cy="163" r="3" fill="var(--a)"/>
+<circle cx="419" cy="163" r="3" fill="var(--a)"/>
+<circle cx="445" cy="163" r="3" fill="var(--a)"/>
+<circle cx="471" cy="163" r="3" fill="var(--a)"/>
+<circle cx="497" cy="163" r="3" fill="var(--a)"/>
+<circle cx="523" cy="163" r="3" fill="var(--a)"/>
+<circle cx="341" cy="189" r="3" fill="var(--a)"/>
+<circle cx="367" cy="189" r="3" fill="var(--a)"/>
+<circle cx="393" cy="189" r="3" fill="var(--a)"/>
+<circle cx="419" cy="189" r="3" fill="var(--a)"/>
+<circle cx="445" cy="189" r="3" fill="var(--a)"/>
+<circle cx="471" cy="189" r="3" fill="var(--a)"/>
+<circle cx="497" cy="189" r="3" fill="var(--a)"/>
+<circle cx="523" cy="189" r="3" fill="var(--a)"/>
+<circle cx="341" cy="215" r="3" fill="var(--a)"/>
+<circle cx="367" cy="215" r="3" fill="var(--a)"/>
+<circle cx="393" cy="215" r="3" fill="var(--a)"/>
+<circle cx="419" cy="215" r="3" fill="var(--a)"/>
+<circle cx="445" cy="215" r="3" fill="var(--a)"/>
+<circle cx="471" cy="215" r="3" fill="var(--a)"/>
+<circle cx="497" cy="215" r="3" fill="var(--a)"/>
+<circle cx="523" cy="215" r="3" fill="var(--a)"/>
+<circle cx="341" cy="241" r="3" fill="var(--a)"/>
+<circle cx="367" cy="241" r="3" fill="var(--a)"/>
+<circle cx="393" cy="241" r="3" fill="var(--a)"/>
+<circle cx="419" cy="241" r="3" fill="var(--a)"/>
+<circle cx="445" cy="241" r="3" fill="var(--a)"/>
+<circle cx="471" cy="241" r="3" fill="var(--a)"/>
+<circle cx="497" cy="241" r="3" fill="var(--a)"/>
+<circle cx="523" cy="241" r="3" fill="var(--a)"/>
+<rect x="484" y="202" width="26" height="26" rx="0" fill="var(--a)" stroke="none" stroke-width="1.5"/>
+<circle cx="497" cy="215" r="4" fill="var(--paper)"/>
+<text x="128" y="294" font-size="22" fill="var(--a)" font-weight="620" text-anchor="middle">토큰 한 개</text>
+<text x="432" y="294" font-size="22" fill="var(--a)" font-weight="620" text-anchor="middle">모든 토큰</text>
+<text x="280" y="338" font-size="19" fill="var(--mut)" font-weight="500" text-anchor="middle">각 패치의 정보를 얼마나 반영할지는 입력에 따라 달라진다</text>
+</g>
+</svg>

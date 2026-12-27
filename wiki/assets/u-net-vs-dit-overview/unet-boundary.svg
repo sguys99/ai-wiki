@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="451" viewBox="0 0 560 332" role="img" aria-labelledby="unet-boundary-title unet-boundary-desc" id="unet-boundary-root">
+<title id="unet-boundary-title">분할용 U-Net이 좁은 경계를 배우는 방법</title>
+<desc id="unet-boundary-desc">서로 붙은 두 세포 사이의 배경을 잘못 분류하면 더 큰 손실을 주도록 가중치를 정한다.</desc>
+<defs>
+      <style>#unet-boundary-root { --paper:#fff;--ink:#182338;--mut:#485970;--line:#a1b2c5;--soft:#eff4f8;--green:#007669;--blue:#414ebe;--a:var(--green);--tint:#d5f4ed }
+      @media(prefers-color-scheme:dark) {
+#unet-boundary-root { --paper:#121823;--ink:#eef4ff;--mut:#bccadd;--line:#60738b;--soft:#202d40;--green:#5eead4;--blue:#a9b7ff;--tint:#113f40 }
+}</style>
+<g id="unet-boundary-cells">
+<path d="M58 15C98 6 110 31 102 64S104 112 67 125S9 97 14 67S29 22 58 15ZM150 17C182 4 214 36 207 71S184 127 151 125S106 102 112 73S112 28 150 17Z"/>
+</g>
+</defs>
+<rect width="560" height="332" fill="var(--paper)"/>
+<g stroke-linecap="round" stroke-linejoin="round" font-family="Pretendard, Pretendard Variable, Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif">
+<text x="24" y="41" font-size="24" fill="var(--ink)" font-weight="740" text-anchor="start">분할용 U-Net이 좁은 경계를 배우는 방법</text>
+<path d="M24 61H536" fill="none" stroke="var(--line)" stroke-width="1"/>
+<text x="144" y="104" font-size="22" fill="var(--ink)" font-weight="620" text-anchor="middle">학습용 정답</text>
+<rect x="32" y="124" width="224" height="144" rx="6" fill="var(--soft)" stroke="none" stroke-width="1.5"/>
+<g fill="var(--mut)">
+<use href="#unet-boundary-cells" transform="translate(32 124) scale(1)" color="var(--a)"/>
+</g>
+<text x="416" y="104" font-size="22" fill="var(--ink)" font-weight="620" text-anchor="middle">손실 가중치</text>
+<rect x="304" y="124" width="224" height="144" rx="6" fill="var(--soft)" stroke="none" stroke-width="1.5"/>
+<g fill="var(--line)">
+<use href="#unet-boundary-cells" transform="translate(304 124) scale(1)" color="var(--a)"/>
+</g>
+<path d="M140 161Q140 176 138 189T136 222" fill="none" stroke="var(--paper)" stroke-width="6"/>
+<path d="M412 161Q412 176 410 189T408 222" fill="none" stroke="var(--a)" stroke-width="13" opacity=".26"/>
+<path d="M412 161Q412 176 410 189T408 222" fill="none" stroke="var(--a)" stroke-width="6"/>
+<text x="144" y="304" font-size="20" fill="var(--ink)" font-weight="620" text-anchor="middle">두 세포 사이의 배경</text>
+<text x="416" y="304" font-size="20" fill="var(--a)" font-weight="620" text-anchor="middle">경계 오류에 큰 손실</text>
+</g>
+</svg>

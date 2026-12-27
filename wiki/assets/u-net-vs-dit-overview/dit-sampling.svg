@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="763" viewBox="0 0 560 562" role="img" aria-labelledby="dit-sampling-title dit-sampling-desc" id="dit-sampling-root">
+<title id="dit-sampling-title">DiT 추론에서 격자를 갱신하는 과정</title>
+<desc id="dit-sampling-desc">샘플러는 DiT의 예측으로 격자를 반복해서 갱신하고 마지막에 디코더가 이미지를 만든다.</desc>
+<defs>
+      <style>#dit-sampling-root { --paper:#fff;--ink:#182338;--mut:#485970;--line:#a1b2c5;--soft:#eff4f8;--green:#007669;--blue:#414ebe;--a:var(--blue);--tint:#e7eaff }
+      @media(prefers-color-scheme:dark) {
+#dit-sampling-root { --paper:#121823;--ink:#eef4ff;--mut:#bccadd;--line:#60738b;--soft:#202d40;--green:#5eead4;--blue:#a9b7ff;--tint:#282f58 }
+}</style>
+<marker id="dit-sampling-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+<path fill="var(--mut)" d="M0 0L10 5L0 10Z"/>
+</marker>
+<marker id="dit-sampling-focus" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+<path fill="var(--a)" d="M0 0L10 5L0 10Z"/>
+</marker>
+<g id="dit-sampling-bike" stroke-width="5" fill="none" stroke="var(--ink)">
+<circle cx="50" cy="90" r="35"/>
+<circle cx="190" cy="90" r="35"/>
+<path stroke-width="1.3" opacity=".52" d="M15 90h70M50 55v70M25 65l50 50m0-50-50 50M155 90h70M190 55v70M165 65l50 50m0-50-50 50"/>
+<path stroke="currentColor" stroke-width="7" d="M50 90L90 33L111 90ZM90 33L168 29L111 90M190 90L158 10"/>
+<path d="M90 33l-6-16m-13 0h27M149 10h25q14 0 5 12m-68 68 10 14h8"/>
+<circle cx="111" cy="90" r="8" fill="var(--paper)"/>
+</g>
+<pattern id="dit-sampling-noise" width="40" height="40" patternUnits="userSpaceOnUse">
+<rect x="0" y="0" width="40" height="40" rx="0" fill="var(--soft)" stroke="none" stroke-width="1.5"/>
+<path opacity=".8" fill="var(--mut)" d="M4 0h4v4h-4zM12 0h4v4h-4zM20 0h4v4h-4zM0 4h4v4h-4zM8 4h4v4h-4zM24 4h4v4h-4zM32 4h4v4h-4zM36 4h4v4h-4zM32 8h4v4h-4zM0 12h4v4h-4zM20 12h4v4h-4zM4 16h4v4h-4zM24 16h4v4h-4zM28 16h4v4h-4zM4 20h4v4h-4zM28 20h4v4h-4zM0 24h4v4h-4zM12 24h4v4h-4zM20 24h4v4h-4zM32 24h4v4h-4zM16 28h4v4h-4zM28 28h4v4h-4zM32 28h4v4h-4zM4 32h4v4h-4zM8 32h4v4h-4zM36 32h4v4h-4zM0 36h4v4h-4zM4 36h4v4h-4zM36 36h4v4h-4z"/>
+<path opacity=".8" fill="var(--line)" d="M28 0h4v4h-4zM12 8h4v4h-4zM24 8h4v4h-4zM4 12h4v4h-4zM32 12h4v4h-4zM36 12h4v4h-4zM12 16h4v4h-4zM0 20h4v4h-4zM8 20h4v4h-4zM24 20h4v4h-4zM32 20h4v4h-4zM36 20h4v4h-4zM8 24h4v4h-4zM24 24h4v4h-4zM28 24h4v4h-4zM4 28h4v4h-4zM8 28h4v4h-4zM12 28h4v4h-4zM20 28h4v4h-4zM24 28h4v4h-4zM8 36h4v4h-4zM12 36h4v4h-4zM20 36h4v4h-4z"/>
+<path opacity=".8" fill="var(--ink)" d="M16 0h4v4h-4zM32 0h4v4h-4zM36 0h4v4h-4zM4 4h4v4h-4zM12 4h4v4h-4zM20 4h4v4h-4zM28 4h4v4h-4zM4 8h4v4h-4zM8 8h4v4h-4zM12 12h4v4h-4zM0 16h4v4h-4zM16 16h4v4h-4zM20 16h4v4h-4zM36 16h4v4h-4zM12 20h4v4h-4zM16 20h4v4h-4zM20 20h4v4h-4zM16 24h4v4h-4zM36 24h4v4h-4zM0 28h4v4h-4zM36 28h4v4h-4zM0 32h4v4h-4zM12 32h4v4h-4zM16 32h4v4h-4zM20 32h4v4h-4zM24 32h4v4h-4zM28 32h4v4h-4zM16 36h4v4h-4zM32 36h4v4h-4z"/>
+</pattern>
+</defs>
+<rect width="560" height="562" fill="var(--paper)"/>
+<g stroke-linecap="round" stroke-linejoin="round" font-family="Pretendard, Pretendard Variable, Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif">
+<text x="24" y="41" font-size="24" fill="var(--ink)" font-weight="740" text-anchor="start">DiT 추론에서 격자를 갱신하는 과정</text>
+<path d="M24 61H536" fill="none" stroke="var(--line)" stroke-width="1"/>
+<rect x="32" y="116" width="80" height="80" rx="4" fill="url(#dit-sampling-noise)" stroke="var(--mut)" stroke-width="1.5"/>
+<text x="72" y="230" font-size="20" fill="var(--ink)" font-weight="620" text-anchor="middle">무작위 격자</text>
+<path d="M126 156H208" fill="none" stroke="var(--mut)" stroke-width="2" marker-end="url(#dit-sampling-arrow)"/>
+<rect x="226" y="126" width="100" height="11" rx="2" fill="var(--tint)" stroke="var(--a)" stroke-width="1.5"/>
+<rect x="226" y="142" width="100" height="11" rx="2" fill="var(--tint)" stroke="var(--a)" stroke-width="1.5"/>
+<rect x="226" y="158" width="100" height="11" rx="2" fill="var(--a)" stroke="var(--a)" stroke-width="1.5"/>
+<rect x="226" y="174" width="100" height="11" rx="2" fill="var(--tint)" stroke="var(--a)" stroke-width="1.5"/>
+<text x="276" y="106" font-size="19" fill="var(--a)" font-weight="620" text-anchor="middle">시점과 클래스</text>
+<text x="276" y="226" font-size="23" fill="var(--a)" font-weight="720" text-anchor="middle">DiT</text>
+<path d="M340 156H426" fill="none" stroke="var(--mut)" stroke-width="2" marker-end="url(#dit-sampling-arrow)"/>
+<text x="384" y="135" font-size="19" fill="var(--mut)" font-weight="620" text-anchor="middle">예측값</text>
+<rect x="444" y="120" width="72" height="72" rx="2" fill="url(#dit-sampling-noise)" stroke="var(--line)" stroke-width="1.2"/>
+<path d="M456 120v72M468 120v72M480 120v72M492 120v72M504 120v72M444 132h72M444 144h72M444 156h72M444 168h72M444 180h72" fill="none" stroke="var(--line)" stroke-width="1"/>
+<path d="M450 162h12v-12h12v-12H486v12h12v12h12" fill="none" stroke="var(--a)" stroke-width="7"/>
+<text x="480" y="230" font-size="20" fill="var(--ink)" font-weight="620" text-anchor="middle">격자 갱신</text>
+<text x="480" y="102" font-size="20" fill="var(--ink)" font-weight="620" text-anchor="middle">샘플러</text>
+<path d="M450 248V276Q450 284 442 284H284Q276 284 276 276V244" fill="none" stroke="var(--a)" stroke-width="2.6" marker-end="url(#dit-sampling-focus)" stroke-dasharray="5 6"/>
+<text x="265" y="324" font-size="20" fill="var(--a)" font-weight="620" text-anchor="middle">단계가 남으면 새 격자와 다음 시점으로 다시 예측</text>
+<path d="M510 248V392Q510 400 502 400H446" fill="none" stroke="var(--mut)" stroke-width="2" marker-end="url(#dit-sampling-arrow)"/>
+<text x="476" y="372" font-size="19" fill="var(--ink)" font-weight="620" text-anchor="middle">완료</text>
+<rect x="362" y="364" width="72" height="72" rx="2" fill="var(--soft)" stroke="var(--line)" stroke-width="1.2"/>
+<path d="M374 364v72M386 364v72M398 364v72M410 364v72M422 364v72M362 376h72M362 388h72M362 400h72M362 412h72M362 424h72" fill="none" stroke="var(--line)" stroke-width="1"/>
+<path d="M368 406h12v-12h12v-12H404v12h12v12h12" fill="none" stroke="var(--a)" stroke-width="7"/>
+<text x="398" y="469" font-size="20" fill="var(--ink)" font-weight="620" text-anchor="middle">최종 latent</text>
+<path d="M344 400H300" fill="none" stroke="var(--mut)" stroke-width="2" marker-end="url(#dit-sampling-arrow)"/>
+<text x="256" y="407" font-size="21" fill="var(--ink)" font-weight="620" text-anchor="middle">디코더</text>
+<path d="M210 400H168" fill="none" stroke="var(--mut)" stroke-width="2" marker-end="url(#dit-sampling-arrow)"/>
+<use href="#dit-sampling-bike" transform="translate(22 361) scale(0.56)" color="var(--a)"/>
+<text x="88" y="469" font-size="20" fill="var(--ink)" font-weight="620" text-anchor="middle">생성 이미지</text>
+<path d="M24 496H536" fill="none" stroke="var(--line)" stroke-width="1"/>
+<text x="280" y="534" font-size="21" fill="var(--a)" font-weight="620" text-anchor="middle">샘플러는 노이즈와 분산 정보를 사용한다</text>
+</g>
+</svg>

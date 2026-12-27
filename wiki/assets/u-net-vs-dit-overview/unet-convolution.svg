@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="494" viewBox="0 0 560 364" role="img" aria-labelledby="unet-convolution-title unet-convolution-desc" id="unet-convolution-root">
+<title id="unet-convolution-title">U-Net의 3×3 필터가 읽는 범위</title>
+<desc id="unet-convolution-desc">격자의 가로와 세로를 절반으로 줄이면 같은 필터가 더 넓은 영역의 정보를 읽을 수 있다.</desc>
+<defs>
+      <style>#unet-convolution-root { --paper:#fff;--ink:#182338;--mut:#485970;--line:#a1b2c5;--soft:#eff4f8;--green:#007669;--blue:#414ebe;--a:var(--green);--tint:#d5f4ed }
+      @media(prefers-color-scheme:dark) {
+#unet-convolution-root { --paper:#121823;--ink:#eef4ff;--mut:#bccadd;--line:#60738b;--soft:#202d40;--green:#5eead4;--blue:#a9b7ff;--tint:#113f40 }
+}</style>
+<marker id="unet-convolution-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+<path fill="var(--mut)" d="M0 0L10 5L0 10Z"/>
+</marker>
+<g id="unet-convolution-bike" stroke-width="5" fill="none" stroke="var(--ink)">
+<circle cx="50" cy="90" r="35"/>
+<circle cx="190" cy="90" r="35"/>
+<path stroke-width="1.3" opacity=".52" d="M15 90h70M50 55v70M25 65l50 50m0-50-50 50M155 90h70M190 55v70M165 65l50 50m0-50-50 50"/>
+<path stroke="currentColor" stroke-width="7" d="M50 90L90 33L111 90ZM90 33L168 29L111 90M190 90L158 10"/>
+<path d="M90 33l-6-16m-13 0h27M149 10h25q14 0 5 12m-68 68 10 14h8"/>
+<circle cx="111" cy="90" r="8" fill="var(--paper)"/>
+</g>
+</defs>
+<rect width="560" height="364" fill="var(--paper)"/>
+<g stroke-linecap="round" stroke-linejoin="round" font-family="Pretendard, Pretendard Variable, Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif">
+<text x="24" y="41" font-size="24" fill="var(--ink)" font-weight="740" text-anchor="start">U-Net의 3×3 필터가 읽는 범위</text>
+<path d="M24 61H536" fill="none" stroke="var(--line)" stroke-width="1"/>
+<text x="136" y="102" font-size="21" fill="var(--ink)" font-weight="620" text-anchor="middle">원래 격자</text>
+<rect x="24" y="124" width="224" height="128" rx="2" fill="var(--soft)" stroke="var(--line)" stroke-width="1.2"/>
+<path d="M40 124v128M56 124v128M72 124v128M88 124v128M104 124v128M120 124v128M136 124v128M152 124v128M168 124v128M184 124v128M200 124v128M216 124v128M232 124v128M24 140h224M24 156h224M24 172h224M24 188h224M24 204h224M24 220h224M24 236h224" fill="none" stroke="var(--line)" stroke-width="1"/>
+<use href="#unet-convolution-bike" transform="translate(28 124) scale(0.9)" color="var(--a)"/>
+<rect x="168" y="188" width="48" height="48" rx="3" fill="none" stroke="var(--a)" stroke-width="3.4"/>
+<circle cx="192" cy="212" r="5" fill="var(--a)"/>
+<text x="136" y="293" font-size="22" fill="var(--a)" font-weight="620" text-anchor="middle">원래 격자 3×3칸</text>
+<text x="424" y="102" font-size="21" fill="var(--ink)" font-weight="620" text-anchor="middle">해상도를 낮춘 격자</text>
+<rect x="312" y="124" width="224" height="128" rx="2" fill="var(--soft)" stroke="var(--line)" stroke-width="1.2"/>
+<path d="M344 124v128M376 124v128M408 124v128M440 124v128M472 124v128M504 124v128M312 156h224M312 188h224M312 220h224" fill="none" stroke="var(--line)" stroke-width="1"/>
+<use href="#unet-convolution-bike" transform="translate(316 124) scale(0.9)" color="var(--a)"/>
+<rect x="440" y="156" width="96" height="96" rx="3" fill="none" stroke="var(--a)" stroke-width="3.4"/>
+<circle cx="488" cy="204" r="5" fill="var(--a)"/>
+<text x="424" y="293" font-size="22" fill="var(--a)" font-weight="620" text-anchor="middle">원래 격자 6×6칸</text>
+<path d="M259 188H300" fill="none" stroke="var(--mut)" stroke-width="2" marker-end="url(#unet-convolution-arrow)"/>
+<text x="280" y="338" font-size="19" fill="var(--mut)" font-weight="500" text-anchor="middle">한 칸이 대표하는 가로와 세로 길이가 두 배가 된다</text>
+</g>
+</svg>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="632" viewBox="0 0 560 466" role="img" aria-labelledby="dit-adaln-title dit-adaln-desc" id="dit-adaln-root">
+<title id="dit-adaln-title">DiT의 adaLN-Zero가 조건을 반영하는 방법</title>
+<desc id="dit-adaln-desc">시점과 클래스가 정규화와 잔차 경로를 조절하며 초기에는 새로 계산한 값에 0을 곱한다.</desc>
+<defs>
+      <style>#dit-adaln-root { --paper:#fff;--ink:#182338;--mut:#485970;--line:#a1b2c5;--soft:#eff4f8;--green:#007669;--blue:#414ebe;--a:var(--blue);--tint:#e7eaff }
+      @media(prefers-color-scheme:dark) {
+#dit-adaln-root { --paper:#121823;--ink:#eef4ff;--mut:#bccadd;--line:#60738b;--soft:#202d40;--green:#5eead4;--blue:#a9b7ff;--tint:#282f58 }
+}</style>
+<marker id="dit-adaln-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+<path fill="var(--mut)" d="M0 0L10 5L0 10Z"/>
+</marker>
+<marker id="dit-adaln-focus" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+<path fill="var(--a)" d="M0 0L10 5L0 10Z"/>
+</marker>
+</defs>
+<rect width="560" height="466" fill="var(--paper)"/>
+<g stroke-linecap="round" stroke-linejoin="round" font-family="Pretendard, Pretendard Variable, Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif">
+<text x="24" y="41" font-size="24" fill="var(--ink)" font-weight="740" text-anchor="start">DiT의 adaLN-Zero가 조건을 반영하는 방법</text>
+<path d="M24 61H536" fill="none" stroke="var(--line)" stroke-width="1"/>
+<text x="280" y="100" font-size="22" fill="var(--a)" font-weight="620" text-anchor="middle">시점과 클래스</text>
+<path d="M280 114V146" fill="none" stroke="var(--a)" stroke-width="2.6" marker-end="url(#dit-adaln-focus)"/>
+<rect x="128" y="154" width="304" height="54" rx="6" fill="var(--tint)" stroke="var(--a)" stroke-width="1.5"/>
+<text x="280" y="189" font-size="21" fill="var(--a)" font-weight="620" text-anchor="middle">크기와 기준점, 계수 결정</text>
+<path d="M204 218V236Q204 244 196 244H156Q148 244 148 252V272" fill="none" stroke="var(--a)" stroke-width="2.6" marker-end="url(#dit-adaln-focus)"/>
+<path d="M356 218V236Q356 244 364 244H396Q404 244 404 252V272" fill="none" stroke="var(--a)" stroke-width="2.6" marker-end="url(#dit-adaln-focus)"/>
+<text x="44" y="310" font-size="21" fill="var(--ink)" font-weight="620" text-anchor="middle">입력</text>
+<path d="M74 303H94" fill="none" stroke="var(--mut)" stroke-width="2" marker-end="url(#dit-adaln-arrow)"/>
+<text x="152" y="310" font-size="19" fill="var(--ink)" font-weight="620" text-anchor="middle">정규화 조절</text>
+<path d="M210 303H232" fill="none" stroke="var(--mut)" stroke-width="2" marker-end="url(#dit-adaln-arrow)"/>
+<text x="288" y="310" font-size="20" fill="var(--ink)" font-weight="620" text-anchor="middle">attention</text>
+<path d="M345 303H369" fill="none" stroke="var(--mut)" stroke-width="2" marker-end="url(#dit-adaln-arrow)"/>
+<text x="404" y="310" font-size="20" fill="var(--ink)" font-weight="620" text-anchor="middle">× 계수</text>
+<path d="M445 303H478" fill="none" stroke="var(--mut)" stroke-width="2" marker-end="url(#dit-adaln-arrow)"/>
+<path d="M44 326V360Q44 368 52 368H496Q504 368 504 360V330" fill="none" stroke="var(--mut)" stroke-width="2" marker-end="url(#dit-adaln-arrow)"/>
+<text x="272" y="356" font-size="19" fill="var(--mut)" font-weight="620" text-anchor="middle">입력 그대로 전달</text>
+<circle cx="504" cy="303" r="18" fill="var(--ink)"/>
+<text x="504" y="310" font-size="22" fill="var(--paper)" font-weight="620" text-anchor="middle">+</text>
+<path d="M530 303H548" fill="none" stroke="var(--mut)" stroke-width="2" marker-end="url(#dit-adaln-arrow)"/>
+<path d="M24 398H536" fill="none" stroke="var(--line)" stroke-width="1"/>
+<text x="280" y="437" font-size="22" fill="var(--a)" font-weight="620" text-anchor="middle">초기 계수는 0이므로 출력은 입력과 같다</text>
+</g>
+</svg>

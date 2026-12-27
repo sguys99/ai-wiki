@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="803" viewBox="0 0 560 592" role="img" aria-labelledby="dit-architecture-title dit-architecture-desc" id="dit-architecture-root">
+<title id="dit-architecture-title">DiT-XL/2는 패치 하나를 토큰 하나로 바꾼다</title>
+<desc id="dit-architecture-desc">32×32 격자를 2×2 패치로 나눈 뒤 토큰 256개를 28개 블록에서 처리하고 위치별 예측을 복원한다.</desc>
+<defs>
+      <style>#dit-architecture-root { --paper:#fff;--ink:#182338;--mut:#485970;--line:#a1b2c5;--soft:#eff4f8;--green:#007669;--blue:#414ebe;--a:var(--blue);--tint:#e7eaff }
+      @media(prefers-color-scheme:dark) {
+#dit-architecture-root { --paper:#121823;--ink:#eef4ff;--mut:#bccadd;--line:#60738b;--soft:#202d40;--green:#5eead4;--blue:#a9b7ff;--tint:#282f58 }
+}</style>
+<marker id="dit-architecture-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+<path fill="var(--mut)" d="M0 0L10 5L0 10Z"/>
+</marker>
+<marker id="dit-architecture-focus" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+<path fill="var(--a)" d="M0 0L10 5L0 10Z"/>
+</marker>
+</defs>
+<rect width="560" height="592" fill="var(--paper)"/>
+<g stroke-linecap="round" stroke-linejoin="round" font-family="Pretendard, Pretendard Variable, Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif">
+<text x="24" y="41" font-size="24" fill="var(--ink)" font-weight="740" text-anchor="start">DiT-XL/2는 패치 하나를 토큰 하나로 바꾼다</text>
+<path d="M24 61H536" fill="none" stroke="var(--line)" stroke-width="1"/>
+<text x="88" y="104" font-size="21" fill="var(--ink)" font-weight="620" text-anchor="middle">입력 격자</text>
+<text x="280" y="104" font-size="21" fill="var(--ink)" font-weight="620" text-anchor="middle">패치 분할</text>
+<text x="472" y="104" font-size="21" fill="var(--ink)" font-weight="620" text-anchor="middle">위치 추가</text>
+<rect x="40" y="124" width="96" height="96" rx="2" fill="var(--soft)" stroke="var(--line)" stroke-width="1.2"/>
+<path d="M52 124v96M64 124v96M76 124v96M88 124v96M100 124v96M112 124v96M124 124v96M40 136h96M40 148h96M40 160h96M40 172h96M40 184h96M40 196h96M40 208h96" fill="none" stroke="var(--line)" stroke-width="1"/>
+<rect x="64" y="148" width="24" height="24" rx="1" fill="none" stroke="var(--a)" stroke-width="2.5"/>
+<path d="M152 172H210" fill="none" stroke="var(--mut)" stroke-width="2" marker-end="url(#dit-architecture-arrow)"/>
+<rect x="232" y="124" width="96" height="96" rx="2" fill="var(--tint)" stroke="var(--a)" stroke-width="1.2"/>
+<path d="M256 124v96M280 124v96M304 124v96M232 148h96M232 172h96M232 196h96" fill="none" stroke="var(--a)" stroke-width="1"/>
+<rect x="256" y="148" width="24" height="24" rx="0" fill="var(--a)" stroke="none" stroke-width="1.5"/>
+<path d="M344 172H402" fill="none" stroke="var(--mut)" stroke-width="2" marker-end="url(#dit-architecture-arrow)"/>
+<rect x="424" y="126" width="96" height="18" rx="3" fill="var(--tint)" stroke="var(--a)" stroke-width="1.5"/>
+<rect x="424" y="150" width="96" height="18" rx="3" fill="var(--a)" stroke="var(--a)" stroke-width="1.5"/>
+<rect x="424" y="174" width="96" height="18" rx="3" fill="var(--tint)" stroke="var(--a)" stroke-width="1.5"/>
+<rect x="424" y="198" width="96" height="18" rx="3" fill="var(--tint)" stroke="var(--a)" stroke-width="1.5"/>
+<text x="88" y="252" font-size="19" fill="var(--mut)" font-weight="500" text-anchor="middle">32×32×4</text>
+<text x="280" y="252" font-size="19" fill="var(--mut)" font-weight="500" text-anchor="middle">2×2칸씩 묶기</text>
+<text x="472" y="252" font-size="19" fill="var(--mut)" font-weight="500" text-anchor="middle">토큰 256개</text>
+<path d="M472 268V294Q472 302 464 302H288Q280 302 280 310V330" fill="none" stroke="var(--mut)" stroke-width="2" marker-end="url(#dit-architecture-arrow)"/>
+<text x="112" y="314" font-size="20" fill="var(--a)" font-weight="620" text-anchor="middle">시점과 클래스</text>
+<path d="M112 324V341" fill="none" stroke="var(--a)" stroke-width="2.6" marker-end="url(#dit-architecture-focus)"/>
+<rect x="32" y="348" width="496" height="76" rx="7" fill="var(--tint)" stroke="var(--a)" stroke-width="1.5"/>
+<text x="280" y="380" font-size="23" fill="var(--a)" font-weight="740" text-anchor="middle">Transformer 블록 28개</text>
+<text x="280" y="409" font-size="20" fill="var(--ink)" font-weight="620" text-anchor="middle">모든 블록에서 토큰 256개 유지</text>
+<path d="M280 432V466" fill="none" stroke="var(--mut)" stroke-width="2" marker-end="url(#dit-architecture-arrow)"/>
+<text x="280" y="497" font-size="21" fill="var(--ink)" font-weight="620" text-anchor="middle">패치별 예측을 원래 자리에 배치</text>
+<text x="280" y="533" font-size="23" fill="var(--a)" font-weight="760" text-anchor="middle">32×32×8</text>
+<text x="280" y="564" font-size="19" fill="var(--mut)" font-weight="500" text-anchor="middle">노이즈 4채널과 분산 정보 4채널</text>
+</g>
+</svg>
