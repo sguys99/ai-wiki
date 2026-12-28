@@ -1,0 +1,294 @@
+---
+title: "How Claude Code works"
+type: article
+year: 2026
+category: agents
+raw_path: raw/articles/anthropic-2026-how-claude-code-works.md
+raw_filename: "anthropic-2026-how-claude-code-works.md"
+source_collection: external
+author: "Anthropic"
+url: "https://code.claude.com/docs/en/how-claude-code-works#the-agentic-loop"
+publisher: "code.claude.com"
+fetched_at: "2026-12-28T14:54:25+0900"
+extractor_tier: "chrome"
+tags: []
+figures:
+  - id: fig01
+    file: assets/anthropic-2026-how-claude-code-works/page-full.png
+    raw: raw/articles/anthropic-2026-how-claude-code-works-figures/page-full.png
+    caption: "전체 페이지 스크린샷"
+    strategy: screenshot
+    curated: false
+  - id: fig02
+    file: assets/anthropic-2026-how-claude-code-works/crop01.png
+    raw: raw/articles/anthropic-2026-how-claude-code-works-figures/crop01.png
+    caption: "도식 영역 크롭"
+    strategy: crop
+    curated: false
+  - id: fig03
+    file: assets/anthropic-2026-how-claude-code-works/crop02.png
+    raw: raw/articles/anthropic-2026-how-claude-code-works-figures/crop02.png
+    caption: "도식 영역 크롭"
+    strategy: crop
+    curated: false
+  - id: fig04
+    file: assets/anthropic-2026-how-claude-code-works/fig04.svg
+    raw: raw/articles/anthropic-2026-how-claude-code-works-figures/fig04.svg
+    caption: "Diagram of the agentic loop: Your prompt leads to Claude gathering context, taking action, verifying results, and repeating until task complete. You can interrupt at any point."
+    strategy: fetched
+    curated: false
+  - id: fig05
+    file: assets/anthropic-2026-how-claude-code-works/fig05.svg
+    raw: raw/articles/anthropic-2026-how-claude-code-works-figures/fig05.svg
+    caption: "Diagram of the agentic loop: Your prompt leads to Claude gathering context, taking action, verifying results, and repeating until task complete. You can interrupt at any point."
+    strategy: fetched
+    curated: false
+  - id: fig06
+    file: assets/anthropic-2026-how-claude-code-works/fig06.svg
+    raw: raw/articles/anthropic-2026-how-claude-code-works-figures/fig06.svg
+    caption: "Diagram of session continuity: resume continues the same session, fork creates a new branch with a new ID."
+    strategy: fetched
+    curated: false
+  - id: fig07
+    file: assets/anthropic-2026-how-claude-code-works/fig07.svg
+    raw: raw/articles/anthropic-2026-how-claude-code-works-figures/fig07.svg
+    caption: "Diagram of session continuity: resume continues the same session, fork creates a new branch with a new ID."
+    strategy: fetched
+    curated: false
+---
+
+> 수집 메모 — `scripts/fetch_article.py` 가 사용자의 명시적 URL 지시에 따라 가져왔다 (CLAUDE.md rule #1 의 자료 수집 예외). 추출 tier: `chrome`. 본문은 원문 그대로이며 요약·번역·윤문하지 않았다.
+> `category` 는 임시값이므로 Step 3 에서 확정할 것.
+
+---
+
+Core concepts
+
+# How Claude Code works
+
+Understand the agentic loop, built-in tools, and how Claude Code interacts with your project.
+
+Claude Code is an agentic assistant that runs in your terminal. While it excels at coding, it can help with anything you can do from the command line: writing docs, running builds, searching files, researching topics, and more.
+
+This guide covers the core architecture, built-in capabilities, and [tips for working effectively](#work-effectively-with-claude-code). For step-by-step walkthroughs, see [Common workflows](/docs/en/common-workflows). For extensibility features like skills, MCP, and hooks, see [Extend Claude Code](/docs/en/features-overview).
+
+## The agentic loop
+
+When you give Claude a task, it works through three phases: gather context, take action, and verify results. These phases blend together. Claude uses tools throughout, whether searching files to understand your code, editing to make changes, or running tests to check its work.
+
+![Diagram of the agentic loop: Your prompt leads to Claude gathering context, taking action, verifying results, and repeating until task complete. You can interrupt at any point.](https://mintcdn.com/claude-code/gL7ZNMqlDOLl_1GR/images/agentic-loop.svg?fit=max&auto=format&n=gL7ZNMqlDOLl_1GR&q=85&s=dfb74e217ab2560761b3813e66d2998f)
+
+![Diagram of the agentic loop: Your prompt leads to Claude gathering context, taking action, verifying results, and repeating until task complete. You can interrupt at any point.](https://mintcdn.com/claude-code/_xqph1dUOslCOwsj/images/agentic-loop-dark.svg?fit=max&auto=format&n=_xqph1dUOslCOwsj&q=85&s=75e1d55ed76857a952f9a2dffbab02df)
+
+The loop adapts to what you ask. A question about your codebase might only need context gathering. A bug fix cycles through all three phases repeatedly. A refactor might involve extensive verification. Claude decides what each step requires based on what it learned from the previous step, chaining dozens of actions together and course-correcting along the way.
+
+You’re part of this loop too. You can interrupt at any point to steer Claude in a different direction, provide additional context, or ask it to try a different approach.
+
+The agentic loop is powered by two components: [models](#models) that reason and [tools](#tools) that act. Claude Code is the layer around the model that provides the tools and manages the context the model sees. This surrounding layer is what the term agentic harness refers to.
+
+### Models
+
+Claude Code uses [Claude models](https://platform.claude.com/docs/en/models/overview) to understand your code and reason about tasks. Claude can read code in any language, understand how components connect, and figure out what needs to change to accomplish your goal. For complex tasks, it breaks work into steps, executes them, and adjusts based on what it learns.
+
+When this guide says “Claude chooses” or “Claude decides,” it’s referring to the Claude model. To change or configure models, see [Model configuration](/docs/en/model-config).
+
+### Tools
+
+Tools are what make Claude Code agentic. Without tools, Claude can only respond with text. With tools, Claude can act: read your code, edit files, run commands, search the web, and interact with external services. Each tool use returns information that feeds back into the loop, informing Claude’s next decision.
+
+The built-in tools generally fall into five categories, each representing a different kind of agency.
+
+| Category | What Claude can do |
+| --- | --- |
+| File operations | Read files, edit code, create new files, rename and reorganize |
+| Search | Find files by pattern, search content with regex, explore codebases |
+| Execution | Run shell commands, start servers, run tests, use git |
+| Web | Search the web, fetch documentation, look up error messages |
+| Code intelligence | See type errors and warnings after edits, jump to definitions, find references (requires [code intelligence plugins](/docs/en/plugins/code-intelligence)) |
+
+These are the primary capabilities. Claude also has tools for spawning subagents, asking you questions, and other orchestration tasks. See [Tools available to Claude](/docs/en/tools-reference) for the complete list.
+
+Claude chooses which tools to use based on your prompt and what it learns along the way. When you say “fix the failing tests,” Claude might:
+
+- Run the test suite to see what’s failing
+- Read the error output
+- Search for the relevant source files
+- Read those files to understand the code
+- Edit the files to fix the issue
+- Run the tests again to verify
+
+Each tool use gives Claude new information that informs the next step. This is the agentic loop in action.
+
+Extending the base capabilities: The built-in tools are the foundation. You can extend what Claude knows with [skills](/docs/en/skills), connect to external services with [MCP](/docs/en/mcp), automate workflows with [hooks](/docs/en/hooks), and offload tasks to [subagents](/docs/en/sub-agents). These extensions form a layer on top of the core agentic loop. See [Extend Claude Code](/docs/en/features-overview) for guidance on choosing the right extension for your needs.
+
+## What Claude can access
+
+When you run claude in a directory, Claude Code gains access to:
+
+- Your project. Files in your directory and subdirectories, plus files elsewhere, depending on your [permission mode](/docs/en/permission-modes).
+- Your terminal. Any command you could run: build tools, git, package managers, system utilities, scripts. If you can do it from the command line, Claude can too.
+- Your git state. Current branch, uncommitted changes, and recent commit history.
+- Your [CLAUDE.md](/docs/en/memory). A markdown file where you store project-specific instructions, conventions, and context that Claude should know every session. If your repository has an AGENTS.md for other coding agents, Claude [can read that](/docs/en/memory#agents-md) in place of a CLAUDE.md.
+- [Auto memory](/docs/en/memory#auto-memory). Learnings Claude saves automatically as you work, like your preferences. The first 200 lines or 25KB of MEMORY.md, whichever comes first, load at session start while auto memory is on.
+- Extensions you configure.[MCP servers](/docs/en/mcp) for external services, [skills](/docs/en/skills) for workflows, [subagents](/docs/en/sub-agents) for delegated work, and [Claude in Chrome](/docs/en/chrome) for browser interaction.
+
+Because Claude sees your whole project, it can work across it. When you ask Claude to “fix the authentication bug,” it searches for relevant files, reads multiple files to understand context, makes coordinated edits across them, runs tests to verify the fix, and commits the changes if you ask. This is different from inline code assistants that only see the current file.
+
+## Environments and interfaces
+
+An execution environment is the machine where Claude edits files and runs commands. An interface is where you send Claude prompts and see its work, such as the terminal or the desktop app.
+
+### Execution environments
+
+Claude Code can run in these environments, each with different tradeoffs for where your code executes.
+
+| Environment | Where code runs | Use case |
+| --- | --- | --- |
+| Local | Your machine | Default. Full access to your files, tools, and environment |
+| Cloud | Anthropic-managed VMs, or [self-hosted environments](/docs/en/self-hosted-environments) your organization operates | Offload tasks, work on repos you don’t have locally |
+| SSH | A remote machine that you can log in to over SSH, such as a dev box or your own VM | Work on the code on that machine from the desktop app, in an [SSH session](/docs/en/desktop-ssh) |
+| Remote Control | Your machine, controlled from a browser | Use the web UI while execution and your files stay local |
+
+### Interfaces
+
+You can access Claude Code through the terminal, the [desktop app](/docs/en/desktop), [IDE extensions](/docs/en/vs-code), [claude.ai/code](https://claude.ai/code), [Remote Control](/docs/en/remote-control), and [CI/CD pipelines](/docs/en/github-actions). See [Use Claude Code everywhere](/docs/en/overview#use-claude-code-everywhere) for the list.
+
+## Work with sessions
+
+Claude Code saves your conversation locally as you work. Each message, tool use, and result is written to a plaintext JSONL file under ~/.claude/projects/, which enables [rewinding](#undo-changes-with-checkpoints), [resuming, and forking](#resume-or-fork-sessions) sessions. Claude Code also snapshots the files Claude edits. For paths, retention, and how to clear this data, see [application data in ~/.claude](/docs/en/claude-directory#application-data).
+
+Sessions are independent. Each new session starts with a fresh context window, without the conversation history from previous sessions. Claude can persist learnings across sessions using [auto memory](/docs/en/memory#auto-memory), and you can add your own persistent instructions in [CLAUDE.md](/docs/en/memory).
+
+### Work across branches
+
+Each Claude Code conversation is a session tied to your current directory. The /resume picker shows sessions from the current worktree by default, with keyboard shortcuts to widen the list to other worktrees or projects. See [Manage sessions](/docs/en/sessions#use-the-session-picker) for the full list of picker shortcuts and how name resolution works.
+
+Claude sees your current branch’s files. When you switch branches, Claude sees the new branch’s files, but your conversation history stays the same.
+
+Since sessions are tied to directories, you can run parallel Claude sessions by using [git worktrees](/docs/en/worktrees), which create separate directories for individual branches.
+
+### Resume or fork sessions
+
+Resuming a session with claude --continue or claude --resume reopens it under the same session ID and appends new messages to the existing conversation. Forking with --fork-session or /branch copies the history into a new session ID, leaving the original unchanged.
+
+![Diagram of session continuity: resume continues the same session, fork creates a new branch with a new ID.](https://mintcdn.com/claude-code/YB7cfQ3GGHWloF2k/images/session-continuity.svg?fit=max&auto=format&n=YB7cfQ3GGHWloF2k&q=85&s=958e2fd66c1ea78c8f6f0c3125ffe986)
+
+![Diagram of session continuity: resume continues the same session, fork creates a new branch with a new ID.](https://mintcdn.com/claude-code/_xqph1dUOslCOwsj/images/session-continuity-dark.svg?fit=max&auto=format&n=_xqph1dUOslCOwsj&q=85&s=886a384bce8298594e43f124617ea665)
+
+For the resume flags, the /resume picker, naming, and what happens when the same session is open in two terminals, see [Manage sessions](/docs/en/sessions).
+
+### The context window
+
+Claude’s context window holds your conversation history, file contents, command outputs, [CLAUDE.md](/docs/en/memory), [auto memory](/docs/en/memory#auto-memory), loaded skills, and system instructions. As you work, context fills up. Claude compacts automatically, but instructions from early in the conversation can get lost. Put persistent rules in CLAUDE.md, and run /context to see what’s using space.
+
+For an interactive walkthrough of what loads and when, see [Explore the context window](/docs/en/context-window).
+
+#### Context Claude Code adds on its own
+
+If Claude follows a rule you didn’t write, such as adding a Co-Authored-By trailer to a commit, the rule may have come from a [system reminder](/docs/en/glossary#system-reminder). As you work, Claude Code adds its own context to the conversation alongside your messages:
+
+- Your CLAUDE.md files
+- The instructions of your [output style](/docs/en/output-styles)
+- A note that a file Claude edited earlier has since changed on disk
+- The commit and pull request attribution lines
+
+To change or remove the attribution lines, set [attribution](/docs/en/settings-reference#attribution). To remove Claude Code’s built-in commit and pull request instructions, set [includeGitInstructions](/docs/en/settings-reference#includegitinstructions) to false. For the other switches, see [Turn off the context your agent replaces](/docs/en/agent-sdk/modifying-system-prompts#turn-off-the-context-your-agent-replaces).
+
+#### When context fills up
+
+Claude Code manages context automatically as you approach the [auto-compact window](/docs/en/model-config#context-window-and-auto-compaction). It compacts the conversation into a summary. The summary keeps your requests and key code snippets, but detailed instructions from early in the conversation may be lost. Put persistent rules in CLAUDE.md.
+
+To control what’s preserved during compaction, add a “Compact Instructions” section to CLAUDE.md or run /compact with a focus (like /compact focus on the API changes).
+
+If a single file or tool output is so large that context refills immediately after each summary, Claude Code stops auto-compacting after a few attempts and shows an error instead of looping. See [Auto-compaction stops with a thrashing error](/docs/en/troubleshooting#auto-compaction-stops-with-a-thrashing-error) for recovery steps.
+
+Run /context to see what’s using space. MCP tool definitions are deferred by default and loaded on demand via [tool search](/docs/en/mcp#scale-with-mcp-tool-search), so only tool names and server instructions consume context until Claude uses a specific tool.
+
+#### Manage context with skills and subagents
+
+Beyond compaction, you can use other features to control what loads into context.
+
+[Skills](/docs/en/skills) load on demand. Claude sees skill descriptions at session start, but the full content only loads when a skill is used. For skills you invoke manually, set disable-model-invocation: true to keep descriptions out of context until you need them. For skills you didn’t write, use [skillOverrides](/docs/en/skills#override-skill-visibility-from-settings) to do the same from settings.
+
+[Subagents](/docs/en/sub-agents) work in their own context window. A subagent starts fresh unless it’s a [fork](/docs/en/sub-agents#fork-the-current-conversation), which starts with a copy of your conversation so far. Either way, the subagent’s tool calls stay out of your context, and Claude gets back a summary when the subagent finishes.
+
+See [context costs](/docs/en/features-overview#understand-context-costs) for what each feature costs, and [reduce token usage](/docs/en/costs#reduce-token-usage) for tips on managing context.
+
+## Stay safe with checkpoints and permissions
+
+Claude has two safety mechanisms: checkpoints let you undo file changes, and permissions control what Claude can do without asking.
+
+### Undo changes with checkpoints
+
+Claude Code snapshots the files Claude edits so you can restore those files. See [checkpoint limitations](/docs/en/checkpointing#limitations). If something goes wrong, press Esc twice to rewind to a previous state, or ask Claude to undo.
+
+Checkpoints are separate from git and remain available when you resume a conversation. They only cover file changes, and a restore [skips symlinked and hard-linked files](/docs/en/checkpointing#symlinked-and-hard-linked-paths-not-restored). Actions that affect remote systems (databases, APIs, deployments) can’t be checkpointed. You control those with your permission mode and permission rules.
+
+### Control what Claude can do
+
+Choose a [permission mode](/docs/en/permission-modes#switch-permission-modes) to set what Claude can do without asking you:
+
+- Auto: a classifier reviews most actions in the background and blocks the risky ones instead of asking you. With Claude Code v2.1.283 or later, it’s the [built-in starting permission mode](/docs/en/permission-modes#which-mode-a-session-starts-in) for interactive terminal and VS Code sessions. On earlier versions, it’s the built-in starting permission mode only on Pro, Max, Ultra, and Team plans.
+- Manual: Claude asks before file edits and shell commands
+- Accept edits: Claude edits files and runs common filesystem commands like mkdir without asking, and outside a cloud session still asks for other commands that aren’t read-only
+- Plan: Claude explores and proposes a plan before starting the work
+
+You can also allow specific commands in .claude/settings.json so Claude doesn’t ask each time. This is useful for trusted commands like npm test or git status. Settings can be scoped from organization-wide policies down to personal preferences. See [Permissions](/docs/en/permissions) for details.
+
+---
+
+## Work effectively with Claude Code
+
+These tips help you get better results from Claude Code. For more on specific prompts, verification, and the rules worth enforcing rather than prompting for, see [Best practices](/docs/en/best-practices).
+
+### Ask Claude Code for help
+
+Claude Code can teach you how to use it. Ask questions like “how do I set up hooks?” or “what’s the best way to structure my CLAUDE.md?” and Claude will explain.
+
+Built-in commands also guide you through setup:
+
+- /init generates a starter CLAUDE.md for your project
+- /doctor runs a setup checkup that diagnoses installation and configuration issues and can fix them
+
+### It’s a conversation
+
+Claude Code is conversational, so start with what you want, then refine:
+
+```
+Fix the login bug
+```
+
+[Claude investigates, tries something]
+
+```
+That's not quite right. The issue is in the session handling.
+```
+
+[Claude adjusts approach]
+
+When the first attempt isn’t right, you don’t start over. You iterate.
+
+#### Interrupt and steer
+
+You can redirect Claude at any point without starting over. Do either of these:
+
+- Press Esc to stop Claude immediately. The running tool call is canceled and Claude waits for your next instruction. If you have messages queued, Claude Code [sends them next](/docs/en/interactive-mode#queue-messages-while-claude-works).
+- Type a correction and press Enter without stopping Claude. The message shows as queued in the conversation. If Claude is running tool calls, it reads the message as soon as those calls finish, within the same turn, and adjusts before its next step. [Queue messages while Claude works](/docs/en/interactive-mode#queue-messages-while-claude-works) covers when other queued entries are sent.
+
+### Delegate, don’t dictate
+
+Think of delegating to a capable colleague. Give context and direction, then trust Claude to figure out the details:
+
+```
+The checkout flow is broken for users with expired cards.
+
+The relevant code is in src/payments/. Can you investigate and fix it?
+```
+
+You don’t need to specify which files to read or what commands to run. Claude figures that out.
+
+## What’s next
+
+[Extend with features Add skills and MCP connections](/docs/en/features-overview)
+
+[Common workflows Step-by-step guides for typical tasks](/docs/en/common-workflows)

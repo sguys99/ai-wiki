@@ -1,0 +1,39 @@
+{
+  "title": "테스트 오류가 다음 검색을 정한다",
+  "summary": "실행 도구가 오류를 돌려주면 모델은 그 단서를 바탕으로 관련 파일을 찾는다.",
+  "reference": "Anthropic, 「Tools」의 테스트 수정 예시 재구성",
+  "layout": "interaction",
+  "actors": [
+    {
+      "label": "사용자",
+      "icon": "document",
+      "detail": "오류 수정 요청",
+      "evidence": "사용자가 실패한 테스트를 고쳐 달라고 요청하면"
+    },
+    {
+      "label": "Claude 모델",
+      "icon": "plan",
+      "detail": "테스트 실행 선택",
+      "evidence": "Claude 모델이 먼저 테스트 실행을 선택할 수 있다"
+    },
+    {
+      "label": "실행 도구",
+      "icon": "review",
+      "detail": "테스트 수행",
+      "evidence": "실행 도구가 테스트를 수행하고 오류 출력을 반환한다"
+    }
+  ],
+  "messages": [
+    "요청",
+    "명령"
+  ],
+  "revision": {
+    "icon": "document",
+    "detail": "관련 파일 검색 결정"
+  },
+  "feedback": {
+    "to": 2,
+    "label": "실패한 테스트의 오류 메시지",
+    "evidence": "모델은 오류 출력을 읽고 관련 소스 파일을 검색한다"
+  }
+}

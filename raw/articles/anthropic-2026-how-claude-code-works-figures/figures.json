@@ -1,0 +1,74 @@
+[
+  {
+    "id": "fig01",
+    "file": "assets/anthropic-2026-how-claude-code-works/page-full.png",
+    "raw": "raw/articles/anthropic-2026-how-claude-code-works-figures/page-full.png",
+    "caption": "전체 페이지 스크린샷",
+    "strategy": "screenshot",
+    "curated": false
+  },
+  {
+    "id": "fig02",
+    "file": "assets/anthropic-2026-how-claude-code-works/crop01.png",
+    "raw": "raw/articles/anthropic-2026-how-claude-code-works-figures/crop01.png",
+    "caption": "도식 영역 크롭",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig03",
+    "file": "assets/anthropic-2026-how-claude-code-works/crop02.png",
+    "raw": "raw/articles/anthropic-2026-how-claude-code-works-figures/crop02.png",
+    "caption": "도식 영역 크롭",
+    "strategy": "crop",
+    "curated": false
+  },
+  {
+    "id": "fig04",
+    "file": "assets/anthropic-2026-how-claude-code-works/fig04.svg",
+    "raw": "raw/articles/anthropic-2026-how-claude-code-works-figures/fig04.svg",
+    "caption": "Diagram of the agentic loop: Your prompt leads to Claude gathering context, taking action, verifying results, and repeating until task complete. You can interrupt at any point.",
+    "source_url": "https://mintcdn.com/claude-code/gL7ZNMqlDOLl_1GR/images/agentic-loop.svg?fit=max&auto=format&n=gL7ZNMqlDOLl_1GR&q=85&s=dfb74e217ab2560761b3813e66d2998f",
+    "bytes": 3079,
+    "width": 720,
+    "height": 280,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig05",
+    "file": "assets/anthropic-2026-how-claude-code-works/fig05.svg",
+    "raw": "raw/articles/anthropic-2026-how-claude-code-works-figures/fig05.svg",
+    "caption": "Diagram of the agentic loop: Your prompt leads to Claude gathering context, taking action, verifying results, and repeating until task complete. You can interrupt at any point.",
+    "source_url": "https://mintcdn.com/claude-code/_xqph1dUOslCOwsj/images/agentic-loop-dark.svg?fit=max&auto=format&n=_xqph1dUOslCOwsj&q=85&s=75e1d55ed76857a952f9a2dffbab02df",
+    "bytes": 3079,
+    "width": 720,
+    "height": 280,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig06",
+    "file": "assets/anthropic-2026-how-claude-code-works/fig06.svg",
+    "raw": "raw/articles/anthropic-2026-how-claude-code-works-figures/fig06.svg",
+    "caption": "Diagram of session continuity: resume continues the same session, fork creates a new branch with a new ID.",
+    "source_url": "https://mintcdn.com/claude-code/YB7cfQ3GGHWloF2k/images/session-continuity.svg?fit=max&auto=format&n=YB7cfQ3GGHWloF2k&q=85&s=958e2fd66c1ea78c8f6f0c3125ffe986",
+    "bytes": 3183,
+    "width": 560,
+    "height": 280,
+    "strategy": "fetched",
+    "curated": false
+  },
+  {
+    "id": "fig07",
+    "file": "assets/anthropic-2026-how-claude-code-works/fig07.svg",
+    "raw": "raw/articles/anthropic-2026-how-claude-code-works-figures/fig07.svg",
+    "caption": "Diagram of session continuity: resume continues the same session, fork creates a new branch with a new ID.",
+    "source_url": "https://mintcdn.com/claude-code/_xqph1dUOslCOwsj/images/session-continuity-dark.svg?fit=max&auto=format&n=_xqph1dUOslCOwsj&q=85&s=886a384bce8298594e43f124617ea665",
+    "bytes": 3183,
+    "width": 560,
+    "height": 280,
+    "strategy": "fetched",
+    "curated": false
+  }
+]

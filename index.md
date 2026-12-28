@@ -348,6 +348,7 @@ Agentic 시스템, tool use, planning, LangGraph 등.
 - [[agents/yu-2026-dm-call-decision-model-guided-function-calling|DM-Call (paper + repo)]]: 함수 호출 후보를 schema check와 decision model의 두 질문으로 검증하고 거부 이력을 feedback으로 되돌려 수정한다. MIT (2026, paper)
 - [[agents/orkas-ai-orkas|Orkas (repo)]]: Commander가 목표를 할 일로 나눠 내장 전문 에이전트 16개와 Claude Code, Codex 등 CLI 에이전트에 위임하는 local-first 멀티에이전트 데스크톱 앱. MIT (2026, repo)
 - [[agents/jakeschincariol-instagram-agent-skill|The Instagram agent skill (repo)]]: Reel 대본, 캡션, DM 등 Instagram 운영을 Claude 스킬 13개로 나누고 hook 점수기, humanizer 등 로컬 도구로 잰다. 게시는 사람이 직접. MIT (2026, repo)
+- [[agents/anthropic-2026-how-claude-code-works|How Claude Code works (Anthropic)]]: 실패한 테스트를 고치는 예로 실행 결과가 다음 판단에 쓰이는 과정을 설명하고 세션 분기, 컨텍스트 관리, 권한과 복원 범위를 비교한다 (2026, article)
 
 ## Evaluations (evaluations)
 
