@@ -20,6 +20,7 @@
 
 Vector DB, RAG 인프라, embedding store (pgvector, Qdrant, Weaviate 등).
 
+- [[database/infiniflow-ragflow|RAGFlow]]: 문서나 데이터셋을 위키와 연표 등으로 정리하는 오픈소스 RAG 엔진이다. 복잡한 질문은 필요에 따라 나눠 검색하고 답변의 근거를 원문에서 확인할 수 있다 (2026, repo)
 - [[database/deeplethe-utopia|Utopia]]: 기업 문서에서 사실의 유효 시점과 시스템이 알게 된 시점을 따로 기록한다. 특정 날짜의 계약 조건과 근거 문장, 정정 이력을 함께 조회할 수 있다 (2026, repo)
 - [[database/edge-2024-from-local-to-global|GraphRAG: From Local to Global]]: Microsoft의 GraphRAG 원논문. entity와 relationship으로 KG를 짓고 Leiden community 요약을 map-reduce로 합쳐 전역 답변을 낸다 (2024, paper)
 - [[database/microsoft-graphrag|microsoft/graphrag (repo)]]: GraphRAG 원논문의 공개 구현체. README는 알고리즘을 문서 사이트로 위임하고 인덱싱 비용 경고와 prompt tuning 권고를 전면에 둔다. 공식 지원 제품은 아니다 (2024, repo)
