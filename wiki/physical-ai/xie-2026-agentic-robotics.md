@@ -344,6 +344,7 @@ AGCCD는 실패 원인을 추적해 그리퍼의 기계 구조와 이를 움직�
 
 ## 관련 페이지
 
+- [[physical-ai/berkeleyautomation-berkeley-agentic-robotics-toolkit|Berkeley Agentic Robotics Toolkit (BART)]]에서 모듈별 설치 조건과 렌치 걸기 실행, 장보기 물품을 담는 그래프 생성 예제를 확인할 수 있다.
 - [[physical-ai/zhao-2023-learning-fine-grained-bimanual-manipulation|ALOHA와 ACT]]에서 양팔 로봇의 시연 데이터를 모델 학습에 직접 쓰는 과정을 비교할 수 있다.
 - [[physical-ai/lu-2026-aspire-agentic-skills-discovery-for|ASPIRE]]는 코딩 에이전트가 검증한 수정을 모아 다음 과제에서도 재사용하는 방법을 다룬다.
 - [[physical-ai/li-2026-harness2-building-robotic-harnesses-with|Harness²]]는 시뮬레이션에서 만든 스킬을 실제 실행 중에 VLM이 선택한다. 배포 뒤 모델이 담당하는 역할을 비교하기 좋다.
